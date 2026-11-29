@@ -1,0 +1,145 @@
+{
+ "date": "2026-11-29",
+ "ratings": {
+  "poker44": "caution",
+  "4everland": "caution",
+  "y8u": "skip",
+  "w-ai-parked": "skip",
+  "nebius-group-n-v-backpack-securities": "skip",
+  "orbiter-finance": "skip",
+  "phantasma": "skip",
+  "qtum": "skip",
+  "deepbrain-chain": "skip",
+  "digimaaya": "skip",
+  "for-sale": "skip",
+  "truefi": "skip",
+  "dydx-chain": "skip",
+  "cellframe": "skip",
+  "metacene": "skip",
+  "archai": "skip",
+  "flamewire": "skip",
+  "juventus-fan-token": "skip",
+  "digibyte": "skip",
+  "contentos": "skip",
+  "silvertimes-token": "skip",
+  "palladium-network": "skip",
+  "jagent": "skip"
+ },
+ "conviction": {
+  "poker44": "low",
+  "4everland": "low"
+ },
+ "cases": {
+  "poker44": {
+   "upside": "A working Bittensor subnet with open code for spotting poker bots; a named poker-site partner or paying customer would give it a real story, but none is announced or dated.",
+   "cheap": "Few people follow a $1.1M subnet token that only trades on the Bittensor exchange, but it is falling 14% this week, so the market is not missing anything obvious.",
+   "wrongIf": "Daily trading stays under about $50K or the GitHub repo goes quiet for 60 days.",
+   "vsScanner": "The 13x volume spike has no news behind it; the product is real but there is no catalyst."
+  },
+  "4everland": {
+   "upside": "Real Web3 hosting and storage product with a large community, but no 2026 launch, listing or burn could be found.",
+   "cheap": "Only 34% of tokens are out, so steady unlocks are the likely reason it is down about 92% in a year.",
+   "wrongIf": "Price keeps falling as more tokens unlock, or the X account goes quiet for a month.",
+   "vsScanner": "The scanner treats it as a new pick, but the unlock overhang and lack of any dated news outweigh the low market cap."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin had a dated, verifiable catalyst; the list is mostly unexplained volume spikes on tiny or dead tokens.",
+ "athCheck": {
+  "poker44": "stretch",
+  "4everland": "unlikely",
+  "y8u": "unlikely",
+  "w-ai-parked": "unlikely",
+  "nebius-group-n-v-backpack-securities": "unlikely",
+  "orbiter-finance": "unlikely",
+  "phantasma": "unlikely",
+  "qtum": "unlikely"
+ },
+ "lifeCheck": {
+  "poker44": "alive",
+  "4everland": "quiet",
+  "y8u": "quiet",
+  "w-ai-parked": "zombie",
+  "nebius-group-n-v-backpack-securities": "alive",
+  "orbiter-finance": "quiet",
+  "phantasma": "zombie",
+  "qtum": "quiet"
+ },
+ "news": {
+  "y8u": {
+   "text": "No news in the last 30 days; trackers report zero recent articles."
+  },
+  "w-ai-parked": {
+   "text": "The Covenant AI team that built Basilica left Bittensor in April 2026 and the subnet token fell about 62% at the time; nothing newer found.",
+   "date": "2026-04-10",
+   "url": "https://cryptoslate.com/bittensors-tao-plunges-27-after-top-ai-builder-exit/"
+  },
+  "nebius-group-n-v-backpack-securities": {
+   "text": "No news in the last 30 days; this is a tokenized share of Nebius stock, not a crypto project."
+  },
+  "poker44": {
+   "text": "No news in the last 30 days; the open-source subnet code and docs are the only recent activity found."
+  },
+  "orbiter-finance": {
+   "text": "No news in the last 30 days; the scanner notes it was dropped by the Kanga exchange."
+  },
+  "4everland": {
+   "text": "No news in the last 30 days; the last notable item is token staking from January 2025."
+  },
+  "phantasma": {
+   "text": "No news in the last 30 days; last code update was March 2024."
+  },
+  "qtum": {
+   "text": "No dated Bit2Me listing announcement found; Bit2Me already has a Qtum buy page."
+  },
+  "deepbrain-chain": {
+   "text": "No news found behind the 97% one-day jump."
+  },
+  "digimaaya": {
+   "text": "No news found behind the 89% one-day jump."
+  },
+  "for-sale": {
+   "text": "No news found; price fell 54% this week."
+  },
+  "truefi": {
+   "text": "No news found behind the 29x trading jump."
+  },
+  "dydx-chain": {
+   "text": "No news in the last 30 days; down about 50% since first picked."
+  },
+  "cellframe": {
+   "text": "No news found."
+  },
+  "metacene": {
+   "text": "No news found."
+  },
+  "archai": {
+   "text": "No news found; deep re-check found no centralized exchange listing."
+  },
+  "flamewire": {
+   "text": "No news found."
+  },
+  "juventus-fan-token": {
+   "text": "No news found."
+  },
+  "digibyte": {
+   "text": "No news found; code activity picked up."
+  },
+  "contentos": {
+   "text": "No news found behind the 401x trading jump."
+  },
+  "silvertimes-token": {
+   "text": "No news found; no centralized exchange listing."
+  },
+  "palladium-network": {
+   "text": "No news found; price fell 75% in a day."
+  },
+  "jagent": {
+   "text": "No news found; down 99% since first picked."
+  }
+ },
+ "sectorNews": {
+  "AI": "No dated AI-token news from the last week turned up. Bittensor's most recent visible change (late October) let subnet owners take up to a third of emissions, which makes small subnet tokens riskier for holders. Neutral to slightly negative for tiny AI coins.",
+  "Infrastructure": "Late-November news for smart contract chains was mostly about big networks: a Stellar upgrade vote on 11-23 and a Cardano upgrade slipping to December. Older, undifferentiated chains like today's two have kept losing ground; nothing here helps small ones."
+ }
+}
