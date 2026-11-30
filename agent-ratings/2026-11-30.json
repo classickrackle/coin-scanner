@@ -1,0 +1,236 @@
+{
+ "date": "2026-11-30",
+ "ratings": {
+  "kinetiq": "caution",
+  "echelon-prime": "caution",
+  "dippy": "caution",
+  "pact-2": "caution",
+  "radix": "caution",
+  "taiko": "caution",
+  "zar-universal": "skip",
+  "nexira-daep": "skip",
+  "salvium": "skip",
+  "pocket-network": "skip",
+  "proton-loan": "skip",
+  "soon-2": "skip",
+  "paparazzi-token": "skip",
+  "aurora-dao": "skip",
+  "nexo": "skip",
+  "euler": "skip",
+  "ithaca-protocol": "skip",
+  "gains-network": "skip",
+  "partisia-blockchain": "skip",
+  "instadapp": "caution",
+  "gods-unchained": "skip",
+  "olympus": "skip",
+  "io": "skip",
+  "portal-2": "skip",
+  "loosh": "skip",
+  "forever-2": "skip",
+  "dynex": "skip",
+  "rings": "skip",
+  "playnance": "skip",
+  "top-network": "skip"
+ },
+ "conviction": {
+  "kinetiq": "medium",
+  "echelon-prime": "low",
+  "dippy": "low",
+  "pact-2": "low",
+  "radix": "low",
+  "taiko": "low",
+  "instadapp": "low"
+ },
+ "cases": {
+  "kinetiq": {
+   "upside": "Real product (the biggest liquid-staking service on Hyperliquid) and a confirmed Bithumb Korean-won listing that opened 2026-11-19, which brought new buyers.",
+   "cheap": "It halved in mid-November after its October peak; the Korean listing is already pulling it back up, so the cheap part is mostly gone.",
+   "wrongIf": "Price falls back under $0.17 (where it was before the Bithumb listing) or daily trading drops under $5M.",
+   "vsScanner": "The listing is real this time, but the price is already up 40% in a week and only 38% of tokens are out, so I would not chase it.",
+   "catalystDate": "2026-11-19"
+  },
+  "echelon-prime": {
+   "upside": "Only speculative: an Indodax rupiah market and a 9x trading jump, with no dated announcement I could find.",
+   "cheap": "A 2024 gaming token down 99% from its peak; the market has simply moved on from it.",
+   "wrongIf": "Trading falls back to normal within a week, or no dated listing announcement turns up.",
+   "vsScanner": "Scanner calls it a zombie from old code; the games may still run, but I found nothing new either."
+  },
+  "dippy": {
+   "upside": "No dated catalyst; the team says it is pivoting its subnet to cheap AI media generation, with no launch date.",
+   "cheap": "Tiny Bittensor subnet token with no exchange listing outside the subnet market; few people can even buy it.",
+   "wrongIf": "Trading drops back under $100K a day or the pivot isn't shipped by end of Q1 2027.",
+   "vsScanner": "The 7.8x trading jump has no news behind it; agree it is worth watching only."
+  },
+  "pact-2": {
+   "upside": "No fresh catalyst; Kraken, MEXC and Gate listings date from February 2026.",
+   "cheap": "On-chain credit protocol with big claimed loan numbers that are the team's own unaudited figures; two thirds of tokens are still locked.",
+   "wrongIf": "No new partner or audited loan figures by end of January, or a large unlock date is announced.",
+   "vsScanner": "Scanner's +31% week has no news behind it; the locked supply is the bigger story."
+  },
+  "radix": {
+   "upside": "Only speculative: a community group taking over the network's gateway before the Foundation's funding ends on 2026-12-31.",
+   "cheap": "Abandoned by its Foundation rather than overlooked; the 4x rally this month has no news behind it.",
+   "wrongIf": "No community operator is named by 2026-12-31, or the price gives back half of this month's gain.",
+   "vsScanner": "The rally is unexplained and the deadline is a month away; I would not chase it.",
+   "catalystDate": "2026-12-31"
+  },
+  "taiko": {
+   "upside": "TaikoSwap, its own exchange, reportedly launched around 2026-11-21; small, but the only recent product news.",
+   "cheap": "A June bridge hack and a 98% fall from its 2024 high keep buyers away, and only a quarter of tokens are out.",
+   "wrongIf": "Upcoming unlocks push it under $0.05, or the new exchange shows no meaningful activity by January.",
+   "vsScanner": "Agree the network is alive, but the locked supply outweighs a new exchange launch.",
+   "catalystDate": "2026-11-21"
+  },
+  "instadapp": {
+   "upside": "No catalyst found; Fluid is a real lending and trading protocol.",
+   "cheap": "Good product but the token has no clear reason to be bought now.",
+   "wrongIf": "It keeps trailing the market through December.",
+   "vsScanner": "Scanner's 'no centralized exchange' re-check result conflicts with earlier data; I'd verify before trusting either."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "The only coin with a fresh, verified catalyst (Kinetiq's Bithumb listing) is already up 40% this week with most tokens still locked; nothing else has a dated catalyst.",
+ "athCheck": {
+  "kinetiq": "stretch",
+  "echelon-prime": "unlikely",
+  "dippy": "unlikely",
+  "zar-universal": "unlikely",
+  "nexira-daep": "unlikely",
+  "salvium": "unlikely",
+  "pact-2": "stretch",
+  "pocket-network": "unlikely",
+  "proton-loan": "unlikely",
+  "radix": "unlikely",
+  "soon-2": "unlikely",
+  "paparazzi-token": "unlikely",
+  "aurora-dao": "unlikely",
+  "taiko": "unlikely",
+  "nexo": "unlikely"
+ },
+ "lifeCheck": {
+  "kinetiq": "alive",
+  "echelon-prime": "quiet",
+  "dippy": "quiet",
+  "zar-universal": "quiet",
+  "nexira-daep": "quiet",
+  "salvium": "quiet",
+  "pact-2": "quiet",
+  "pocket-network": "alive",
+  "proton-loan": "quiet",
+  "radix": "quiet",
+  "soon-2": "quiet",
+  "paparazzi-token": "zombie",
+  "aurora-dao": "dead",
+  "taiko": "alive",
+  "nexo": "alive"
+ },
+ "news": {
+  "kinetiq": {
+   "text": "Bithumb listed KNTQ for Korean-won trading starting 2026-11-19; MEXC also added it.",
+   "date": "2026-11-19",
+   "url": "https://www.rootdata.com/news/836423"
+  },
+  "echelon-prime": {
+   "text": "Indodax lists PRIME in its rupiah market, but I could not find the announcement date; no Coinone announcement found."
+  },
+  "dippy": {
+   "text": "No news in the last 30 days; an undated podcast says the subnet is pivoting to AI media generation."
+  },
+  "zar-universal": {
+   "text": "No news in the last 30 days; it is a South African rand stablecoin."
+  },
+  "nexira-daep": {
+   "text": "No news in the last 30 days; launched on KuCoin in March 2026."
+  },
+  "salvium": {
+   "text": "No news in the last 30 days; last real news was a February 2026 legal opinion on EU listings.",
+   "date": "2026-02-23",
+   "url": "https://salvium.io/blog/2026/02/23/micar-legal-opinion"
+  },
+  "pact-2": {
+   "text": "No news in the last 30 days; Kraken, MEXC and Gate listings were in February 2026.",
+   "date": "2026-02-26",
+   "url": "https://blog.kraken.com/product/asset-listings/pact-is-available-for-trading"
+  },
+  "pocket-network": {
+   "text": "No news in the last 30 days."
+  },
+  "proton-loan": {
+   "text": "No news in the last 30 days; it has been renamed Loan Protocol and trades only on Metal X."
+  },
+  "radix": {
+   "text": "No news in the last 30 days; the Foundation funds the network gateway only through 2026-12-31.",
+   "url": "https://www.radixdlt.com/blog/foundation-update-moving-to-maintenance-mode"
+  },
+  "soon-2": {
+   "text": "No news in the last 30 days."
+  },
+  "taiko": {
+   "text": "Taiko reportedly launched its own exchange, TaikoSwap, around 2026-11-21 (year not confirmed in the source).",
+   "date": "2026-11-21",
+   "url": "https://www.kucoin.com/news/flash/taiko-launches-native-dex-taikoswap-to-boost-defi-ecosystem"
+  },
+  "paparazzi-token": {
+   "text": "No news in the last 30 days."
+  },
+  "aurora-dao": {
+   "text": "No news in the last 30 days."
+  },
+  "nexo": {
+   "text": "No Tokocrypto announcement found; the last real listing was Kraken on 2026-10-22.",
+   "date": "2026-10-22",
+   "url": "https://nexo.com/blog/nexo-token-now-available-to-trade-on-kraken"
+  },
+  "euler": {
+   "text": "No news found behind the 129% one-day jump; scanner now flags the trading as fake-looking."
+  },
+  "ithaca-protocol": {
+   "text": "No news found."
+  },
+  "gains-network": {
+   "text": "No news found; dropped from MEXC."
+  },
+  "partisia-blockchain": {
+   "text": "No news found."
+  },
+  "instadapp": {
+   "text": "No news found."
+  },
+  "gods-unchained": {
+   "text": "No news found; dropped from Mercado Bitcoin."
+  },
+  "olympus": {
+   "text": "No news found."
+  },
+  "io": {
+   "text": "No news found."
+  },
+  "portal-2": {
+   "text": "No news found; dropped from DigiFinex and Bit2Me."
+  },
+  "loosh": {
+   "text": "No news found; no centralized exchange listing."
+  },
+  "forever-2": {
+   "text": "No news found behind the 44% day."
+  },
+  "dynex": {
+   "text": "No news found behind the 41% day."
+  },
+  "rings": {
+   "text": "No news found behind the 37% day."
+  },
+  "playnance": {
+   "text": "No news found behind the 29% day."
+  },
+  "top-network": {
+   "text": "No news found behind the 27% drop."
+  }
+ },
+ "sectorNews": {
+  "DeFi": "No dated DeFi news from the past week turned up; the year's backdrop is a sector that lost roughly 40% of its deposits after the April KelpDAO hack. Fresh money is going to a few established names and to Hyperliquid-linked tokens like Kinetiq, not to small lending tokens. Neutral to negative for small DeFi coins.",
+  "Gaming": "No dated gaming-token news from the past week; game tokens have been out of favor all year and hopes pinned on the big November game-release season have not shown up in prices. Negative for small game tokens like Echelon Prime and Nexira.",
+  "Infrastructure": "No dated news this week for small chains and rollups; the visible November items were a ZetaChain shutdown vote (blocks stop 2026-12-09) and Akash moving its token to Solana. Older chains winding down or migrating is the theme, which hurts small infrastructure tokens.",
+  "Governance": "The SEC said on 2026-11-02 that broad token-holder voting generally won't make holders a central party, a mild positive for governance tokens. Today's two governance coins (PACT, Paparazzi) have no news of their own, so it doesn't change their picture."
+ }
+}
