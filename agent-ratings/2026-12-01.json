@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-01",
+ "ratings": {
+  "extended-2": "caution",
+  "aero": "caution",
+  "sanctum-2": "caution",
+  "symbiosis-finance": "caution",
+  "sei-network": "skip",
+  "capybobo": "skip",
+  "galatasaray-fan-token": "skip",
+  "gt-protocol": "skip",
+  "blum": "skip",
+  "sweatcoin": "skip",
+  "common-2": "skip",
+  "alethea-artificial-liquid-intelligence-token": "skip",
+  "river": "skip",
+  "hyperlend": "skip",
+  "ampleforth-governance-token": "skip",
+  "masx-ai": "skip",
+  "eigenlayer": "skip",
+  "radiant-capital": "skip",
+  "axelar": "skip",
+  "infinitehash": "skip",
+  "macropod": "skip",
+  "mxnb": "skip",
+  "astra-nova": "skip",
+  "nodecoin": "skip",
+  "dynex": "skip",
+  "truefi": "skip",
+  "kinetiq": "caution",
+  "logicnet": "caution"
+ },
+ "conviction": {
+  "extended-2": "medium",
+  "aero": "medium",
+  "sanctum-2": "low",
+  "symbiosis-finance": "low",
+  "kinetiq": "low",
+  "logicnet": "low"
+ },
+ "cases": {
+  "extended-2": {
+   "upside": "A real perpetual-futures exchange built by ex-Revolut people; the token only just started trading (late November), so bigger exchange listings and a staking or fee-sharing launch could follow, but none is announced with a date.",
+   "cheap": "It is not cheap: it trades at its all-time high two days after launch, and 30% of supply was airdropped fully unlocked, so farmers are still selling.",
+   "wrongIf": "Price falls below $0.10 in December as airdrop selling continues, or daily trading drops under $3M.",
+   "vsScanner": "The scanner sees a top-ranked fresh coin; I see a brand-new token where only a third of supply is out and the launch price is the only reference, so no edge yet."
+  },
+  "aero": {
+   "upside": "The Aerodrome-Velodrome merger (live Oct 21-22, token migration Nov 2-4) makes Aero one of the biggest spot exchanges across seven chains; fee growth on the new chains is the thing to watch, with no dated event ahead.",
+   "cheap": "The price nearly halved since the Oct 23 high as migration and emission selling hit; the market may be ignoring the larger combined fee base.",
+   "wrongIf": "Price stays below $0.40 through December while weekly fees fall, or the remaining 63% of supply keeps flooding out faster than fees grow.",
+   "vsScanner": "Agree it is a real business, but the 'only 37% released' flag matters more than the score: emissions are the whole design."
+  },
+  "sanctum-2": {
+   "upside": "Real Solana liquid-staking business with a 25% supply burn done in October and the Upbit listing on Nov 13; today's 28x trading spike has no news behind it I could find.",
+   "cheap": "Not cheap: up 64% since first picked and Q3 profit fell for a second quarter; the market already priced the Upbit news.",
+   "wrongIf": "Price falls under $0.045 (pre-Upbit level) or daily trading falls under $500K.",
+   "vsScanner": "The 'back' trigger is a volume spike with no story behind it; my lessons say that is not a catalyst."
+  },
+  "symbiosis-finance": {
+   "upside": "Working cross-chain swap product with buybacks and its own chain plans; a buyback round or the Symbiosis Chain launch could help, but neither has a date.",
+   "cheap": "Tiny ($1.8M) and forgotten, but protocol income fell from about $111K in October to about $31K in November, which explains the lack of interest.",
+   "wrongIf": "Monthly protocol income stays under $50K in December, or the 33% weekly gain fully reverses.",
+   "vsScanner": "Agree it is alive, but falling revenue undercuts the scanner's bullish read of the weekly jump."
+  },
+  "kinetiq": {
+   "upside": "Biggest liquid-staking service on Hyperliquid; the Bithumb listing (Nov 19) already happened, and today's 27% day has no news I could find.",
+   "cheap": "Not cheap after a 65% week; a 50M-token sale at $0.26 with no lockup sits just below today's price.",
+   "wrongIf": "Price falls back under $0.17 or daily trading drops under $5M.",
+   "vsScanner": "Agree with the scanner that it's alive; the move is momentum, not news."
+  },
+  "logicnet": {
+   "upside": "Subnet token tied to 0xMarkets, whose mainnet launch is the one event; still not confirmed live.",
+   "cheap": "Not cheap: still about 5x since first picked, and it now fails the scanner's liquidity filter.",
+   "wrongIf": "The 0xMarkets exchange is not live on mainnet by end of December 2026.",
+   "vsScanner": "Agree with the scanner's new flag: too little trading to get out, which is a real problem."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst ahead: the two real businesses (Extended, Aero) have just had their launch or merger events, and the rest are unexplained trading spikes or near-dead tokens.",
+ "athCheck": {
+  "extended-2": "stretch",
+  "aero": "realistic",
+  "sanctum-2": "unlikely",
+  "symbiosis-finance": "unlikely",
+  "sei-network": "unlikely",
+  "capybobo": "stretch",
+  "galatasaray-fan-token": "unlikely",
+  "gt-protocol": "unlikely",
+  "blum": "unlikely",
+  "sweatcoin": "unlikely",
+  "common-2": "unlikely",
+  "alethea-artificial-liquid-intelligence-token": "unlikely",
+  "river": "unlikely"
+ },
+ "lifeCheck": {
+  "extended-2": "alive",
+  "aero": "alive",
+  "sanctum-2": "alive",
+  "symbiosis-finance": "alive",
+  "sei-network": "alive",
+  "capybobo": "alive",
+  "galatasaray-fan-token": "quiet",
+  "gt-protocol": "quiet",
+  "blum": "quiet",
+  "sweatcoin": "quiet",
+  "common-2": "zombie",
+  "alethea-artificial-liquid-intelligence-token": "zombie",
+  "river": "zombie"
+ },
+ "news": {
+  "extended-2": {
+   "text": "Extended opened its XTEN allocation checker with a Dec 31 claim deadline; the token started trading in late November.",
+   "date": "2026-11-12",
+   "url": "https://www.chaincatcher.com/en/article/2303923"
+  },
+  "aero": {
+   "text": "Aerodrome and Velodrome merged into Aero across seven chains; Coinbase handled the token migration Nov 2-4.",
+   "date": "2026-10-21",
+   "url": "https://theblock.co/news/defi/2026-10-21-aerodrome-velodrome-merge-aero-421514"
+  },
+  "sanctum-2": {
+   "text": "Upbit listed SANC in KRW, BTC and USDT markets; no news found for today's spike.",
+   "date": "2026-11-13",
+   "url": "https://www.coingabbar.com/en/sanctum-sanc-upbit-listing-and-token-burn-solana-lst-impact"
+  },
+  "symbiosis-finance": {
+   "text": "Protocol income fell to about $31K in November from about $111K in October (RootData).",
+   "date": "2026-11-30",
+   "url": "https://www.rootdata.com/Projects/detail/Symbiosis%20Finance?k=MTA2OA%3D%3D"
+  },
+  "sei-network": {
+   "text": "Tokenholders approved SIP-6 (Autobahn consensus upgrade), which still needs a testnet and audits before any activation date.",
+   "date": "2026-11-11",
+   "url": "https://coinranking.com/news/sei-approves-sip-6-autobahn-consensus-upgrade-tokenholder-vote"
+  },
+  "capybobo": {
+   "text": "No news in the last 30 days."
+  },
+  "galatasaray-fan-token": {
+   "text": "No news in the last 30 days; the token sits near its all-time low."
+  },
+  "gt-protocol": {
+   "text": "No news in the last 30 days; last item found is a July 2026 pivot to AI trading agents."
+  },
+  "blum": {
+   "text": "No dated news in the last 30 days; an undated report mentions a co-founder's prison sentence, and price hit an all-time low on Nov 15."
+  },
+  "sweatcoin": {
+   "text": "No news in the last 30 days."
+  },
+  "common-2": {
+   "text": "No news in the last 30 days; an undated Bybit delisting notice is reported."
+  },
+  "alethea-artificial-liquid-intelligence-token": {
+   "text": "No news in the last 30 days."
+  },
+  "river": {
+   "text": "No news in the last 30 days; website is down."
+  },
+  "hyperlend": {
+   "text": "No news in the last 30 days found for the 38% day."
+  },
+  "ampleforth-governance-token": {
+   "text": "No news found for the 26% drop."
+  },
+  "masx-ai": {
+   "text": "No news in the last 30 days."
+  },
+  "eigenlayer": {
+   "text": "No news in the last 30 days found; latest items are mid-2026."
+  },
+  "radiant-capital": {
+   "text": "DAO still winding down after its 2024 hack; now dropped by DigiFinex."
+  },
+  "axelar": {
+   "text": "No news in the last 30 days."
+  },
+  "infinitehash": {
+   "text": "No news found behind a 40x trading jump."
+  },
+  "macropod": {
+   "text": "No news found behind a 205x trading jump."
+  },
+  "mxnb": {
+   "text": "Mexican-peso stablecoin; not a coin to rate."
+  },
+  "astra-nova": {
+   "text": "No news found for a 115% day on a token that fails the liquidity filter."
+  },
+  "nodecoin": {
+   "text": "No news found for a 95% rebound after last week's 59% crash."
+  },
+  "dynex": {
+   "text": "No news found; still fails the liquidity filter."
+  },
+  "truefi": {
+   "text": "No confirmed news for the 80% one-day drop; TrueFi had planned a swap to a new Brila (BRLA) token after Binance delisted TRU in April, so a migration is the likely cause."
+  },
+  "kinetiq": {
+   "text": "No news found for today's 27% day; Bithumb listing opened Nov 19.",
+   "date": "2026-11-19"
+  },
+  "logicnet": {
+   "text": "No news; now fails the liquidity filter."
+  }
+ },
+ "sectorNews": {
+  "DeFi": "Six of today's coins are DeFi. I found no dated DeFi or perp-exchange news from the past week; the year's backdrop is perp DEX volume cooling since its late-2025 peak and money crowding into a few big names (Hyperliquid-linked tokens, the merged Aero). That helps the large, fee-earning names more than tiny ones like Symbiosis or Blum.",
+  "AI": "Two coins (GT Protocol, ALI). No dated AI-token sector news from the past week turned up; the most recent dated read (September) says AI tokens lag the broader AI boom and money sits in the few revenue-backed names. That is a headwind for zombie or tiny AI tokens.",
+  "Gaming": "Two coins (Capybobo, Sweat). No dated gaming-token news from the past week; gaming tokens remain far below 2024 levels and the GTA VI release talked up as a catalyst has not lifted small names. Neutral to negative for micro gaming coins.",
+  "Sports & fan tokens": "Two coins (Galatasaray, Sweat). Chiliz is running a 30-day MEXC promotion from Nov 12 and CHZ traded near $0.0098 on Nov 19, close to record lows. No sign of new money reaching small fan tokens.",
+  "Governance": "Two coins (Sanctum, ALI) carry this tag; it is a label, not a sector with its own news. No separate search was useful."
+ }
+}
