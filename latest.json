@@ -1,270 +1,110 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "stats": {
     "scanned": 15500,
-    "passed": 1129,
-    "fresh": 333,
-    "deep": 116,
-    "calls": 235,
-    "monthCalls": 6169,
+    "passed": 1199,
+    "fresh": 352,
+    "deep": 117,
+    "calls": 192,
+    "monthCalls": 192,
     "budget": 10000,
     "tossed": {
       "bigger than $1.00B (above your size bands)": 64,
-      "memecoin or other sector you excluded": 8669,
-      "stablecoin or gold token": 213,
-      "too little trading to sell out of": 4859,
-      "most tokens not released yet (big unlocks coming)": 216,
+      "memecoin or other sector you excluded": 8661,
+      "stablecoin or gold token": 207,
+      "too little trading to sell out of": 4786,
+      "most tokens not released yet (big unlocks coming)": 221,
       "wrapped or staked copy of another coin": 24,
-      "suspicious, fake-looking trading volume": 25,
-      "no market cap data": 302,
-      "already picked before (watched in Tracking instead)": 796,
-      "no centralized exchange listing": 61,
+      "suspicious, fake-looking trading volume": 22,
+      "no market cap data": 317,
+      "already picked before (watched in Tracking instead)": 847,
+      "no centralized exchange listing": 65,
       "community too small (under your minimum)": 22,
-      "no working website or X account": 4,
-      "looks dead (website down, no code or posts in months)": 1
+      "looks dead (website down, no code or posts in months)": 2,
+      "no working website or X account": 3
     },
     "warning": null,
     "bands": [
       {
         "name": "Micro",
         "max": 10000000,
-        "listed": 7
+        "listed": 6
       },
       {
         "name": "Small",
         "max": 50000000,
-        "listed": 5
+        "listed": 4
       },
       {
         "name": "Mid",
         "max": 250000000,
-        "listed": 2
+        "listed": 1
       },
       {
         "name": "Large",
         "max": 1000000000,
-        "listed": 1
+        "listed": 2
       }
     ],
     "tracked": {
-      "total": 1039,
-      "changedToday": 119,
+      "total": 1043,
+      "changedToday": 164,
       "rechecked": 20,
-      "back": 8
+      "back": 9
     }
   },
   "coins": [
     {
-      "id": "kinetiq",
-      "name": "Kinetiq",
-      "symbol": "kntq",
-      "score": 90,
-      "price": 0.232198,
-      "marketCap": 87319622,
-      "volume24h": 26393924,
-      "week": 40.6089,
+      "id": "gt-protocol",
+      "name": "GT Protocol",
+      "symbol": "gtai",
+      "score": 67,
+      "price": 0.01766161,
+      "marketCap": 1235395,
+      "volume24h": 603209,
+      "week": 61.9575,
       "why": [
-        "back on the radar: new exchange listing (Bithumb, MEXC); trading spike (4.4x normal); score up 40 since first picked (50 → 90)",
-        "healthy trading for its size (30% of its value traded in a day)",
-        "trading is 4.4x its normal level",
-        "price up on the day (+17.9%) and the week (+40.6%)",
-        "climbed from #316 to #255 in size ranking over 10 days",
-        "on CoinGecko's trending searches",
-        "alive: code pushed today, Telegram post 3 days ago",
-        "Telegram grew 19% (1,283 → 1,530) in 60 days",
-        "social growth and real trading rising together",
-        "newly listed on Bithumb, MEXC"
-      ],
-      "flags": [
-        "only 38% of tokens released so far — future unlocks could weigh on price"
-      ],
-      "back": "new exchange listing (Bithumb, MEXC); trading spike (4.4x normal); score up 40 since first picked (50 → 90)",
-      "exchanges": [
-        "Hyperliquid",
-        "Bithumb",
-        "Kraken",
-        "LBank",
-        "MEXC"
-      ],
-      "homepage": "https://kinetiq.xyz/",
-      "xHandle": "kinetiq_xyz",
-      "tgId": "kinetiq_announcements",
-      "tgMembers": 1530,
-      "website": "ok",
-      "categories": [
-        "Decentralized Finance (DeFi)",
-        "Liquid Staking Governance Tokens",
-        "Base Ecosystem",
-        "Hyperliquid Ecosystem",
-        "Liquid Staking",
-        "HyperEVM Ecosystem",
-        "Elysium (Kinetiq) Ecosystem"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.596236,
-        "athDate": "2026-10-30",
-        "factor": 2.5,
-        "targetPrice": 1.49059,
-        "x": 6.419478203946633,
-        "targetMcap": 560546410.2058588,
-        "athMcap": 224218564.08234355,
-        "athX": 2.567791281578653,
-        "extreme": false
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 0,
-        "lastCode": "2026-11-30",
-        "codeDays": 0,
-        "repo": "https://github.com/kinetiq-research/go-ethereum",
-        "lastPost": "2026-11-27",
-        "tgDays": 3,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Liquid Staking Governance Tokens",
-        "median": 1808199.5,
-        "count": 34,
-        "x": 0.020707825556093223
-      },
-      "band": "Mid"
-    },
-    {
-      "id": "echelon-prime",
-      "name": "Echelon Prime",
-      "symbol": "prime",
-      "score": 63,
-      "price": 0.150683,
-      "marketCap": 9924567,
-      "volume24h": 1529889,
-      "week": 32.8302,
-      "why": [
-        "back on the radar: new exchange listing (Indodax, Coinone); trading spike (9.4x normal); score up 18 since first picked (45 → 63)",
-        "small market cap ($9.92M)",
-        "healthy trading for its size (15% of its value traded in a day)",
-        "trading is 9.4x its normal level",
-        "price up on the day (+49.1%) and the week (+32.8%)",
-        "climbed from #1288 to #1111 in size ranking over 10 days",
-        "in a sector you're watching (Gaming (GameFi))",
-        "newly listed on Indodax, Coinone"
-      ],
-      "flags": [
-        "zombie: still trades, but last sign of life was 404 days ago",
-        "couldn't check community size (no Telegram or X follower count)",
-        "2.5x its old high is 465x away — coins this far below their peak rarely get back"
-      ],
-      "back": "new exchange listing (Indodax, Coinone); trading spike (9.4x normal); score up 18 since first picked (45 → 63)",
-      "exchanges": [
-        "Coinbase Exchange",
-        "Gate",
-        "Bybit",
-        "Kraken",
-        "Ourbit",
-        "Bitunix",
-        "Biconomy.com",
-        "CoinW",
-        "Bitrue",
-        "Bitkub",
-        "Bit2Me",
-        "Indodax",
-        "Crypto.com Exchange",
-        "Kanga Global",
-        "Coinone",
-        "Mudrex"
-      ],
-      "homepage": "https://echelon.io/",
-      "xHandle": "EchelonFND",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Smart Contract Platform",
-        "Gaming (GameFi)",
-        "Ethereum Ecosystem",
-        "Base Ecosystem",
-        "Card Games",
-        "Paradigm Portfolio",
-        "Gaming Blockchains",
-        "Gaming Utility Token",
-        "Base Native"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 28,
-        "athDate": "2024-03-17",
-        "factor": 2.5,
-        "targetPrice": 70,
-        "x": 464.55140924988217,
-        "targetMcap": 4610471586.044875,
-        "athMcap": 1844188634.41795,
-        "athX": 185.82056369995286,
-        "extreme": true
-      },
-      "life": {
-        "status": "zombie",
-        "lastSignDays": 404,
-        "lastCode": "2025-10-22",
-        "codeDays": 404,
-        "repo": "https://github.com/Echelon-PRIME-Foundation/echelon-tournament-brackets",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Card Games",
-        "median": 74198,
-        "count": 27,
-        "x": 0.007476195183124866
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "dippy",
-      "name": "Dippy",
-      "symbol": "sn11",
-      "score": 52,
-      "price": 1.41,
-      "marketCap": 7406886,
-      "volume24h": 430777,
-      "week": 8.9939,
-      "why": [
-        "back on the radar: trading spike (7.8x normal)",
-        "small market cap ($7.41M)",
-        "healthy trading for its size (6% of its value traded in a day)",
-        "trading is 7.8x its normal level",
-        "price up on the day (+21.1%) and the week (+9.0%)",
-        "83% below its all-time high, but still actively traded",
+        "back on the radar: trading spike (3.6x normal)",
+        "tiny market cap ($1.24M) — lots of room to grow",
+        "healthy trading for its size (49% of its value traded in a day)",
+        "trading is 3.6x its normal level",
+        "price up on the day (+37.8%) and the week (+62.0%)",
+        "climbed from #3076 to #2591 in size ranking over 10 days",
         "in a sector you're watching (Artificial Intelligence (AI))"
       ],
       "flags": [
-        "couldn't check community size (no Telegram or X follower count)"
+        "couldn't check community size (no Telegram or X follower count)",
+        "2.5x its old high is 773x away — coins this far below their peak rarely get back"
       ],
-      "back": "trading spike (7.8x normal)",
+      "back": "trading spike (3.6x normal)",
       "exchanges": [
-        "Subnet Tokens"
+        "KuCoin",
+        "MEXC",
+        "Gate",
+        "BingX",
+        "Bittime"
       ],
-      "homepage": "https://www.dippy.ai/",
-      "xHandle": "dippy_ai",
+      "homepage": "https://gt-protocol.io/",
+      "xHandle": "gt_protocol",
       "tgId": null,
       "tgMembers": null,
       "website": "ok",
       "categories": [
         "Artificial Intelligence (AI)",
-        "Bittensor Ecosystem",
-        "Bittensor Subnets"
+        "BNB Chain Ecosystem",
+        "DeFAI"
       ],
       "commits": null,
       "potential": {
-        "ath": 8.45,
-        "athDate": "2025-08-28",
+        "ath": 5.46,
+        "athDate": "2024-03-10",
         "factor": 2.5,
-        "targetPrice": 21.125,
-        "x": 14.9822695035461,
-        "targetMcap": 110971962.23404256,
-        "athMcap": 44388784.89361702,
-        "athX": 5.99290780141844,
-        "extreme": false
+        "targetPrice": 13.65,
+        "x": 772.8627231605725,
+        "targetMcap": 954790743.8789555,
+        "athMcap": 381916297.55158216,
+        "athX": 309.145089264229,
+        "extreme": true
       },
       "life": {
         "status": "unknown",
@@ -277,859 +117,933 @@
         "site": "ok"
       },
       "peer": {
-        "name": "Bittensor Subnets",
-        "median": 2581324,
-        "count": 112,
-        "x": 0.3485032711452559
+        "name": "DeFAI",
+        "median": 39569,
+        "count": 150,
+        "x": 0.03202943188211058
       },
       "band": "Micro"
     },
     {
-      "id": "zar-universal",
-      "name": "ZAR Universal",
-      "symbol": "zaru",
-      "score": 51,
-      "price": 0.057127,
-      "marketCap": 2842016,
-      "volume24h": 1890769,
-      "week": 0.2028,
+      "id": "capybobo",
+      "name": "Capybobo",
+      "symbol": "pybobo",
+      "score": 61,
+      "price": 0.00062314,
+      "marketCap": 90100355,
+      "volume24h": 8300729,
+      "week": 25.248,
       "why": [
-        "back on the radar: trading spike (50.0x normal)",
-        "tiny market cap ($2.84M) — lots of room to grow",
-        "healthy trading for its size (67% of its value traded in a day)",
-        "trading is 50.0x its normal level",
-        "price up on the day (+0.8%) and the week (+0.2%)"
-      ],
-      "flags": [
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": "trading spike (50.0x normal)",
-      "exchanges": [
-        "Luno"
-      ],
-      "homepage": "https://zaru.network",
-      "xHandle": "ZARUniversal",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Stablecoins",
-        "Solana Ecosystem",
-        "Ethereum Ecosystem",
-        "Base Ecosystem",
-        "Arc Ecosystem"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.066802,
-        "athDate": "2026-11-05",
-        "factor": 2.5,
-        "targetPrice": 0.16700500000000001,
-        "x": 2.9233987431512247,
-        "targetMcap": 8308346.002415671,
-        "athMcap": 3323338.4009662685,
-        "athX": 1.16935949726049,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Stablecoins",
-        "median": 6772209,
-        "count": 249,
-        "x": 2.382889118147118
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "nexira-daep",
-      "name": "Nexira DAEP",
-      "symbol": "nexi",
-      "score": 49,
-      "price": 0.00247224,
-      "marketCap": 1236119,
-      "volume24h": 58407,
-      "week": 25.9229,
-      "why": [
-        "back on the radar: trading spike (3.2x normal)",
-        "tiny market cap ($1.24M) — lots of room to grow",
-        "trading is 3.2x its normal level",
-        "price up on the day (+25.3%) and the week (+25.9%)",
-        "93% below its all-time high, but still actively traded",
-        "in a sector you're watching (Gaming (GameFi))"
+        "back on the radar: trading spike (18.4x normal)",
+        "healthy trading for its size (9% of its value traded in a day)",
+        "trading is 18.4x its normal level",
+        "price up on the day (+91.1%) and the week (+25.2%)",
+        "climbed from #908 to #255 in size ranking over 10 days",
+        "in a sector you're watching (Gaming (GameFi))",
+        "alive: Telegram post 1 day ago"
       ],
       "flags": [],
-      "back": "trading spike (3.2x normal)",
+      "back": "trading spike (18.4x normal)",
       "exchanges": [
+        "Bithumb",
+        "Bybit",
+        "Toobit",
         "KuCoin",
-        "Gate"
+        "MEXC",
+        "Gate",
+        "Bitkub",
+        "Ourbit",
+        "KCEX"
       ],
-      "homepage": "https://www.nexira.ai/",
-      "xHandle": "NexiraDAEP",
-      "tgId": "NexiraOfficial",
-      "tgMembers": 49425,
+      "homepage": "https://capybobo.io/",
+      "xHandle": "Capybobo_io",
+      "tgId": "CapyboboNews",
+      "tgMembers": 166785,
       "website": "ok",
       "categories": [
         "Gaming (GameFi)",
-        "Ethereum Ecosystem"
+        "Solana Ecosystem",
+        "Kaia Ecosystem",
+        "TON Ecosystem"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.03742276,
-        "athDate": "2026-03-09",
+        "ath": 0.00112111,
+        "athDate": "2026-01-26",
         "factor": 2.5,
-        "targetPrice": 0.0935569,
-        "x": 37.842968320227804,
-        "targetMcap": 46778412.15703167,
-        "athMcap": 18711364.86281267,
-        "athX": 15.137187328091123,
+        "targetPrice": 0.002802775,
+        "x": 4.49782552877363,
+        "targetMcap": 405255676.8705668,
+        "athMcap": 162102270.74822673,
+        "athX": 1.799130211509452,
         "extreme": false
       },
       "life": {
-        "status": "unknown",
-        "lastSignDays": null,
+        "status": "alive",
+        "lastSignDays": 1,
         "lastCode": null,
         "codeDays": null,
         "repo": null,
-        "lastPost": null,
-        "tgDays": null,
+        "lastPost": "2026-11-30",
+        "tgDays": 1,
         "site": "ok"
       },
       "peer": {
         "name": "Gaming (GameFi)",
         "median": 1051788,
         "count": 249,
-        "x": 0.8508792438268484
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "salvium",
-      "name": "Salvium",
-      "symbol": "sal",
-      "score": 48,
-      "price": 0.00078968,
-      "marketCap": 50165,
-      "volume24h": 48180,
-      "week": 132.5886,
-      "why": [
-        "tiny market cap ($50K) — lots of room to grow",
-        "healthy trading for its size (96% of its value traded in a day)",
-        "price up on the day (+61.3%) and the week (+132.6%)",
-        "climbed from #8421 to #6766 in size ranking over 10 days",
-        "valued at $50K vs a typical $10.68M for \"Privacy Blockchain\" coins"
-      ],
-      "flags": [
-        "already up +132.6% this week — may be late",
-        "quiet: last sign of life 85 days ago",
-        "2.5x its old high is 1,322x away — coins this far below their peak rarely get back"
-      ],
-      "back": null,
-      "exchanges": [
-        "Nonkyc.io"
-      ],
-      "homepage": "https://salvium.io/",
-      "xHandle": "salvium_io",
-      "tgId": "salviumcommunity",
-      "tgMembers": 1595,
-      "website": "ok",
-      "categories": [
-        "Smart Contract Platform",
-        "Privacy Coins",
-        "Layer 1 (L1)",
-        "Proof of Work (PoW)",
-        "Privacy Blockchain",
-        "Privacy"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.417537,
-        "athDate": "2024-07-31",
-        "factor": 2.5,
-        "targetPrice": 1.0438425,
-        "x": 1321.8550552122379,
-        "targetMcap": 66310858.84472191,
-        "athMcap": 26524343.53788877,
-        "athX": 528.7420220848952,
-        "extreme": true
-      },
-      "life": {
-        "status": "quiet",
-        "lastSignDays": 85,
-        "lastCode": "2026-09-06",
-        "codeDays": 85,
-        "repo": "https://github.com/salvium/salvium_io",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Privacy Blockchain",
-        "median": 10676389,
-        "count": 38,
-        "x": 212.82545599521578
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "pact-2",
-      "name": "PACT",
-      "symbol": "pact",
-      "score": 41,
-      "price": 0.00024613,
-      "marketCap": 10495010,
-      "volume24h": 407093,
-      "week": 31.2956,
-      "why": [
-        "small market cap ($10.50M)",
-        "trading is 32.2x its normal level",
-        "price up on the day (+45.6%) and the week (+31.3%)",
-        "climbed from #1261 to #1075 in size ranking over 10 days"
-      ],
-      "flags": [
-        "only 34% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "Kraken",
-        "Gate"
-      ],
-      "homepage": "https://pactfoundation.com/",
-      "xHandle": "pactfinance",
-      "tgId": "pactconsortium",
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Celo Ecosystem",
-        "Ethereum Ecosystem",
-        "Aptos Ecosystem",
-        "Governance"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.00081776,
-        "athDate": "2026-08-26",
-        "factor": 2.5,
-        "targetPrice": 0.0020444,
-        "x": 8.306179661154674,
-        "targetMcap": 87173438.60561492,
-        "athMcap": 34869375.44224596,
-        "athX": 3.3224718644618694,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Governance",
-        "median": 3017427,
-        "count": 201,
-        "x": 0.28751063600701665
-      },
-      "band": "Small"
-    },
-    {
-      "id": "pocket-network",
-      "name": "Pocket Network",
-      "symbol": "pokt",
-      "score": 36,
-      "price": 0.0052761,
-      "marketCap": 12530559,
-      "volume24h": 145490,
-      "week": -3.2083,
-      "why": [
-        "back on the radar: trading spike (4.9x normal)",
-        "small market cap ($12.53M)",
-        "trading is 4.9x its normal level",
-        "alive: code pushed today"
-      ],
-      "flags": [
-        "2.5x its old high is 1,474x away — coins this far below their peak rarely get back"
-      ],
-      "back": "trading spike (4.9x normal)",
-      "exchanges": [
-        "Upbit",
-        "Gate",
-        "DigiFinex",
-        "MEXC",
-        "KuCoin"
-      ],
-      "homepage": "https://www.pokt.network/",
-      "xHandle": "POKTnetwork",
-      "tgId": "POKTnetwork",
-      "tgMembers": 3112,
-      "website": "ok",
-      "categories": [
-        "BNB Chain Ecosystem",
-        "Solana Ecosystem",
-        "Polygon Ecosystem",
-        "Arbitrum Ecosystem",
-        "Ethereum Ecosystem",
-        "Optimism Ecosystem",
-        "DePIN",
-        "Base Ecosystem",
-        "Binance Alpha Spotlight",
-        "Base Native"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 3.11,
-        "athDate": "2022-01-15",
-        "factor": 2.5,
-        "targetPrice": 7.7749999999999995,
-        "x": 1473.6263527984686,
-        "targetMcap": 18465361957.696026,
-        "athMcap": 7386144783.078411,
-        "athX": 589.4505411193875,
-        "extreme": true
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 0,
-        "lastCode": "2026-11-30",
-        "codeDays": 0,
-        "repo": "https://github.com/pokt-network/poktroll",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "DePIN",
-        "median": 860857.5,
-        "count": 218,
-        "x": 0.0687006461563287
-      },
-      "band": "Small"
-    },
-    {
-      "id": "proton-loan",
-      "name": "Loan Protocol",
-      "symbol": "loan",
-      "score": 32,
-      "price": 0.0003005,
-      "marketCap": 10111449,
-      "volume24h": 161104,
-      "week": 25.4228,
-      "why": [
-        "small market cap ($10.11M)",
-        "trading is 2.3x its normal level",
-        "price up on the day (+7.1%) and the week (+25.4%)",
-        "climbed from #1226 to #1096 in size ranking over 10 days"
-      ],
-      "flags": [
-        "only 30% of tokens released so far — future unlocks could weigh on price"
-      ],
-      "back": null,
-      "exchanges": [
-        "Metal X"
-      ],
-      "homepage": "https://lending.metalx.com/",
-      "xHandle": "MetalXApp",
-      "tgId": "loan_protocol",
-      "tgMembers": 1606,
-      "website": "ok",
-      "categories": [
-        "Decentralized Finance (DeFi)",
-        "Made in USA"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.00278796,
-        "athDate": "2025-08-09",
-        "factor": 2.5,
-        "targetPrice": 0.006969899999999999,
-        "x": 23.194342762063226,
-        "targetMcap": 234528413.92712143,
-        "athMcap": 93811365.57084858,
-        "athX": 9.277737104825292,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Decentralized Finance (DeFi)",
-        "median": 34177381,
-        "count": 249,
-        "x": 3.3800675847744475
-      },
-      "band": "Small"
-    },
-    {
-      "id": "radix",
-      "name": "Radix",
-      "symbol": "xrd",
-      "score": 29,
-      "price": 0.00080743,
-      "marketCap": 10970280,
-      "volume24h": 128146,
-      "week": 5.4972,
-      "why": [
-        "back on the radar: trading spike (7.5x normal)",
-        "small market cap ($10.97M)",
-        "trading is 7.5x its normal level",
-        "price up on the day (+11.8%) and the week (+5.5%)",
-        "alive: code pushed 3 days ago"
-      ],
-      "flags": [
-        "already up +395.7% this month — may be late",
-        "2.5x its old high is 2,016x away — coins this far below their peak rarely get back"
-      ],
-      "back": "trading spike (7.5x normal)",
-      "exchanges": [
-        "KuCoin",
-        "Gate"
-      ],
-      "homepage": "https://www.radixdlt.com/",
-      "xHandle": "radixdlt",
-      "tgId": "radix_dlt",
-      "tgMembers": 15681,
-      "website": "ok",
-      "categories": [
-        "Smart Contract Platform",
-        "Layer 1 (L1)",
-        "DWF Labs Portfolio",
-        "Radix Ecosystem"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.651264,
-        "athDate": "2021-11-14",
-        "factor": 2.5,
-        "targetPrice": 1.6281599999999998,
-        "x": 2016.4720161500065,
-        "targetMcap": 22121262629.330093,
-        "athMcap": 8848505051.732037,
-        "athX": 806.5888064600026,
-        "extreme": true
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 3,
-        "lastCode": "2026-11-27",
-        "codeDays": 3,
-        "repo": "https://github.com/radixdlt/sargon",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": null,
-      "band": "Small"
-    },
-    {
-      "id": "soon-2",
-      "name": "SOON",
-      "symbol": "soon",
-      "score": 27,
-      "price": 0.245933,
-      "marketCap": 159816920,
-      "volume24h": 6515165,
-      "week": -6.5574,
-      "why": [
-        "94% below its all-time high, but still actively traded",
-        "climbed from #271 to #175 in size ranking over 10 days",
-        "alive: code pushed 26 days ago"
-      ],
-      "flags": [
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "LBank",
-        "HTX",
-        "Gate",
-        "CoinW",
-        "Hotcoin",
-        "Toobit",
-        "Biconomy.com",
-        "Bitget",
-        "Bitunix",
-        "BloFin",
-        "KCEX",
-        "KuCoin",
-        "MEXC",
-        "OrangeX",
-        "Kraken",
-        "Bitrue",
-        "WEEX",
-        "BTSE",
-        "TokoCrypto",
-        "Upbit",
-        "Bitkub"
-      ],
-      "homepage": "https://soo.network/",
-      "xHandle": "soon_svm",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Infrastructure",
-        "Smart Contract Platform",
-        "BNB Chain Ecosystem",
-        "Solana Ecosystem",
-        "Layer 2 (L2)",
-        "Base Ecosystem",
-        "Cross-chain Communication",
-        "Hyperliquid Ecosystem",
-        "Binance Alpha Spotlight",
-        "HyperEVM Ecosystem",
-        "Base Native"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 4.3,
-        "athDate": "2025-11-14",
-        "factor": 2.5,
-        "targetPrice": 10.75,
-        "x": 43.71109204539447,
-        "targetMcap": 6985772100.531445,
-        "athMcap": 2794308840.212578,
-        "athX": 17.48443681815779,
-        "extreme": false
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 26,
-        "lastCode": "2026-11-04",
-        "codeDays": 26,
-        "repo": "https://github.com/soonlabs/agave",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Cross-chain Communication",
-        "median": 1864315,
-        "count": 55,
-        "x": 0.011665316788735511
+        "x": 0.011673516713668886
       },
       "band": "Mid"
     },
     {
-      "id": "paparazzi-token",
-      "name": "Paparazzi Token",
-      "symbol": "paparazzi",
-      "score": 24,
-      "price": 0.00003996,
-      "marketCap": 277468,
-      "volume24h": 26789,
-      "week": 68.4423,
+      "id": "sanctum-2",
+      "name": "Sanctum",
+      "symbol": "sanc",
+      "score": 51,
+      "price": 0.07179,
+      "marketCap": 34964430,
+      "volume24h": 52816075,
+      "week": 19.3502,
       "why": [
-        "tiny market cap ($277K) — lots of room to grow",
-        "healthy trading for its size (10% of its value traded in a day)",
-        "price up on the day (+66.0%) and the week (+68.4%)",
-        "climbed from #4868 to #4144 in size ranking over 10 days"
+        "back on the radar: trading spike (28.1x normal); score up 18 since first picked (33 → 51)",
+        "trading is 28.1x its normal level",
+        "price up on the day (+54.3%) and the week (+19.4%)",
+        "89% below its all-time high, but still actively traded",
+        "climbed from #632 to #506 in size ranking over 10 days"
       ],
       "flags": [
-        "zombie: still trades, but last sign of life was 654 days ago",
-        "2.5x its old high is 3,440x away — coins this far below their peak rarely get back"
+        "couldn't check community size (no Telegram or X follower count)"
       ],
-      "back": null,
+      "back": "trading spike (28.1x normal); score up 18 since first picked (33 → 51)",
       "exchanges": [
-        "Gate"
+        "Upbit",
+        "Bybit",
+        "Gate",
+        "Ourbit",
+        "Kraken",
+        "MEXC",
+        "Bitrue",
+        "KCEX",
+        "KuCoin",
+        "Mudrex"
       ],
-      "homepage": "https://paparazzitoken.io/",
-      "xHandle": "paparazzi_token",
-      "tgId": "paparazzitoken",
-      "tgMembers": 4222,
+      "homepage": "https://www.sanctum.so/",
+      "xHandle": "sanctumso",
+      "tgId": null,
+      "tgMembers": null,
       "website": "ok",
       "categories": [
-        "SocialFi",
-        "NFT",
-        "Polygon Ecosystem",
+        "Decentralized Finance (DeFi)",
+        "Solana Ecosystem",
+        "Liquid Staking Governance Tokens",
+        "LSDFi",
+        "Liquid Staking",
         "Governance"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.054985,
-        "athDate": "2025-10-10",
+        "ath": 0.625172,
+        "athDate": "2024-11-13",
         "factor": 2.5,
-        "targetPrice": 0.1374625,
-        "x": 3440.0025025025025,
-        "targetMcap": 954490614.3643644,
-        "athMcap": 381796245.7457457,
-        "athX": 1376.001001001001,
+        "targetPrice": 1.56293,
+        "x": 21.770859451177042,
+        "targetMcap": 761205691.3205181,
+        "athMcap": 304482276.52820724,
+        "athX": 8.708343780470816,
+        "extreme": false
+      },
+      "life": {
+        "status": "unknown",
+        "lastSignDays": null,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "LSDFi",
+        "median": 4634002.5,
+        "count": 8,
+        "x": 0.1325347646164974
+      },
+      "band": "Small"
+    },
+    {
+      "id": "galatasaray-fan-token",
+      "name": "Galatasaray Fan Token",
+      "symbol": "gal",
+      "score": 49,
+      "price": 0.893349,
+      "marketCap": 8146763,
+      "volume24h": 1828724,
+      "week": 13.7048,
+      "why": [
+        "small market cap ($8.15M)",
+        "healthy trading for its size (22% of its value traded in a day)",
+        "trading is 3.3x its normal level",
+        "price up on the day (+10.6%) and the week (+13.7%)",
+        "97% below its all-time high, but still actively traded"
+      ],
+      "flags": [
+        "couldn't check community size (no Telegram or X follower count)"
+      ],
+      "back": null,
+      "exchanges": [
+        "Paribu",
+        "BtcTurk | Kripto",
+        "OKX",
+        "Gate"
+      ],
+      "homepage": "https://www.galatasaray.org/",
+      "xHandle": "GalatasaraySK",
+      "tgId": null,
+      "tgMembers": null,
+      "website": "ok",
+      "categories": [
+        "Sports",
+        "Fan Token",
+        "Solana Ecosystem",
+        "Base Ecosystem",
+        "Chiliz Ecosystem"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 33.63,
+        "athDate": "2021-05-14",
+        "factor": 2.5,
+        "targetPrice": 84.075,
+        "x": 94.1121554957805,
+        "targetMcap": 766709426.2432712,
+        "athMcap": 306683770.4973085,
+        "athX": 37.6448621983122,
+        "extreme": false
+      },
+      "life": {
+        "status": "unknown",
+        "lastSignDays": null,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Fan Token",
+        "median": 292844.5,
+        "count": 62,
+        "x": 0.035946117494764486
+      },
+      "band": "Micro"
+    },
+    {
+      "id": "sei-network",
+      "name": "Sei",
+      "symbol": "sei",
+      "score": 49,
+      "price": 0.03753973,
+      "marketCap": 252535035,
+      "volume24h": 19163616,
+      "week": 10.0349,
+      "why": [
+        "back on the radar: new exchange listing (Foxbit)",
+        "healthy trading for its size (8% of its value traded in a day)",
+        "price up on the day (+2.9%) and the week (+10.0%)",
+        "97% below its all-time high, but still actively traded",
+        "alive: code pushed today, Telegram post 1 day ago",
+        "Telegram grew 24% (1,884 → 2,331) in 61 days",
+        "newly listed on Foxbit"
+      ],
+      "flags": [],
+      "back": "new exchange listing (Foxbit)",
+      "exchanges": [
+        "KuCoin",
+        "Binance",
+        "XT.COM",
+        "BTCC",
+        "WhiteBIT",
+        "Hotcoin",
+        "Paribu",
+        "BloFin",
+        "Coinstore",
+        "LBank",
+        "OrangeX",
+        "Hibt",
+        "Bybit",
+        "Bitvavo",
+        "Phemex",
+        "Coinbase Exchange",
+        "OKX",
+        "Kraken",
+        "Bitget",
+        "BYDFi",
+        "Gate",
+        "BitKan",
+        "Ourbit",
+        "CoinTR",
+        "KCEX",
+        "Pionex",
+        "BingX",
+        "Bitrue",
+        "Bitstamp by Robinhood",
+        "MEXC",
+        "Backpack Exchange",
+        "GroveX",
+        "Bit2Me",
+        "XBO.com",
+        "Bittime",
+        "WEEX",
+        "BtcTurk | Kripto",
+        "LeveX",
+        "DigiFinex",
+        "OSL Exchange",
+        "Crypto.com Exchange",
+        "Webot",
+        "Bybit EU",
+        "Bitlo",
+        "Mudrex",
+        "TokoCrypto",
+        "Bitkub",
+        "CEX.IO",
+        "Young Platform"
+      ],
+      "homepage": "https://www.sei.io",
+      "xHandle": "SeiNetwork",
+      "tgId": "seinetwork",
+      "tgMembers": 2331,
+      "website": "ok",
+      "categories": [
+        "Smart Contract Platform",
+        "Decentralized Finance (DeFi)",
+        "Layer 1 (L1)",
+        "Parallelized EVM",
+        "Coinbase Ventures Portfolio",
+        "Multicoin Capital Portfolio",
+        "GMCI Layer 1 Index",
+        "Delphi Ventures Portfolio",
+        "Circle Ventures Portfolio",
+        "OKX Ventures Portfolio",
+        "GMCI Index",
+        "Sei Network Ecosystem",
+        "World Liberty Financial Portfolio",
+        "Made in USA"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 1.14,
+        "athDate": "2024-03-15",
+        "factor": 2.5,
+        "targetPrice": 2.8499999999999996,
+        "x": 75.91956575073927,
+        "targetMcap": 19172350194.04774,
+        "athMcap": 7668940077.619098,
+        "athX": 30.36782630029571,
+        "extreme": false
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 0,
+        "lastCode": "2026-12-01",
+        "codeDays": 0,
+        "repo": "https://github.com/sei-protocol/sei-chain",
+        "lastPost": "2026-11-30",
+        "tgDays": 1,
+        "site": "ok"
+      },
+      "peer": null,
+      "band": "Large"
+    },
+    {
+      "id": "blum",
+      "name": "Blum",
+      "symbol": "blum",
+      "score": 48,
+      "price": 0.00068823,
+      "marketCap": 278073,
+      "volume24h": 55354,
+      "week": 0.1383,
+      "why": [
+        "back on the radar: trading spike (15.1x normal)",
+        "tiny market cap ($278K) — lots of room to grow",
+        "healthy trading for its size (20% of its value traded in a day)",
+        "trading is 15.1x its normal level",
+        "price up on the day (+4.8%) and the week (+0.1%)",
+        "alive: Telegram post 1 day ago"
+      ],
+      "flags": [
+        "only 42% of tokens released so far — future unlocks could weigh on price",
+        "2.5x its old high is 607x away — coins this far below their peak rarely get back"
+      ],
+      "back": "trading spike (15.1x normal)",
+      "exchanges": [
+        "CoinW",
+        "Gate"
+      ],
+      "homepage": "https://www.blum.io/",
+      "xHandle": "Blumcrypto",
+      "tgId": "blumcrypto",
+      "tgMembers": 12242637,
+      "website": "ok",
+      "categories": [
+        "Decentralized Exchange (DEX)",
+        "Exchange-based Tokens",
+        "Decentralized Finance (DeFi)",
+        "BNB Chain Ecosystem",
+        "Telegram Apps",
+        "TON Ecosystem",
+        "Binance Alpha Spotlight",
+        "TAC Ecosystem"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.167204,
+        "athDate": "2025-06-27",
+        "factor": 2.5,
+        "targetPrice": 0.41801,
+        "x": 607.3696293390291,
+        "targetMcap": 168893094.93919182,
+        "athMcap": 67557237.97567673,
+        "athX": 242.94785173561164,
         "extreme": true
       },
       "life": {
-        "status": "zombie",
-        "lastSignDays": 654,
-        "lastCode": "2025-02-14",
-        "codeDays": 654,
-        "repo": "https://github.com/PaparazziToken/Paparazzi-Token",
+        "status": "alive",
+        "lastSignDays": 1,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
+        "lastPost": "2026-11-30",
+        "tgDays": 1,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Telegram Apps",
+        "median": 110282,
+        "count": 97,
+        "x": 0.39659370021541107
+      },
+      "band": "Micro"
+    },
+    {
+      "id": "sweatcoin",
+      "name": "SWEAT",
+      "symbol": "sweat",
+      "score": 48,
+      "price": 0.00004851,
+      "marketCap": 662831,
+      "volume24h": 74992,
+      "week": -2.0679,
+      "why": [
+        "back on the radar: trading spike (8.0x normal)",
+        "tiny market cap ($663K) — lots of room to grow",
+        "healthy trading for its size (11% of its value traded in a day)",
+        "trading is 8.0x its normal level",
+        "in a sector you're watching (Gaming (GameFi))",
+        "alive: code pushed 1 day ago"
+      ],
+      "flags": [
+        "2.5x its old high is 4,714x away — coins this far below their peak rarely get back"
+      ],
+      "back": "trading spike (8.0x normal)",
+      "exchanges": [
+        "Kraken"
+      ],
+      "homepage": "https://swe.at/",
+      "xHandle": "SweatEconomy",
+      "tgId": "sweateconomy",
+      "tgMembers": 38372,
+      "website": "ok",
+      "categories": [
+        "Sports",
+        "Gaming (GameFi)",
+        "BNB Chain Ecosystem",
+        "Solana Ecosystem",
+        "Avalanche Ecosystem",
+        "Polygon Ecosystem",
+        "Near Protocol Ecosystem",
+        "Play To Earn",
+        "Arbitrum Ecosystem",
+        "Celo Ecosystem",
+        "Move To Earn",
+        "Ethereum Ecosystem",
+        "Optimism Ecosystem",
+        "Aptos Ecosystem",
+        "Sui Ecosystem",
+        "Base Ecosystem",
+        "Gaming Governance Token",
+        "Gaming Utility Token",
+        "OKX Ventures Portfolio"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.091476,
+        "athDate": "2022-09-14",
+        "factor": 2.5,
+        "targetPrice": 0.22869,
+        "x": 4714.285714285715,
+        "targetMcap": 3124774714.2857146,
+        "athMcap": 1249909885.7142859,
+        "athX": 1885.7142857142858,
+        "extreme": true
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 1,
+        "lastCode": "2026-11-30",
+        "codeDays": 1,
+        "repo": "https://github.com/sweatco/archie-hq",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Move To Earn",
+        "median": 170896,
+        "count": 17,
+        "x": 0.2578274100034549
+      },
+      "band": "Micro"
+    },
+    {
+      "id": "common-2",
+      "name": "Common",
+      "symbol": "common",
+      "score": 48,
+      "price": 0.00002471,
+      "marketCap": 115799,
+      "volume24h": 53490,
+      "week": 17.0886,
+      "why": [
+        "back on the radar: trading spike (7.6x normal)",
+        "tiny market cap ($116K) — lots of room to grow",
+        "healthy trading for its size (46% of its value traded in a day)",
+        "trading is 7.6x its normal level",
+        "price up on the day (+16.6%) and the week (+17.1%)"
+      ],
+      "flags": [
+        "only 47% of tokens released so far — future unlocks could weigh on price",
+        "couldn't check community size (no Telegram or X follower count)",
+        "2.5x its old high is 3,709x away — coins this far below their peak rarely get back"
+      ],
+      "back": "trading spike (7.6x normal)",
+      "exchanges": [
+        "Gate",
+        "DigiFinex"
+      ],
+      "homepage": "https://landing.common.xyz/",
+      "xHandle": "commondotxyz",
+      "tgId": "https:",
+      "tgMembers": null,
+      "website": "ok",
+      "categories": [
+        "SocialFi",
+        "BNB Chain Ecosystem",
+        "Solana Ecosystem",
+        "Launchpad",
+        "Base Ecosystem",
+        "Binance Alpha Spotlight",
+        "Base Native"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.03666064,
+        "athDate": "2025-10-27",
+        "factor": 2.5,
+        "targetPrice": 0.0916516,
+        "x": 3709.0894374747068,
+        "targetMcap": 429508847.77013355,
+        "athMcap": 171803539.10805345,
+        "athX": 1483.6357749898827,
+        "extreme": true
+      },
+      "life": {
+        "status": "unknown",
+        "lastSignDays": null,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
         "name": "SocialFi",
-        "median": 157381,
+        "median": 169865,
         "count": 122,
-        "x": 0.5672041460636902
+        "x": 1.4668952236202386
       },
       "band": "Micro"
     },
     {
-      "id": "aurora-dao",
-      "name": "IDEX",
-      "symbol": "idex",
-      "score": 24,
-      "price": 0.00018016,
-      "marketCap": 180158,
-      "volume24h": 23452,
-      "week": 36.4818,
+      "id": "alethea-artificial-liquid-intelligence-token",
+      "name": "Artificial Liquid Intelligence",
+      "symbol": "ali",
+      "score": 44,
+      "price": 0.0011247,
+      "marketCap": 11098860,
+      "volume24h": 545254,
+      "week": 35.3117,
       "why": [
-        "tiny market cap ($180K) — lots of room to grow",
-        "healthy trading for its size (13% of its value traded in a day)",
-        "trading is 17.7x its normal level"
+        "back on the radar: trading spike (7.1x normal); score up 24 since first picked (20 → 44)",
+        "small market cap ($11.10M)",
+        "trading is 7.1x its normal level",
+        "price up on the day (+52.6%) and the week (+35.3%)",
+        "climbed from #1228 to #1048 in size ranking over 10 days",
+        "in a sector you're watching (Artificial Intelligence (AI))"
       ],
       "flags": [
-        "zombie: still trades, but last sign of life was 1448 days ago",
-        "couldn't check community size (no Telegram or X follower count)",
-        "2.5x its old high is 13,013x away — coins this far below their peak rarely get back"
+        "zombie: still trades, but last sign of life was 364 days ago",
+        "2.5x its old high is 447x away — coins this far below their peak rarely get back"
       ],
-      "back": null,
+      "back": "trading spike (7.1x normal); score up 24 since first picked (20 → 44)",
       "exchanges": [
-        "Gate"
+        "Gate",
+        "BingX",
+        "Crypto.com Exchange",
+        "MEXC",
+        "Gemini"
       ],
-      "homepage": "https://idex.io/",
-      "xHandle": "idexio",
-      "tgId": "IDEXChat",
-      "tgMembers": null,
+      "homepage": "https://aiprotocol.info",
+      "xHandle": "real_alethia",
+      "tgId": "the_AI_Protocol",
+      "tgMembers": 2602,
       "website": "ok",
       "categories": [
-        "Decentralized Exchange (DEX)",
-        "Exchange-based Tokens",
-        "Index",
-        "Decentralized Finance (DeFi)",
-        "Perpetuals",
+        "Artificial Intelligence (AI)",
+        "NFT",
+        "Metaverse",
+        "Solana Ecosystem",
         "Polygon Ecosystem",
         "Ethereum Ecosystem",
-        "Made in USA"
+        "Cronos Ecosystem",
+        "Base Ecosystem",
+        "Multicoin Capital Portfolio",
+        "AI Agents",
+        "Alameda Research Portfolio",
+        "DeFiance Capital Portfolio",
+        "YZi Labs (Prev. Binance Labs) Portfolio",
+        "Airdropped Tokens by NFT Projects",
+        "Governance",
+        "Base Native"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.937763,
-        "athDate": "2021-09-08",
+        "ath": 0.201312,
+        "athDate": "2022-04-01",
         "factor": 2.5,
-        "targetPrice": 2.3444075,
-        "x": 13012.919071936056,
-        "targetMcap": 2344381474.161856,
-        "athMcap": 937752589.6647424,
-        "athX": 5205.167628774422,
+        "targetPrice": 0.50328,
+        "x": 447.4793278207522,
+        "targetMcap": 4966510412.376634,
+        "athMcap": 1986604164.9506533,
+        "athX": 178.99173112830087,
         "extreme": true
       },
       "life": {
         "status": "zombie",
-        "lastSignDays": 1448,
-        "lastCode": "2022-12-13",
-        "codeDays": 1448,
-        "repo": "https://github.com/kumabid/IDEXd",
+        "lastSignDays": 364,
+        "lastCode": "2025-12-02",
+        "codeDays": 364,
+        "repo": "https://github.com/AI-Protocol-Official/.github",
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
-        "name": "Perpetuals",
-        "median": 591742,
-        "count": 101,
-        "x": 3.28457243086624
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "taiko",
-      "name": "Taiko",
-      "symbol": "taiko",
-      "score": 24,
-      "price": 0.058977,
-      "marketCap": 14875481,
-      "volume24h": 2250061,
-      "week": -5.4264,
-      "why": [
-        "small market cap ($14.88M)",
-        "healthy trading for its size (15% of its value traded in a day)",
-        "alive: code pushed today"
-      ],
-      "flags": [
-        "only 25% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)",
-        "2.5x its old high is 161x away — coins this far below their peak rarely get back"
-      ],
-      "back": null,
-      "exchanges": [
-        "LBank",
-        "Bybit",
-        "OrangeX",
-        "Bitvavo",
-        "Bitget",
-        "Toobit",
-        "MEXC",
-        "Bittime",
-        "Biconomy.com",
-        "CoinW",
-        "WEEX",
-        "Gate",
-        "KuCoin",
-        "HTX",
-        "Mudrex"
-      ],
-      "homepage": "https://taiko.xyz",
-      "xHandle": "taikoxyz",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Smart Contract Platform",
-        "BNB Chain Ecosystem",
-        "Ethereum Ecosystem",
-        "Layer 2 (L2)",
-        "Zero Knowledge (ZK)",
-        "Rollup",
-        "OKX Ventures Portfolio",
-        "Binance Alpha Spotlight"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 3.8,
-        "athDate": "2024-06-05",
-        "factor": 2.5,
-        "targetPrice": 9.5,
-        "x": 161.07974295064176,
-        "targetMcap": 2396138655.747155,
-        "athMcap": 958455462.2988623,
-        "athX": 64.43189718025671,
-        "extreme": true
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 0,
-        "lastCode": "2026-11-30",
-        "codeDays": 0,
-        "repo": "https://github.com/taikoxyz/taiko-mono",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Rollup",
-        "median": 16458259,
-        "count": 23,
-        "x": 1.1064018030744687
+        "name": "Airdropped Tokens by NFT Projects",
+        "median": 10503026,
+        "count": 11,
+        "x": 0.9463157477434619
       },
       "band": "Small"
     },
     {
-      "id": "nexo",
-      "name": "NEXO",
-      "symbol": "nexo",
-      "score": 0,
-      "price": 0.599123,
-      "marketCap": 599123095,
-      "volume24h": 3966133,
-      "week": -5.3463,
+      "id": "symbiosis-finance",
+      "name": "Symbiosis",
+      "symbol": "sis",
+      "score": 41,
+      "price": 0.01863345,
+      "marketCap": 1760399,
+      "volume24h": 147015,
+      "week": 33.173,
       "why": [
-        "back on the radar: new exchange listing (TokoCrypto)",
-        "newly listed on TokoCrypto"
+        "tiny market cap ($1.76M) — lots of room to grow",
+        "healthy trading for its size (8% of its value traded in a day)",
+        "trading is 2.5x its normal level",
+        "price up on the day (+43.6%) and the week (+33.2%)",
+        "alive: code pushed 5 days ago"
       ],
       "flags": [
-        "very little trading for its size",
-        "zombie: still trades, but last sign of life was 1901 days ago"
+        "2.5x its old high is 750x away — coins this far below their peak rarely get back"
       ],
-      "back": "new exchange listing (TokoCrypto)",
+      "back": null,
       "exchanges": [
-        "HTX",
-        "Binance",
-        "P2B",
-        "Ourbit",
-        "XT.COM",
-        "WhiteBIT",
-        "Biconomy.com",
-        "Pionex",
-        "Bybit",
-        "bitcastle",
-        "BYDFi",
-        "Bitunix",
+        "BingX",
         "MEXC",
-        "LBank",
-        "Bitbaby",
-        "Bittime",
-        "Tothemoon",
-        "Byte Exchange",
-        "BloFin",
-        "Bitexlive",
-        "WEEX",
-        "Gate",
-        "FameEX",
-        "CoinUp.io",
-        "Azbit",
-        "Bitrue",
-        "Webot",
-        "TokoCrypto",
-        "Mudrex"
+        "Gate"
       ],
-      "homepage": "https://nexo.com/",
-      "xHandle": "Nexo",
-      "tgId": "nexofinance",
-      "tgMembers": 22901,
+      "homepage": "https://symbiosis.finance/",
+      "xHandle": "symbiosis_fi",
+      "tgId": "symbiosis_finance",
+      "tgMembers": 7203,
       "website": "ok",
       "categories": [
+        "Decentralized Exchange (DEX)",
         "Exchange-based Tokens",
-        "Centralized Exchange (CEX) Token",
-        "Polygon Ecosystem",
-        "Fantom Ecosystem",
+        "Decentralized Finance (DeFi)",
+        "BNB Chain Ecosystem",
+        "DaoMaker Launchpad",
+        "Arbitrum Ecosystem",
         "Ethereum Ecosystem",
-        "Alleged SEC Securities",
-        "Energi Ecosystem",
-        "Sora Ecosystem",
-        "Crypto Card Issuer"
+        "ZkSync Ecosystem",
+        "Linea Ecosystem",
+        "Bridge Governance Tokens",
+        "DWF Labs Portfolio",
+        "Scroll Ecosystem",
+        "YZi Labs (Prev. Binance Labs) Portfolio",
+        "Robinhood Ecosystem"
       ],
       "commits": null,
       "potential": {
-        "ath": 4.07,
-        "athDate": "2021-05-12",
+        "ath": 5.59,
+        "athDate": "2022-01-16",
         "factor": 2.5,
-        "targetPrice": 10.175,
-        "x": 16.983157047884994,
-        "targetMcap": 10175001613.399921,
-        "athMcap": 4070000645.359968,
-        "athX": 6.793262819153997,
-        "extreme": false
+        "targetPrice": 13.975,
+        "x": 749.9953041438918,
+        "targetMcap": 1320290983.4196029,
+        "athMcap": 528116393.36784124,
+        "athX": 299.99812165755674,
+        "extreme": true
       },
       "life": {
-        "status": "zombie",
-        "lastSignDays": 1901,
-        "lastCode": "2021-09-16",
-        "codeDays": 1901,
-        "repo": "https://github.com/nexofinance/NEXO-Token",
+        "status": "alive",
+        "lastSignDays": 5,
+        "lastCode": "2026-11-26",
+        "codeDays": 5,
+        "repo": "https://github.com/symbiosis-finance/symbiosis-public-mcp",
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
+      "peer": {
+        "name": "Bridge Governance Tokens",
+        "median": 4645529.5,
+        "count": 16,
+        "x": 2.6389071454823596
+      },
+      "band": "Micro"
+    },
+    {
+      "id": "extended-2",
+      "name": "Extended",
+      "symbol": "xten",
+      "score": 34,
+      "price": 0.149251,
+      "marketCap": 49072569,
+      "volume24h": 19340563,
+      "week": null,
+      "why": [
+        "healthy trading for its size (39% of its value traded in a day)",
+        "on CoinGecko's trending searches",
+        "alive: Telegram post 1 day ago"
+      ],
+      "flags": [
+        "only 33% of tokens released so far — future unlocks could weigh on price"
+      ],
+      "back": null,
+      "exchanges": [
+        "Gate",
+        "Kraken",
+        "Bitvavo",
+        "LBank"
+      ],
+      "homepage": "https://extended.exchange/",
+      "xHandle": "extendedapp",
+      "tgId": "extended_updates",
+      "tgMembers": 1335,
+      "website": "ok",
+      "categories": [
+        "Decentralized Finance (DeFi)",
+        "Perpetuals",
+        "Arc Ecosystem"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.151046,
+        "athDate": "2026-11-30",
+        "factor": 2.5,
+        "targetPrice": 0.37761500000000003,
+        "x": 2.5300668002224445,
+        "targetMcap": 124156877.62852512,
+        "athMcap": 49662751.05141004,
+        "athX": 1.0120267200889776,
+        "extreme": false
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 1,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
+        "lastPost": "2026-11-30",
+        "tgDays": 1,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Perpetuals",
+        "median": 548401.5,
+        "count": 102,
+        "x": 0.011175316702901778
+      },
+      "band": "Small"
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "symbol": "river",
+      "score": 29,
+      "price": 0.891777,
+      "marketCap": 36809734,
+      "volume24h": 48930705,
+      "week": 41.5588,
+      "why": [
+        "back on the radar: trading spike (16.2x normal); score up 21 since first picked (8 → 29)",
+        "trading is 16.2x its normal level",
+        "price up on the day (+64.4%) and the week (+41.6%)",
+        "climbed from #672 to #488 in size ranking over 10 days"
+      ],
+      "flags": [
+        "only 41% of tokens released so far — future unlocks could weigh on price",
+        "website is down",
+        "zombie: still trades, but last sign of life was 176 days ago",
+        "2.5x its old high is 246x away — coins this far below their peak rarely get back"
+      ],
+      "back": "trading spike (16.2x normal); score up 21 since first picked (8 → 29)",
+      "exchanges": [
+        "Bitget",
+        "Ourbit",
+        "MEXC",
+        "LBank",
+        "Biconomy.com",
+        "Kraken",
+        "Coinone",
+        "XT.COM",
+        "Bitunix",
+        "BingX",
+        "Hotcoin",
+        "KCEX",
+        "Kanga Global"
+      ],
+      "homepage": "https://river.inc/",
+      "xHandle": "RiverdotInc",
+      "tgId": "river_inc",
+      "tgMembers": 36325,
+      "website": "dead",
+      "categories": [
+        "BNB Chain Ecosystem",
+        "Ethereum Ecosystem",
+        "Base Ecosystem",
+        "Binance Alpha Spotlight",
+        "Chain Abstraction",
+        "Binance Wallet IDO",
+        "Binance Buildkey TGE",
+        "Base Native"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 87.73,
+        "athDate": "2026-01-26",
+        "factor": 2.5,
+        "targetPrice": 219.32500000000002,
+        "x": 245.94153022560573,
+        "targetMcap": 9053042307.157507,
+        "athMcap": 3621216922.863003,
+        "athX": 98.37661209024229,
+        "extreme": true
+      },
+      "life": {
+        "status": "zombie",
+        "lastSignDays": 176,
+        "lastCode": "2026-06-08",
+        "codeDays": 176,
+        "repo": "https://github.com/Satoshi-Protocol/clear-signing-erc7730-registry",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "dead"
+      },
       "peer": null,
+      "band": "Small"
+    },
+    {
+      "id": "aero",
+      "name": "Aero",
+      "symbol": "aero",
+      "score": 28,
+      "price": 0.409876,
+      "marketCap": 324993404,
+      "volume24h": 26128783,
+      "week": -2.6574,
+      "why": [
+        "healthy trading for its size (8% of its value traded in a day)",
+        "trading is 2.0x its normal level",
+        "on CoinGecko's trending searches",
+        "alive: code pushed 26 days ago"
+      ],
+      "flags": [
+        "only 37% of tokens released so far — future unlocks could weigh on price",
+        "couldn't check community size (no Telegram or X follower count)"
+      ],
+      "back": null,
+      "exchanges": [
+        "Coinbase Exchange",
+        "Binance",
+        "Kraken",
+        "OKX",
+        "Bitget",
+        "KuCoin",
+        "Gate",
+        "BingX"
+      ],
+      "homepage": "https://app.aero.xyz/",
+      "xHandle": "aeroxyz",
+      "tgId": null,
+      "tgMembers": null,
+      "website": "ok",
+      "categories": [
+        "Decentralized Exchange (DEX)",
+        "Decentralized Finance (DeFi)",
+        "Base Ecosystem"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.784548,
+        "athDate": "2026-10-23",
+        "factor": 2.5,
+        "targetPrice": 1.96137,
+        "x": 4.785276522655632,
+        "targetMcap": 1555183306.179137,
+        "athMcap": 622073322.4716549,
+        "athX": 1.914110609062253,
+        "extreme": false
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 26,
+        "lastCode": "2026-11-05",
+        "codeDays": 26,
+        "repo": "https://github.com/dromos-labs/metadex-public",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Decentralized Exchange (DEX)",
+        "median": 626544,
+        "count": 249,
+        "x": 0.0019278668191062733
+      },
       "band": "Large"
     }
   ]
