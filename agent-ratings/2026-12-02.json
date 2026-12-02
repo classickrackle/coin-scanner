@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-02",
+ "ratings": {
+  "stonk-3": "caution",
+  "monad": "caution",
+  "neon": "skip",
+  "logicnet": "caution",
+  "level-114": "caution",
+  "resolv": "skip",
+  "interfold": "caution",
+  "gradients": "caution",
+  "montra": "caution",
+  "embercurve": "skip",
+  "credible-finance": "caution",
+  "elizaos": "skip",
+  "zeus-network": "skip",
+  "tolly": "skip",
+  "falcon-finance-ff": "skip",
+  "ix-swap": "skip",
+  "connect-token-wct": "skip",
+  "hivemapper": "skip",
+  "acurast": "caution",
+  "matrixdock-gold": "skip",
+  "stablecorp-qcad": "skip",
+  "loosh": "skip",
+  "cjournal-2": "skip",
+  "ika": "skip",
+  "argus-2": "skip",
+  "liquidlaunch": "skip"
+ },
+ "conviction": {
+  "stonk-3": "low",
+  "monad": "medium",
+  "logicnet": "low",
+  "level-114": "low",
+  "interfold": "low",
+  "gradients": "low",
+  "montra": "low",
+  "credible-finance": "low",
+  "acurast": "low"
+ },
+ "cases": {
+  "stonk-3": {
+   "upside": "A real Solana launchpad that burns its own token with most of its fees (about 22% of supply burned by Nov 16); a revival in launch activity would feed straight into buybacks.",
+   "cheap": "Fees fell about 95% from the September peak, so the market is pricing a fading fad; this week's +72% has no news behind it.",
+   "wrongIf": "Daily platform fees stay under about $100K through December, or the spike fully reverses within a week.",
+   "vsScanner": "Scanner calls it a zombie and the spike is unexplained; I agree the spike is not a reason, but the business is still running."
+  },
+  "monad": {
+   "upside": "Binance spot listing went live Dec 2 with an 850M MON marketing budget, which brings new buyers and visibility.",
+   "cheap": "The Nov 24 unlock more than doubled circulating supply and the price sits about 62% under the public-sale price, so holders are scared of insider selling.",
+   "wrongIf": "Price makes a new low under $0.0090 after the listing, or the Dec 24 monthly unlock pushes it lower.",
+   "vsScanner": "The volume jump is the Binance listing, which is real, but it is already priced in today and monthly unlocks keep coming.",
+   "catalystDate": "2026-12-02"
+  },
+  "logicnet": {
+   "upside": "Subnet token tied to the 0xMarkets perps exchange; a mainnet launch would be the event.",
+   "cheap": "Not cheap so much as illiquid: tiny market cap and only thousands of dollars of daily trading.",
+   "wrongIf": "The 0xMarkets exchange is not live on mainnet by the end of December 2026.",
+   "vsScanner": "The scanner's $41 all-time high on Nov 12 looks like a bad price print; other trackers show about $1.40 that day."
+  },
+  "level-114": {
+   "upside": "Subnet 114 now appears to run SOMA (AI-agent tooling), with an agent app called Bitts reportedly going live around Nov 30.",
+   "cheap": "The scanner still lists it under the old Level 114 gaming name with a dead website, so most people looking at the label see a dead project.",
+   "wrongIf": "Bitts launch cannot be confirmed, or trading falls back to normal within a week.",
+   "vsScanner": "Scanner's name and website are out of date; the subnet appears to have changed hands, so its numbers may not describe the current project."
+  },
+  "interfold": {
+   "upside": "Privacy-compute network from Gnosis Guild with Network Alpha live; governance and a larger node committee are in the works but undated.",
+   "cheap": "About 72% of tokens are still to unlock, so buyers are waiting.",
+   "wrongIf": "Governance or node launch slips past year-end, or the price makes a new low.",
+   "vsScanner": "The 12x trading spike looks like Korean exchange flow with no news behind it."
+  },
+  "gradients": {
+   "upside": "Real AutoML training product from a named team; no dated catalyst.",
+   "cheap": "Its share of network rewards fell from 6.7% to 1.3% this year, so the decline is earned.",
+   "wrongIf": "Reward share keeps falling or the price makes a new low.",
+   "vsScanner": "The 21x spike has no explanation I could find."
+  },
+  "montra": {
+   "upside": "Leading launchpad on Kinetiq's new Elysium chain (live Nov 9), with real fees ($827K in 30 days) feeding buybacks and an airdrop still to come.",
+   "cheap": "Not cheap: up about 400% this week and at an all-time high, three weeks after launch.",
+   "wrongIf": "Elysium launch activity stalls and 30-day fees drop under $300K, or the price falls back under $0.015.",
+   "vsScanner": "The scanner sees strong numbers; I see heavy KOL promotion, an anonymous team and a rival's claim of a hidden 3% wallet."
+  },
+  "credible-finance": {
+   "upside": "Real stablecoin payments business (a partnership with OwlTing, which is listed on Nasdaq), with active loans of about $14M.",
+   "cheap": "Trades thinly on MetaDAO only, so few people can buy it.",
+   "wrongIf": "Daily trading falls below $100K or no payment-volume update by January.",
+   "vsScanner": "The 10x volume spike has no news; on-chain TVL fell 94% in October."
+  },
+  "acurast": {
+   "upside": "Phone-based compute network; no dated catalyst found.",
+   "cheap": "No clear reason.",
+   "wrongIf": "Price falls back below its first-pick price of about $0.096.",
+   "vsScanner": "Scanner score fell from 58 to 22; I agree it has faded."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a fresh dated catalyst that is not already priced in; Monad's Binance listing happened today with unlocks still coming, and Montra already ran 400% this week.",
+ "athCheck": {
+  "stonk-3": "unlikely",
+  "monad": "unlikely",
+  "neon": "unlikely",
+  "logicnet": "unlikely",
+  "level-114": "stretch",
+  "resolv": "unlikely",
+  "interfold": "unlikely",
+  "gradients": "unlikely",
+  "montra": "stretch",
+  "embercurve": "unlikely",
+  "credible-finance": "stretch"
+ },
+ "lifeCheck": {
+  "stonk-3": "alive",
+  "monad": "alive",
+  "neon": "dead",
+  "logicnet": "quiet",
+  "level-114": "quiet",
+  "resolv": "zombie",
+  "interfold": "alive",
+  "gradients": "alive",
+  "montra": "alive",
+  "embercurve": "zombie",
+  "credible-finance": "alive"
+ },
+ "news": {
+  "stonk-3": {
+   "text": "Reported about $40M lifetime revenue and 226M STONK burned, but fees had fallen sharply since September.",
+   "date": "2026-11-16",
+   "url": "https://www.tokenpost.com/news/business/59084"
+  },
+  "monad": {
+   "text": "Binance listed MON for spot trading with 850M MON set aside for marketing, after the Nov 24 unlock of 16.6B MON.",
+   "date": "2026-12-02",
+   "url": "https://crypto.news/binance-to-list-monad-with-850-million-mon-set-aside-for-marketing/"
+  },
+  "neon": {
+   "text": "Neon EVM is winding down: team support ended Oct 1, users must withdraw by Dec 31, and Coinbase suspended trading Nov 16.",
+   "date": "2026-11-16",
+   "url": "https://altcoinbuzz.io/coinbase-suspends-neon-and-synd-trading-on-16-november"
+  },
+  "logicnet": {
+   "text": "No news; mainnet launch of the 0xMarkets exchange still unconfirmed."
+  },
+  "level-114": {
+   "text": "Subnet 114 appears to now be SOMA by Dendrite; its Bitts agent app reportedly went live around Nov 30 (unconfirmed).",
+   "date": "2026-11-30",
+   "url": "https://taodaily.io/how-soma-sn114-is-empowering-the-infrastructure-layer-for-ai-agents/"
+  },
+  "resolv": {
+   "text": "Made a new all-time low on Nov 14; protocol still crippled by the March exploit and carrying a Binance monitoring tag.",
+   "date": "2026-11-14",
+   "url": "https://beincrypto.com/binance-monitoring-tag-seven-tokens-delisting/"
+  },
+  "interfold": {
+   "text": "No news in the last 30 days."
+  },
+  "gradients": {
+   "text": "No news in the last 30 days."
+  },
+  "montra": {
+   "text": "Project said users had traded over $150M and launched over 120K tokens since its Nov 10 launch.",
+   "date": "2026-11-29",
+   "url": "https://defillama.com/protocol/montra"
+  },
+  "embercurve": {
+   "text": "No news in the last 30 days."
+  },
+  "credible-finance": {
+   "text": "No news in the last 30 days."
+  },
+  "elizaos": {
+   "text": "Up about 77-116% in a day on chart-pattern trading with no fundamental news; flagged for fake-looking volume."
+  },
+  "zeus-network": {
+   "text": "No news; spike flagged as fake-looking volume."
+  },
+  "tolly": {
+   "text": "No news in the last 30 days."
+  },
+  "falcon-finance-ff": {
+   "text": "A scheduled ecosystem unlock of about 75M FF hit on Nov 28.",
+   "date": "2026-11-28",
+   "url": "https://defillama.com/unlocks/falcon-finance"
+  },
+  "ix-swap": {
+   "text": "No news in the last 30 days."
+  },
+  "connect-token-wct": {
+   "text": "No news in the last 30 days."
+  },
+  "hivemapper": {
+   "text": "No notice found for the Gate and XBO delistings; Bee Maps cut ties with the Hivemapper Foundation in July."
+  },
+  "acurast": {
+   "text": "No news in the last 30 days."
+  },
+  "matrixdock-gold": {
+   "text": "No news in the last 30 days."
+  },
+  "stablecorp-qcad": {
+   "text": "No news in the last 30 days."
+  },
+  "loosh": {
+   "text": "No news in the last 30 days."
+  },
+  "cjournal-2": {
+   "text": "No news in the last 30 days."
+  },
+  "ika": {
+   "text": "Made a new all-time low on Dec 1; today's jump looks like a bounce with no news."
+  },
+  "argus-2": {
+   "text": "No news in the last 30 days."
+  },
+  "liquidlaunch": {
+   "text": "No news in the last 30 days."
+  }
+ },
+ "sectorNews": {
+  "AI": "Bittensor subnet revenue was reported at about $70M a year in early November and Grayscale is still pushing to turn its Bittensor trust into an ETF, but TAO slipped back to about $172 by Nov 25 and the mood is cautious. Subnet tokens are thin and their data is unreliable, so sector news does little for the small ones on today's list."
+ }
+}
