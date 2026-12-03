@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-03",
+ "ratings": {
+  "gittensor": "caution",
+  "euler": "caution",
+  "algorand": "caution",
+  "starknet": "caution",
+  "gods-unchained": "skip",
+  "fogo": "skip",
+  "cellframe": "skip",
+  "stepn": "skip",
+  "sealcoin": "skip",
+  "coinweb": "skip",
+  "claus-2": "skip",
+  "moonft": "skip",
+  "digimaaya": "skip",
+  "avalon-2": "skip",
+  "storb": "skip",
+  "index-cooperative": "skip",
+  "zklink": "skip",
+  "frankencoin": "skip",
+  "nimiq-2": "skip",
+  "aussie-dollar-token": "skip",
+  "gaia-2": "skip",
+  "qanplatform": "skip",
+  "truefi": "skip",
+  "embercurve": "skip",
+  "river": "skip"
+ },
+ "conviction": {
+  "gittensor": "low",
+  "euler": "low",
+  "algorand": "low",
+  "starknet": "low"
+ },
+ "cases": {
+  "algorand": {
+   "upside": "Algorand opened itself to Ethereum-style apps on Dec 1 (wallet support for Ethereum tokens, a Solidity compiler in early testing), with the full compiler due in early 2027; it is also the go-to 'quantum-safe' name after today's NSA warning.",
+   "cheap": "It isn't cheap today: it jumped about 18% in a day on quantum fear while Bitcoin fell, so the narrative is already priced in for now.",
+   "wrongIf": "Price falls back below $0.08 (the Dec 2 level) within two weeks, showing the quantum spike was a one-day rotation.",
+   "vsScanner": "Scanner reads the spike and trending status as strength; I read it as a narrative jump on a market-wide scare, not project news.",
+   "catalystDate": "2027-01"
+  },
+  "starknet": {
+   "upside": "Starknet's proofs are hash-based and quantum-resistant, which put it in today's rotation; the Q4 roadmap lists validator decentralisation and a Bitcoin bridge (strkBTC), neither with a firm date.",
+   "cheap": "Monthly investor and team unlocks keep adding supply, so buyers stay away despite a big ecosystem.",
+   "wrongIf": "Price makes a new low under $0.026 or the Q4 roadmap items slip into 2027 without a date.",
+   "vsScanner": "Scanner sees a 7x trading spike; the week is flat (+0.4%), so the spike was one quantum-fear day, not a trend."
+  },
+  "euler": {
+   "upside": "Euler is a real lending protocol with about $1B deposited; a new maintainer (Euler Technologies) took over on Nov 18, which could refocus growth on institutions.",
+   "cheap": "Market is wary: the founder stepped back and 15% of the supply is being granted to the new maintainer (3% up front, then 0.5% a month for two years), a steady new sell flow.",
+   "wrongIf": "Price keeps sliding while the monthly grant tokens hit the market, or deposits drop below $800M.",
+   "vsScanner": "Disagree: the 'new listings' (OrangeX, WEEX, KCEX) are minor exchanges, and on Nov 30 the scanner itself flagged the trading as fake-looking."
+  },
+  "gittensor": {
+   "upside": "A Bittensor subnet that pays developers for merged open-source code; owned by Ventura Labs. No dated event found.",
+   "cheap": "Tiny, subnet-only token that most investors can't easily buy.",
+   "wrongIf": "Daily trading falls back under $100K or no code push by mid-January.",
+   "vsScanner": "A 125x volume spike with +40% in a day and no news is the kind of move that has reversed before (lesson from NEM and the November back-spikes)."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst that hasn't already moved the price: today's moves are a quantum-fear rotation (Algorand, Starknet, Cellframe, QAIT) during a Bitcoin crash, plus unexplained spikes.",
+ "athCheck": {
+  "gittensor": "stretch",
+  "euler": "unlikely",
+  "algorand": "unlikely",
+  "starknet": "unlikely",
+  "gods-unchained": "unlikely",
+  "fogo": "unlikely",
+  "cellframe": "unlikely",
+  "stepn": "unlikely",
+  "sealcoin": "unlikely",
+  "coinweb": "unlikely"
+ },
+ "lifeCheck": {
+  "gittensor": "quiet",
+  "euler": "alive",
+  "algorand": "alive",
+  "starknet": "alive",
+  "gods-unchained": "quiet",
+  "fogo": "quiet",
+  "cellframe": "quiet",
+  "stepn": "quiet",
+  "sealcoin": "zombie",
+  "coinweb": "zombie"
+ },
+ "news": {
+  "algorand": {
+   "text": "Algorand opened its network to Ethereum-style apps (Solidity compiler early access, wallet support for Ethereum tokens); a day later ALGO jumped about 18% as an NSA warning about encryption sent investors to 'quantum-safe' coins.",
+   "date": "2026-12-01",
+   "url": "https://www.prnewswire.com/news-releases/algorand-opens-its-network-wallets-and-post-quantum-security-to-the-evm-ecosystem-302954220.html"
+  },
+  "starknet": {
+   "text": "No Starknet-specific news in the last 30 days; today's jump coincides with the quantum-fear rotation after the NSA warning.",
+   "date": "2026-12-03",
+   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"
+  },
+  "euler": {
+   "text": "The Euler Foundation handed protocol upkeep to a new firm, Euler Technologies, which gets 15% of the EUL supply over two years; the founder stepped back.",
+   "date": "2026-11-18",
+   "url": "https://ffnews.com/news/euler-foundation-appoints-euler-technologies-to-lead-next-phase-of-network-growt-3759c5a9"
+  },
+  "gittensor": {
+   "text": "No news in the last 30 days"
+  },
+  "gods-unchained": {
+   "text": "No news in the last 30 days"
+  },
+  "fogo": {
+   "text": "No news in the last 30 days; the chain was halted in August after an attacker took 400M FOGO from foundation wallets (237M later recovered).",
+   "date": "2026-08-29",
+   "url": "https://www.theblock.co/news/defi/2026-08-29-layer-1-blockchain-fogo-halts-mainnet-after-attacker-receives-400-million-fogo-tokens-413064"
+  },
+  "cellframe": {
+   "text": "No project news in the last 30 days; the +57% day matches the quantum-safe rotation (Cellframe markets itself as quantum-resistant). A community vote on 2026 reward emissions is due in December."
+  },
+  "stepn": {
+   "text": "No news in the last 30 days; the MAX (MaiCoin) listing could not be confirmed, and a GMT unlock (about 51M tokens) happened Nov 7."
+  },
+  "sealcoin": {
+   "text": "No news in the last 30 days; last real news was the WISeKey launch and $4M investment in June."
+  },
+  "coinweb": {
+   "text": "No news in the last 30 days; mainnet launch never confirmed."
+  },
+  "claus-2": {
+   "text": "No news found; +93% day on a token with no centralized exchange listing."
+  },
+  "moonft": {
+   "text": "No news found; -47% in a day on a 700x volume burst."
+  },
+  "digimaaya": {
+   "text": "No news found behind the volume jump."
+  },
+  "avalon-2": {
+   "text": "No news in the last 30 days; scanner now marks it zombie."
+  },
+  "storb": {
+   "text": "No news found."
+  },
+  "index-cooperative": {
+   "text": "No news found."
+  },
+  "zklink": {
+   "text": "No news found."
+  },
+  "frankencoin": {
+   "text": "No news found; this is a Swiss-franc stablecoin, not a coin to rate."
+  },
+  "nimiq-2": {
+   "text": "No news found."
+  },
+  "aussie-dollar-token": {
+   "text": "No news found; Australian-dollar stablecoin."
+  },
+  "gaia-2": {
+   "text": "No news found."
+  },
+  "qanplatform": {
+   "text": "No QAN-specific news; the +80% day matches the quantum-safe rotation after the NSA warning.",
+   "date": "2026-12-03",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+  },
+  "truefi": {
+   "text": "No new news; TRU is being swapped into a new Brila token after Binance and Coinbase dropped it in spring, and the old token now fails the trading filter."
+  },
+  "embercurve": {
+   "text": "No news found."
+  },
+  "river": {
+   "text": "No news found; website was down on Dec 1."
+  }
+ },
+ "sectorNews": {
+  "AI": "AI tokens bounced in late November but sit near multi-year lows for leaders like TAO and NEAR; Bittensor's first halving (daily emissions cut in half) is expected mid-December. That supports subnet tokens on paper, but small AI coins remain thin and spike-driven.",
+  "Gaming": "No dated GameFi news this week; recent coverage is about shutdowns (Ragnarok: Monster World closing Dec 29) and a few new token launches. Older gaming tokens like GODS and GMT get no fresh money; their spikes are trading, not news.",
+  "DeFi": "No major lending news this week; the backdrop is today's crash, with Bitcoin under $53K on quantum fears and ETH down about 10%. Falling collateral prices hurt small DeFi tokens more than help them.",
+  "Infrastructure": "Today's story is quantum risk: an NSA call to speed up post-quantum encryption, backed by big tech, knocked Bitcoin to a two-year low while 'quantum-safe' chains (Algorand, QRL, QAN, Starknet, Cellframe) jumped. These are narrative moves on a scare; history says such one-day rotations often fade.",
+  "NFT": "Same two coins as Gaming (Gods Unchained, GMT); no NFT-specific news found this week."
+ },
+ "athMcap": {}
+}
