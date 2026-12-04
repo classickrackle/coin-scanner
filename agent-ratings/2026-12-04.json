@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-04",
+ "ratings": {
+  "storj": "skip",
+  "qubitcoin-2": "skip",
+  "ambire-wallet": "caution",
+  "marblex": "skip",
+  "zksync": "caution",
+  "xraders": "skip",
+  "polariscloud-ai": "skip",
+  "enjincoin": "skip",
+  "everything": "skip",
+  "bitget-token": "caution",
+  "aleph-zero": "skip",
+  "jagent": "skip",
+  "coinmarketcap-20-index-dtf": "skip",
+  "ampleforth-governance-token": "skip",
+  "smardex": "skip",
+  "orbiter-finance": "skip",
+  "dippy-speech": "skip",
+  "darkswap": "skip",
+  "deep": "skip",
+  "airswap": "skip",
+  "big-time": "skip",
+  "staynex": "skip",
+  "ai-router-protocol": "skip",
+  "truefi": "skip",
+  "cellframe": "skip"
+ },
+ "conviction": {
+  "ambire-wallet": "low",
+  "zksync": "low",
+  "bitget-token": "low"
+ },
+ "cases": {
+  "ambire-wallet": {
+   "upside": "A working smart wallet whose swap and bridge fees fund token buybacks; a planned move to a new staking contract could tighten supply, but it has no date.",
+   "cheap": "Tiny, wallet tokens are out of favour, and the wallet's own rewards season missed its volume target, so few people are watching.",
+   "wrongIf": "Price gives back the spike and trading falls back under $30K a day within a week.",
+   "vsScanner": "Scanner sees a 14.5x trading spike; I found no news behind it, so it is unexplained, not a catalyst."
+  },
+  "zksync": {
+   "upside": "Matter Labs is pitching ZKsync to banks and institutions (private Prividium chains, a central bank test); a named institutional launch on ZKsync could re-rate the token, but none is dated.",
+   "cheap": "Supply keeps growing (about 11B of 21B tokens out) and Ethereum's own scaling has weakened the case for layer-2 tokens, so buyers stay away.",
+   "wrongIf": "Price makes a new low under $0.005 or no institutional launch is named by end of Q1 2027.",
+   "vsScanner": "Scanner sees a 6.6x trading spike, but the week is -16% and I found no news from the last 30 days; this is selling, not interest."
+  },
+  "bitget-token": {
+   "upside": "Bitget burns BGB every quarter from exchange profits; the next burn report, likely in early January, is the only dated event.",
+   "cheap": "It isn't clearly cheap: it is a top exchange's token that has drifted down with trading volumes, and the market knows exactly what it is.",
+   "wrongIf": "The next quarterly burn is smaller than the last one, or price breaks under $1.30.",
+   "vsScanner": "Agree with the scanner that the business is real; its 'quiet' life label just reflects no public code, which is normal for an exchange.",
+   "catalystDate": "2027-01"
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin on today's list has a dated, verified catalyst; three of the seven 'back' coins came back on unexplained trading spikes and one (Storj) is in bankruptcy.",
+ "athCheck": {
+  "storj": "unlikely",
+  "qubitcoin-2": "unlikely",
+  "ambire-wallet": "unlikely",
+  "marblex": "unlikely",
+  "zksync": "unlikely",
+  "xraders": "unlikely",
+  "polariscloud-ai": "unlikely",
+  "enjincoin": "unlikely",
+  "everything": "unlikely",
+  "bitget-token": "stretch"
+ },
+ "lifeCheck": {
+  "storj": "alive",
+  "qubitcoin-2": "quiet",
+  "ambire-wallet": "alive",
+  "marblex": "quiet",
+  "zksync": "alive",
+  "xraders": "zombie",
+  "polariscloud-ai": "dead",
+  "enjincoin": "alive",
+  "everything": "quiet",
+  "bitget-token": "alive"
+ },
+ "news": {
+  "storj": {
+   "text": "Storj Labs, owned by Inveniam, filed for Chapter 11 bankruptcy on July 26, 2026; it has floated a token-for-equity swap but no court-approved plan yet.",
+   "date": "2026-07-27",
+   "url": "https://www.theblock.co/news/business/2026-07-27-storj-token-falls-20-as-decentralized-storage-firm-files-for-chapter-11-bankruptcy-amid-crypto-shutdown-wave-409712"
+  },
+  "qubitcoin-2": {
+   "text": "No news in the last 30 days"
+  },
+  "ambire-wallet": {
+   "text": "No news in the last 30 days"
+  },
+  "marblex": {
+   "text": "No news in the last 30 days; a September report said MBX is down about 99% from its first listing price."
+  },
+  "zksync": {
+   "text": "No news in the last 30 days"
+  },
+  "xraders": {
+   "text": "No news in the last 30 days"
+  },
+  "polariscloud-ai": {
+   "text": "Bittensor subnet 49 was reportedly deregistered from Polaris Cloud and taken over by Nepher AI (date unclear).",
+   "url": "https://taodaily.io/bittensor-subnet-49-takeover-polaris-deregistered-nepher-ai-assumes-ownership"
+  },
+  "enjincoin": {
+   "text": "Enjin's Fort Canning upgrade went live on its relay chain on Nov 9, 2026, adding penalties for bad validators.",
+   "date": "2026-11-09",
+   "url": "https://coinranking.com/news/enjin-fort-canning-upgrade-goes-live-relaychain-dispute-slashing"
+  },
+  "everything": {
+   "text": "No news in the last 30 days"
+  },
+  "bitget-token": {
+   "text": "No news in the last 30 days"
+  },
+  "aleph-zero": {
+   "text": "No news found behind the 80% one-day drop."
+  },
+  "jagent": {
+   "text": "No news in the last 30 days"
+  },
+  "coinmarketcap-20-index-dtf": {
+   "text": "No news in the last 30 days"
+  },
+  "ampleforth-governance-token": {
+   "text": "Coinbase suspended FORTH trading on Nov 23, 2026 after it failed listing standards.",
+   "date": "2026-11-23",
+   "url": "https://cryptobriefing.com/coinbase-suspends-forth-trading-november-23/"
+  },
+  "smardex": {
+   "text": "No new news; the team's new token EV (Everything) has replaced SMARDEX as the focus."
+  },
+  "orbiter-finance": {
+   "text": "No news found; the scanner shows it dropped off Bithumb, DigiFinex and Mudrex."
+  },
+  "dippy-speech": {
+   "text": "No news in the last 30 days"
+  },
+  "darkswap": {
+   "text": "No news in the last 30 days"
+  },
+  "deep": {
+   "text": "No news found; the scanner now flags most DEEP tokens as not yet released."
+  },
+  "airswap": {
+   "text": "No news found behind the 59% one-day drop."
+  },
+  "big-time": {
+   "text": "No news found behind the 43% one-day jump."
+  },
+  "staynex": {
+   "text": "No news in the last 30 days"
+  },
+  "ai-router-protocol": {
+   "text": "No news in the last 30 days"
+  },
+  "truefi": {
+   "text": "No news in the last 30 days"
+  },
+  "cellframe": {
+   "text": "No project news found; the rise matches this week's rotation into quantum-resistant coins."
+  }
+ },
+ "sectorNews": {
+  "Gaming": "I found no dated gaming-sector news from the last 7 days; the latest data I could find has Web3 gaming tokens worth about 69% less than a year earlier. Without a sector wave, small gaming coins have no tailwind.",
+  "NFT": "No dated NFT-sector news turned up for the last 7 days. The same weak backdrop as gaming applies.",
+  "Infrastructure": "The only live theme is quantum fear: quantum-resistant chains jumped this week (Cellframe +139% in seven days; Algorand and Starknet spiked on Dec 3), but I couldn't confirm a dated trigger. Ordinary layer-1 and layer-2 tokens haven't benefited, and the debate over whether layer 2s still matter keeps weighing on tokens like ZKsync."
+ },
+ "athMcap": {}
+}
