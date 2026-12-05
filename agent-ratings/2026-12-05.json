@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-05",
+ "ratings": {
+  "melon": "skip",
+  "chirp-token": "skip",
+  "mantle": "caution",
+  "zencash": "caution",
+  "overtake": "skip",
+  "bitquant": "skip",
+  "edu-coin": "skip",
+  "radiant-capital": "skip",
+  "imo": "skip",
+  "internet-computer": "skip",
+  "polkadot": "skip",
+  "rujira": "skip",
+  "aster-2": "caution",
+  "hash-2": "caution",
+  "plasma": "skip",
+  "morpho": "caution",
+  "compound-governance-token": "skip",
+  "hyperwave": "skip",
+  "kyve-network": "skip",
+  "sodax": "skip",
+  "lympid": "skip",
+  "archai": "skip",
+  "stablecorp-qcad": "skip",
+  "the-root-network": "skip",
+  "digimaaya": "skip",
+  "acala": "skip",
+  "higher-fun": "skip",
+  "river": "skip",
+  "jagent": "skip",
+  "lab": "skip",
+  "ravedao": "skip",
+  "ambire-wallet": "skip"
+ },
+ "conviction": {
+  "mantle": "low",
+  "zencash": "low",
+  "aster-2": "low",
+  "hash-2": "low",
+  "morpho": "medium"
+ },
+ "cases": {
+  "mantle": {
+   "upside": "A real, funded Layer 2 with a large Bybit-linked treasury and a real-world-asset push; trading jumped to almost 16 times normal today, which could be the start of a re-rating if a real reason surfaces.",
+   "cheap": "It fell about 90% from its October 2025 high with the whole market; the volume spike has no news behind it that I could find, so the market may simply be dumping it.",
+   "wrongIf": "No announcement explains the volume spike within a week and the price makes a new low below $0.25.",
+   "vsScanner": "The scanner likes the 53%-of-value daily trading; with no news, that looks like crash selling, not demand."
+  },
+  "zencash": {
+   "upside": "Horizen moved its home to Base after shutting its own Layer 3 on 2026-11-05 and plans a new ZEN staking program on Base; a dated staking launch could bring holders back.",
+   "cheap": "Holders were shaken by the forced L3 shutdown and the token is down 46% since the scanner first picked it; the market is ignoring a team that is still shipping.",
+   "wrongIf": "The Base staking program has no launch date by the end of January 2027 or daily trading falls under $5M.",
+   "vsScanner": "The score jump and 3.9x volume came in a market-wide sell-off; I see a project recovering from a setback, not a breakout.",
+   "catalystDate": "2027-01"
+  },
+  "aster-2": {
+   "upside": "Aster spends almost all of its trading fees buying back its own token and switched to a staking-only emission model that cut monthly new supply by about 97%.",
+   "cheap": "Perpetual-exchange tokens are being sold hard in the crash, and two-thirds of the supply still is not circulating, which scares buyers.",
+   "wrongIf": "Buyback reports stop or shrink, or daily exchange fees fall enough that buybacks drop under $1M a day.",
+   "vsScanner": "The scanner flags only 33% released; the staking switch softens that, but I could not confirm the switch is in force today."
+  },
+  "hash-2": {
+   "upside": "Figure, which holds about a quarter of the supply, is running the foundation and promised new fees that pay token holders; a dated fee-model vote would be the catalyst.",
+   "cheap": "It trades almost only on Figure's own exchange with about $40K a day, so few people can buy it at all.",
+   "wrongIf": "No fee-model date by year end, or a token migration is confirmed.",
+   "vsScanner": "The 32x trading spike is from a tiny base ($40K a day for a $337M coin); I disagree that this is meaningful interest."
+  },
+  "morpho": {
+   "upside": "Morpho is the strongest lender on this list: deposits around $17B in October 2026 and its fixed-rate product Midnight passed $100M on 2026-10-26; continued deposit growth while rivals shrink is the case.",
+   "cheap": "All DeFi tokens are being sold in a market down about 40% in a month; the business is growing while the token falls with the sector.",
+   "wrongIf": "Deposits drop below $10B or the price breaks below $1.00.",
+   "vsScanner": "Agree with the scanner on quality; it is not cheap on any measure I can check, and I found no dated event, so it stays caution."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst, and in a market down about 21% this week every trading spike on today's list looks like selling rather than new buyers.",
+ "athCheck": {
+  "melon": "unlikely",
+  "chirp-token": "unlikely",
+  "mantle": "unlikely",
+  "zencash": "unlikely",
+  "overtake": "unlikely",
+  "bitquant": "unlikely",
+  "edu-coin": "unlikely",
+  "radiant-capital": "unlikely",
+  "imo": "unlikely",
+  "internet-computer": "unlikely",
+  "polkadot": "unlikely",
+  "rujira": "unlikely",
+  "aster-2": "unlikely",
+  "hash-2": "unlikely",
+  "plasma": "unlikely",
+  "compound-governance-token": "unlikely",
+  "morpho": "stretch"
+ },
+ "lifeCheck": {
+  "melon": "alive",
+  "chirp-token": "quiet",
+  "mantle": "alive",
+  "zencash": "alive",
+  "overtake": "quiet",
+  "bitquant": "quiet",
+  "edu-coin": "quiet",
+  "radiant-capital": "zombie",
+  "imo": "zombie",
+  "internet-computer": "alive",
+  "polkadot": "alive",
+  "rujira": "quiet",
+  "aster-2": "alive",
+  "hash-2": "alive",
+  "plasma": "alive",
+  "morpho": "alive",
+  "compound-governance-token": "alive"
+ },
+ "news": {
+  "melon": {
+   "text": "Binance delisted MLN in May 2026; no news found for today's 13x trading spike.",
+   "date": "2026-05-13",
+   "url": "https://www.coingecko.com/en/coins/enzyme/usd"
+  },
+  "chirp-token": {
+   "text": "No news in the last 30 days"
+  },
+  "mantle": {
+   "text": "No news in the last 30 days; the latest item is the fourth budget cycle proposal (40M USDx and 150M MNT) in late October.",
+   "date": "2026-10-28",
+   "url": "https://www.kucoin.com/news/flash/mantle-announces-fourth-budget-cycle-with-40m-usdx-and-150m-mnt-allocation"
+  },
+  "zencash": {
+   "text": "Horizen shut down its Layer 3 on Base's Denim upgrade and moved its ecosystem to Base, with a new staking program planned.",
+   "date": "2026-11-05",
+   "url": "https://www.bitrue.com/blog/horizen-l3-shutdown-zen-migration"
+  },
+  "overtake": {
+   "text": "No news in the last 30 days; monthly unlocks continue through 2030.",
+   "url": "https://app.tokenomics.com/tokenomics/overtake/unlocks"
+  },
+  "bitquant": {
+   "text": "No news in the last 30 days"
+  },
+  "edu-coin": {
+   "text": "No news in the last 30 days; the last notable item was a Nasdaq-listed buyer's plan to buy up to $50M of EDU in late 2025."
+  },
+  "radiant-capital": {
+   "text": "No news in the last 30 days"
+  },
+  "imo": {
+   "text": "No news in the last 30 days"
+  },
+  "internet-computer": {
+   "text": "No news in the last 30 days; the Mission 70 plan to cut new token issuance by 70% in 2026 is the main story.",
+   "url": "https://www.kucoin.com/news/articles/icp-investment-outlook-2026-understanding-the-70-issuance-cut-and-deflationary-shift"
+  },
+  "polkadot": {
+   "text": "No news in the last 30 days"
+  },
+  "rujira": {
+   "text": "Bit2Me does offer RUJI, but I found no announcement or date for the listing.",
+   "url": "https://bit2me.com/buy-currency/rujira"
+  },
+  "aster-2": {
+   "text": "Aster's October buyback round used 99% of fees to buy back and burn tokens.",
+   "date": "2026-10-19",
+   "url": "https://www.kucoin.com/blog/aster-token-buyback-burn-staking-rewards-october-2026"
+  },
+  "hash-2": {
+   "text": "No news in the last 30 days; Figure has run the foundation since January."
+  },
+  "plasma": {
+   "text": "No news in the last 30 days; monthly ecosystem unlocks continue through 2028.",
+   "url": "https://coinmarketcap.com/cmc-ai/plasma-xpl/latest-updates/"
+  },
+  "morpho": {
+   "text": "Morpho's fixed-rate lender Midnight passed $100M on Base.",
+   "date": "2026-10-26",
+   "url": "https://ffnews.com/companies/morpho"
+  },
+  "compound-governance-token": {
+   "text": "No news in the last 30 days; the August institutional pivot is the latest."
+  },
+  "hyperwave": {
+   "text": "No news found behind today's move"
+  },
+  "kyve-network": {
+   "text": "No news found behind today's move"
+  },
+  "lympid": {
+   "text": "No news found behind today's move"
+  },
+  "archai": {
+   "text": "No news found behind today's move"
+  },
+  "stablecorp-qcad": {
+   "text": "No news found behind today's move"
+  },
+  "the-root-network": {
+   "text": "No news found behind today's move"
+  },
+  "digimaaya": {
+   "text": "No news found behind today's move"
+  },
+  "higher-fun": {
+   "text": "No news found behind today's move"
+  },
+  "river": {
+   "text": "No news found behind today's move"
+  },
+  "jagent": {
+   "text": "No news found behind today's move"
+  },
+  "lab": {
+   "text": "No news found behind today's move"
+  },
+  "ravedao": {
+   "text": "No news found behind today's move"
+  },
+  "ambire-wallet": {
+   "text": "No news found behind today's move"
+  },
+  "sodax": {
+   "text": "No news found behind today's move"
+  },
+  "acala": {
+   "text": "Chain shutdown vote passed in November; the token keeps collapsing."
+  }
+ },
+ "sectorNews": {
+  "DeFi": "I found no DeFi-specific news dated this week; the backdrop is the whole market falling about 21% in 7 days and 40% in 30 days, with DeFi still below its levels from before April's KelpDAO hack. That hurts small DeFi tokens most, and today's DeFi 'trading spikes' (Compound, Enzyme, Rujira) look like selling, not new interest.",
+  "Infrastructure": "No sector news dated this week; Layer 1 and Layer 2 tokens (Mantle, Polkadot, Internet Computer, Plasma) are down 19-36% this week with the market. Big names falling this hard leaves little room for small infrastructure coins.",
+  "RWA": "Tokenized real-world assets keep growing on-chain (roughly $26-31B by recent counts), but that money is going to tokenized funds and stocks, not to small RWA tokens. Helps the theme, not the micro coins on this list.",
+  "AI": "No AI-token news dated this week; the latest Bittensor item is from early November. In a market down 40% in a month, AI micro tokens like ORO are being sold with everything else."
+ },
+ "athMcap": {}
+}
