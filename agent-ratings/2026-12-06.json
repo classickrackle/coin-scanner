@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-06",
+ "ratings": {
+  "gittensor": "caution",
+  "readyai": "caution",
+  "verge": "skip",
+  "sweatcoin": "skip",
+  "ecash": "skip",
+  "gala": "skip",
+  "starknet": "caution",
+  "cellframe": "skip",
+  "hsuite": "skip",
+  "livepeer": "skip",
+  "saucerswap": "caution",
+  "tensorprox": "skip",
+  "camp-network": "skip",
+  "nervos-network": "caution",
+  "moonft": "skip",
+  "hermes-3": "skip",
+  "algorand": "caution",
+  "index-cooperative": "skip",
+  "lido-dao": "skip",
+  "pla-form": "skip",
+  "unit0": "skip",
+  "parano1d": "skip",
+  "dor": "skip",
+  "rei-network": "skip",
+  "digimaaya": "skip",
+  "deepbrain-chain": "skip",
+  "minima": "skip"
+ },
+ "conviction": {
+  "gittensor": "low",
+  "readyai": "low",
+  "starknet": "low",
+  "saucerswap": "low",
+  "nervos-network": "low",
+  "algorand": "low"
+ },
+ "cases": {
+  "gittensor": {
+   "upside": "A Bittensor subnet that pays developers for merged open-source code; the 15x volume day and +67% week came with no announcement I could find.",
+   "cheap": "Under $5M and only tradable as a subnet token, so few people can buy it; nothing explains why it would be noticed now.",
+   "wrongIf": "Price gives back this week's jump within 7 days, or no code push by mid-January.",
+   "vsScanner": "The spike is unexplained and the code has been quiet 55 days; the scanner's momentum bullets are the only reason it's here."
+  },
+  "readyai": {
+   "upside": "Paid data-labelling business with most API revenue routed to buybacks; a published revenue or buyback figure would be a real driver.",
+   "cheap": "Subnet tokens are out of favour and it's 96% below its 2025 high; no revenue numbers have been published to change minds.",
+   "wrongIf": "No revenue or buyback figures published by Dec 31, or price falls back under $0.40.",
+   "vsScanner": "A 31x volume day on a $3M subnet token with no news is noise, not a signal."
+  },
+  "starknet": {
+   "upside": "Starknet's hash-based proofs put it at the front of this week's quantum-safe rotation; staking v3 and strkBTC staking are the next items but have no firm date.",
+   "cheap": "It isn't cheap any more: it more than doubled this week; the real question is whether the rotation lasts.",
+   "wrongIf": "Price falls back under $0.04 by Dec 20, or the roadmap items slip into 2027 without a date.",
+   "vsScanner": "Agree it's alive, but the +110% week is a sector rotation already priced in, not a fresh catalyst."
+  },
+  "saucerswap": {
+   "upside": "Real Hedera DEX with fee revenue, a 50% emissions cut (Sep 8) and token burns under way; an order-book launch or a Hedera DeFi rebound would help.",
+   "cheap": "Hedera DeFi is shrinking (TVL down 29% in a month to about $17M) and still carries the July Bonzo oracle exploit that used SAUCE; nobody is looking.",
+   "wrongIf": "TVL keeps falling below $15M by end of December, or the order-book launch has no date by January.",
+   "vsScanner": "Scanner sees a volume jump with no story; I see a working product without a dated catalyst."
+  },
+  "nervos-network": {
+   "upside": "Up 95% this week in the quantum-safe rotation (its VM can swap in new signature schemes); no project event behind it.",
+   "cheap": "Not cheap after the run; it trades on a theme, not news.",
+   "wrongIf": "A Korean exchange delisting is confirmed, or price gives back the week's gain by Dec 20.",
+   "vsScanner": "The scanner says it is no longer on Upbit/Bithumb; I found no delisting notice, so that may be a data gap, but it needs checking."
+  },
+  "algorand": {
+   "upside": "Leader of the quantum-safe rotation with a real post-quantum roadmap and the Dec 1 Ethereum-compatibility opening; full Solidity compiler due early 2027.",
+   "cheap": "No longer cheap: up 56% this week and now over $1B, above your size bands.",
+   "wrongIf": "Price falls back below $0.08 by Dec 17.",
+   "vsScanner": "Case holds so far, but it has already run and left the bands."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst: today's big movers are riding the quantum-fear rotation that already doubled their prices, and the rest are unexplained volume spikes or fading projects.",
+ "athCheck": {
+  "gittensor": "stretch",
+  "readyai": "unlikely",
+  "verge": "unlikely",
+  "sweatcoin": "unlikely",
+  "ecash": "unlikely",
+  "gala": "unlikely",
+  "starknet": "unlikely",
+  "cellframe": "unlikely",
+  "hsuite": "unlikely",
+  "livepeer": "unlikely",
+  "saucerswap": "unlikely",
+  "tensorprox": "unlikely"
+ },
+ "lifeCheck": {
+  "gittensor": "quiet",
+  "readyai": "alive",
+  "verge": "alive",
+  "sweatcoin": "alive",
+  "ecash": "alive",
+  "gala": "alive",
+  "starknet": "alive",
+  "cellframe": "quiet",
+  "hsuite": "quiet",
+  "livepeer": "alive",
+  "saucerswap": "alive",
+  "tensorprox": "zombie"
+ },
+ "news": {
+  "gittensor": {
+   "text": "No news in the last 30 days"
+  },
+  "readyai": {
+   "text": "No news in the last 30 days"
+  },
+  "verge": {
+   "text": "No news found for the spike; latest item is Binance stopping XVG trading for Brazilian users.",
+   "date": "2026-10-27",
+   "url": "https://coinmarketcap.com/cmc-ai/verge/latest-updates/"
+  },
+  "sweatcoin": {
+   "text": "No news in the last 30 days; token down about 89% since first picked in October."
+  },
+  "ecash": {
+   "text": "No news found for the 38% one-day jump; the last real items were the July Aster futures listing and routine node releases."
+  },
+  "gala": {
+   "text": "Could not confirm any new KuCoin spot listing; KuCoin removed GALA margin trading on 2026-09-03.",
+   "date": "2026-09-03",
+   "url": "https://www.kucoin.com/announcement/kucoin-margin-notice-260902"
+  },
+  "starknet": {
+   "text": "No Starknet-specific news; the jump matches the quantum-fear rotation after the Dec 3 encryption warnings.",
+   "date": "2026-12-04",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-04-fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets/"
+  },
+  "cellframe": {
+   "text": "No project news; the +168% week matches the rotation into quantum-resistant coins."
+  },
+  "hsuite": {
+   "text": "No news found; price is down 99.99% from an April 2026 'high' and it trades only on one Hedera DEX."
+  },
+  "livepeer": {
+   "text": "No Livepeer news found in the last 30 days; the 'new listing' is Tothemoon, a minor exchange."
+  },
+  "saucerswap": {
+   "text": "TVL down 29% in 30 days to about $17M; Bonzo Lend lost $9M in July when a faulty oracle accepted a fake SAUCE price.",
+   "date": "2026-11-22",
+   "url": "https://defillama.com/protocol/saucerswap"
+  },
+  "tensorprox": {
+   "text": "No news in the last 30 days"
+  },
+  "camp-network": {
+   "text": "No news; price up 101% this week but the scanner flags fake-looking volume and it is down 84% since first pick."
+  },
+  "nervos-network": {
+   "text": "No Nervos news found; the scanner shows it dropped from Upbit, Bithumb, CEX.IO and Coinone data, which I could not confirm."
+  },
+  "moonft": {
+   "text": "No news in the last 30 days"
+  },
+  "hermes-3": {
+   "text": "No news in the last 30 days"
+  },
+  "algorand": {
+   "text": "ALGO led the quantum-safe rally after the Dec 3 encryption warnings, on top of its Dec 1 Ethereum-compatibility release.",
+   "date": "2026-12-04",
+   "url": "https://political.org/2026/12/03/fears-ai-could-break-encryption-hammer-bitcoin-as-investors-chase-quantum-safe-tokens-and-cybersecurity-stocks/"
+  },
+  "index-cooperative": {
+   "text": "No news in the last 30 days"
+  },
+  "lido-dao": {
+   "text": "No news in the last 30 days"
+  },
+  "pla-form": {
+   "text": "No news in the last 30 days"
+  },
+  "unit0": {
+   "text": "No news in the last 30 days"
+  },
+  "parano1d": {
+   "text": "No news in the last 30 days"
+  },
+  "dor": {
+   "text": "No news found for a 59% one-day drop (76% this week)."
+  },
+  "rei-network": {
+   "text": "No news in the last 30 days"
+  },
+  "digimaaya": {
+   "text": "No news in the last 30 days"
+  },
+  "deepbrain-chain": {
+   "text": "No news in the last 30 days"
+  },
+  "minima": {
+   "text": "No news in the last 30 days"
+  }
+ },
+ "sectorNews": {
+  "AI": "No fresh AI-sector news surfaced for this week; the money is going to 'quantum-safe' coins, not AI. Small Bittensor subnet tokens trade as leveraged bets on TAO, and today's subnet spikes came with no announcements, which doesn't help small AI coins.",
+  "DeFi": "I found no fresh DeFi headlines this week; the backdrop is still a year of falling deposits (DeFi TVL down about 39% by mid-year after the April KelpDAO hack). On Hedera, SaucerSwap's deposits fell 29% in a month. Hurts small DeFi coins.",
+  "Gaming": "No fresh gaming news found this week; gaming tokens remain deep in a slump with most 2021-era projects down 95% or more. A broad market drop to two-year Bitcoin lows hurts small gaming coins most."
+ },
+ "athMcap": {}
+}
