@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-07",
+ "ratings": {
+  "zetachain": "caution",
+  "aztec": "caution",
+  "storb": "skip",
+  "bugscoin": "skip",
+  "gods-unchained": "skip",
+  "marblex": "skip",
+  "klever": "skip",
+  "origyn-foundation": "skip",
+  "g-token": "skip",
+  "realgo": "skip",
+  "unitas": "caution",
+  "artrade": "skip",
+  "pearl-2": "caution",
+  "galaxia": "skip",
+  "sapien-2": "skip",
+  "syscoin": "skip",
+  "smardex": "skip",
+  "xmoney-2": "skip",
+  "neurochainai": "skip",
+  "clearpool": "caution",
+  "tiger-alpha": "skip",
+  "boar": "skip",
+  "vana": "skip",
+  "forta": "skip",
+  "celestia": "skip",
+  "render-token": "skip",
+  "ready": "skip",
+  "moonwell-artemis": "skip",
+  "aleph-zero": "skip"
+ },
+ "conviction": {
+  "zetachain": "low",
+  "aztec": "low",
+  "unitas": "low",
+  "pearl-2": "low",
+  "clearpool": "low"
+ },
+ "cases": {
+  "zetachain": {
+   "upside": "Cross-chain network with live code and wide exchange coverage; the only fresh hook is a claimed Upbit Indonesia listing that I could not confirm, and the price already jumped 43% in a day on it.",
+   "cheap": "Not obviously cheap: supply has grown roughly sevenfold since the 2024 peak, so today's $70M value reflects heavy dilution rather than neglect.",
+   "wrongIf": "No Upbit Indonesia announcement turns up by 2026-12-14, or the price gives back the 43% jump within a week.",
+   "vsScanner": "The score jump rides on a one-day spike and an unverified listing badge; the 'back to ATH' math ignores the huge supply growth."
+  },
+  "aztec": {
+   "upside": "A real privacy Layer 2 from a long-running team, with a $61M public sale in Dec 2025; the next step is moving from Alpha to Beta network, but no date is published.",
+   "cheap": "Down about 74% from its February high as unlocked tokens hit the market, and only 39% of supply is out, so the market is pricing in more selling.",
+   "wrongIf": "Daily trading falls back under $5M within a week, or the next unlock lands before any dated Beta launch.",
+   "vsScanner": "The 49% jump on 18x volume has no news I could find; with 61% of tokens still locked, the scanner's score overstates it."
+  },
+  "unitas": {
+   "upside": "Working yield-stablecoin product (USDu) with code pushed this week; growth in USDu supply would be the thing to watch, but I found no dated launch.",
+   "cheap": "Only 29% of tokens are out and monthly unlocks continue, so buyers are waiting for supply to clear.",
+   "wrongIf": "The unlock tracked for about 13 December pushes the price below $0.13 or USDu supply shrinks.",
+   "vsScanner": "The scanner's ranking climb hides a monthly unlock due within a week, which rules it out of worth a look."
+  },
+  "pearl-2": {
+   "upside": "A new AI-compute proof-of-work chain with code pushed today and a reported Together AI inference partnership; real paid AI demand on the network would be the catalyst, with no date.",
+   "cheap": "Not cheap: it is a two-week-old coin worth $566M, down 43% from its 23 November high, with mining adding new supply every day.",
+   "wrongIf": "Price falls below $1.00 or the team does not publish usage numbers showing paid AI work by end of January 2027.",
+   "vsScanner": "The scanner sees an AI-sector chain with live code; it misses the mining inflation and the open question of whether the 'useful work' is paid for."
+  },
+  "clearpool": {
+   "upside": "The CPOOL-to-CLEAR swap runs to 17 February 2027; new CLEAR listings on bigger exchanges would bring liquidity back.",
+   "cheap": "Down 52% since first pick while the migration splits trading across two tickers.",
+   "wrongIf": "No major exchange lists CLEAR by 31 December 2026.",
+   "vsScanner": "The scanner reads the delistings as bad news; they look like the old ticker being retired, but that still needs confirming.",
+   "catalystDate": "2026-12-31"
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst: the three biggest movers (ZetaChain, Aztec, Storb) jumped on unconfirmed or unexplained news, and the rest are fading or dead projects.",
+ "athCheck": {
+  "zetachain": "unlikely",
+  "aztec": "stretch",
+  "storb": "unlikely",
+  "bugscoin": "unlikely",
+  "gods-unchained": "unlikely",
+  "marblex": "unlikely",
+  "klever": "unlikely",
+  "origyn-foundation": "unlikely",
+  "g-token": "unlikely",
+  "realgo": "unlikely",
+  "unitas": "stretch",
+  "artrade": "unlikely",
+  "pearl-2": "stretch",
+  "galaxia": "unlikely"
+ },
+ "lifeCheck": {
+  "zetachain": "alive",
+  "aztec": "alive",
+  "storb": "quiet",
+  "bugscoin": "zombie",
+  "gods-unchained": "alive",
+  "marblex": "quiet",
+  "klever": "alive",
+  "origyn-foundation": "alive",
+  "g-token": "alive",
+  "realgo": "alive",
+  "unitas": "alive",
+  "artrade": "zombie",
+  "pearl-2": "alive",
+  "galaxia": "zombie"
+ },
+ "news": {
+  "zetachain": {
+   "text": "Scanner flags a new Upbit Indonesia listing and a 43% one-day jump; I found no announcement. Upbit Korea listed ZETA in May 2024.",
+   "date": "2024-05-01",
+   "url": "https://coingape.com/upbit-listing-for-zeta-and-omni-leads-up-to-40-price-rally/"
+  },
+  "aztec": {
+   "text": "No news in the last 30 days; the 49% one-day jump on 18x normal volume has no announcement behind it that I could find."
+  },
+  "storb": {
+   "text": "No news found; Bittensor storage subnet token up about 494% this month on a single subnet-token venue."
+  },
+  "bugscoin": {
+   "text": "No news in the last 30 days explains the 13x volume spike; the planned ADEN merger has been 'under evaluation' since late 2025.",
+   "url": "https://coinmarketcap.com/cmc-ai/bugscoin/latest-updates"
+  },
+  "gods-unchained": {
+   "text": "Season 20 battle pass began 11 November; nothing since then explains the 12x volume spike, and Mercado Bitcoin dropped GODS around 30 November.",
+   "date": "2026-11-11",
+   "url": "https://egamers.io/tag/gods/"
+  },
+  "marblex": {
+   "text": "No news in the last 30 days; a September report showed the issuer with liabilities far above assets and the token down about 99% from listing.",
+   "url": "https://www.mt.co.kr/en/tech/2026/09/08/2026090714285531989"
+  },
+  "klever": {
+   "text": "No news in the last 30 days; HTX delisted KLV in April 2026."
+  },
+  "origyn-foundation": {
+   "text": "No news in the last 30 days; legacy token migration closed on 15 October 2026.",
+   "date": "2026-10-15",
+   "url": "https://www.rootdata.com/projects/detail/origyn?k=NjI2"
+  },
+  "g-token": {
+   "text": "No news in the last 30 days explains the 6x volume spike."
+  },
+  "realgo": {
+   "text": "Token only started trading on 22 October 2026 and is already down 96% from its first-week high, with half the supply still locked.",
+   "date": "2026-10-22",
+   "url": "https://www.bitrue.com/blog/what-is-realgo-rt"
+  },
+  "unitas": {
+   "text": "Unlock trackers list a monthly unlock of about 24 million UP around 13 December; aggregators disagree on size.",
+   "date": "2026-12-13",
+   "url": "https://www.rootdata.com/projects/detail/Unitas?k=MTg0NTY%3D"
+  },
+  "artrade": {
+   "text": "No news in the last 30 days; tiny $300K coin with no code activity since 2022."
+  },
+  "pearl-2": {
+   "text": "Coverage around Token2049 called Pearl the 'AI version of Bitcoin' and cited a Together AI partnership; a June 2026 paper questions whether its mining maps to paid AI demand.",
+   "url": "https://www.kucoin.com/news/flash/pearl-gains-attention-at-token2049-as-ai-version-of-bitcoin"
+  },
+  "galaxia": {
+   "text": "No news in the last 30 days; one small exchange, no activity since early 2025, up 71% this week on thin trading."
+  },
+  "sapien-2": {
+   "text": "No news found behind today's 8.7x volume."
+  },
+  "syscoin": {
+   "text": "No news; volume spike while it still fails the liquidity filter."
+  },
+  "smardex": {
+   "text": "No news; the team's focus has moved to its new EV token."
+  },
+  "xmoney-2": {
+   "text": "No news found for the 395% one-day jump, and it was dropped by Kraken, MEXC and BTSE the same day."
+  },
+  "neurochainai": {
+   "text": "No news; $14K market cap and fails the liquidity filter."
+  },
+  "clearpool": {
+   "text": "Old CPOOL markets dropped from Bybit, MEXC, Gate, XT.COM and others today, consistent with the CPOOL-to-CLEAR swap; no new CLEAR listings found yet."
+  },
+  "tiger-alpha": {
+   "text": "No news found behind the 16x volume spike."
+  },
+  "boar": {
+   "text": "Scanner's deep re-check found no centralized exchange listing."
+  },
+  "vana": {
+   "text": "No news in the last 30 days."
+  },
+  "forta": {
+   "text": "Only change is a listing on small exchange KCEX; no project news."
+  },
+  "celestia": {
+   "text": "No news in the last 30 days that changes the picture."
+  },
+  "render-token": {
+   "text": "No news in the last 30 days."
+  },
+  "ready": {
+   "text": "No news found for the 123% one-day jump."
+  },
+  "moonwell-artemis": {
+   "text": "No December news; August 2026 MAMO price-manipulation incident froze Base borrowing."
+  },
+  "aleph-zero": {
+   "text": "No news; bounced 68% after an 80% one-day crash, and fails the liquidity filter."
+  }
+ },
+ "sectorNews": {
+  "AI": "No dated AI-sector news turned up for the past week; the wider market fell about 15% from 30 November to 7 December and AI tokens followed. Small AI coins on today's list moved on their own spikes, not a sector wave.",
+  "Gaming": "Web3 gaming remains in a long slump, with recent roundups citing studio shutdowns (DappRadar, Fantasy Top) and a sector value well below last year; I found no game-sector catalyst in the last 7 days. That is a headwind for small game tokens.",
+  "NFT": "No NFT-sector news of note in the last 7 days; today's three NFT-tagged coins are all old game or art tokens down over 99% from their highs, which says more about their age than the sector.",
+  "RWA": "The tokenization story keeps getting big-institution headlines (BNB Chain leading RWA growth, 2 December), but that money goes to large issuers and treasuries, not tiny RWA tokens like today's two.",
+  "Infrastructure": "No major chain-level news in the last 7 days that I could verify; privacy chains have had bursts of interest this autumn, which may be part of Aztec's move. Most small chains keep losing ground to the big ones in a falling market."
+ },
+ "athMcap": {}
+}
