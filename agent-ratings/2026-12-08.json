@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-08",
+ "ratings": {
+  "openeden": "caution",
+  "rails": "caution",
+  "forevers": "skip",
+  "flamewire": "skip",
+  "bitquant": "skip",
+  "swash": "skip",
+  "uxlink": "skip",
+  "openai-ondo-private-market-note": "skip",
+  "vinuchain": "skip",
+  "uchain-2": "skip",
+  "swarm-bzz": "skip",
+  "loosh": "skip",
+  "for-sale": "skip",
+  "piggycell": "skip",
+  "musebook": "skip",
+  "projectvex": "skip",
+  "streetvision-by-natix": "skip",
+  "ready": "skip",
+  "trustswap": "skip",
+  "nexst": "skip",
+  "manta-network": "skip",
+  "cluster-protocol": "skip",
+  "sophon": "skip",
+  "stargate-finance": "skip",
+  "zetachain": "caution"
+ },
+ "conviction": {
+  "openeden": "low",
+  "rails": "low",
+  "zetachain": "low"
+ },
+ "cases": {
+  "openeden": {
+   "upside": "A real tokenized-treasury business (USDO, TBILL, the HYBOND fund launched April 2026); a fresh product or partner announcement could re-rate it, but I found none dated.",
+   "cheap": "Down 95% from its launch-week spike with only 40% of supply out, so the market is pricing in more selling; today's 74% jump has no news behind it.",
+   "wrongIf": "The price gives back today's 74% jump by 2026-12-15, or the January 2027 team unlock goes ahead with no new demand.",
+   "vsScanner": "The Bitkub 'new listing' is from November 2025, not new; the spike is unexplained and the 60% of supply still locked matters more than the score jump.",
+   "catalystDate": "2027-01"
+  },
+  "rails": {
+   "upside": "A US perpetual-futures exchange backed by Kraken and about $20M of funding, with a stated plan to buy back tokens from trading fees; a confirmed buyback or volume report would be a real reason.",
+   "cheap": "A $1.7M exchange token listed on a single exchange, so most investors cannot buy it; but the price just quadrupled in a day, so it is no longer ignored.",
+   "wrongIf": "The price falls back under $0.02 (where it sat last week) by 2026-12-15, or daily trading drops under $20K.",
+   "vsScanner": "The scanner reads a 618x trading spike as strength; on a one-exchange, $1.7M coin with no news that looks like a squeeze, not discovery."
+  },
+  "zetachain": {
+   "upside": "The move to Solana and a refocus on its Anuma AI app could bring new users if the swap goes smoothly around 2026-12-09.",
+   "cheap": "Not cheap any more: up 211% in a week and 117% today, so the migration is already priced in.",
+   "wrongIf": "Exchanges pause ZETA deposits or withdrawals for the swap and the price gives back half this week's gain by 2026-12-20.",
+   "vsScanner": "Last time's Upbit Indonesia hook was never confirmed; the real story is the chain shutdown and token swap, which carries exit risk the scanner cannot see.",
+   "catalystDate": "2026-12-09"
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst ahead: the two real businesses (OpenEden, Rails) jumped 74% and 308% in a day on no news I could find, and the rest are dead, hacked, subnet or tokenized-stock tokens.",
+ "athCheck": {
+  "openeden": "unlikely",
+  "rails": "unlikely",
+  "forevers": "realistic",
+  "flamewire": "unlikely",
+  "bitquant": "stretch",
+  "swash": "unlikely",
+  "uxlink": "unlikely",
+  "openai-ondo-private-market-note": "realistic",
+  "vinuchain": "unlikely",
+  "uchain-2": "unlikely"
+ },
+ "lifeCheck": {
+  "openeden": "alive",
+  "rails": "alive",
+  "forevers": "alive",
+  "flamewire": "alive",
+  "bitquant": "alive",
+  "swash": "alive",
+  "uxlink": "quiet",
+  "openai-ondo-private-market-note": "alive",
+  "vinuchain": "quiet",
+  "uchain-2": "zombie"
+ },
+ "news": {
+  "openeden": {
+   "text": "No fresh news found; the Bitkub listing behind the 'back' flag dates from November 2025, and the team and adviser lock-up ends in January 2027.",
+   "date": "2025-11-11",
+   "url": "https://www.coingabbar.com/en/crypto-listings/openeden-crypto-listing-on-bitkub-exchange"
+  },
+  "rails": {
+   "text": "No news found for the 308% one-day jump; latest dated items are the Kraken listing and token launch on 2026-02-05.",
+   "date": "2026-02-05",
+   "url": "https://blog.kraken.com/product/asset-listings/rails-is-available-for-trading"
+  },
+  "forevers": {
+   "text": "No news found; the token is the ad-credit coin of the Dubadu marketplace, audited by Hacken, and trades only on WEEX."
+  },
+  "flamewire": {
+   "text": "No news in the last 30 days"
+  },
+  "bitquant": {
+   "text": "No news in the last 30 days"
+  },
+  "swash": {
+   "text": "No news in the last 30 days"
+  },
+  "uxlink": {
+   "text": "No news in the last 30 days; older context: drained in a September 2025 hack and dropped by OKX in 2026.",
+   "url": "https://www.kucoin.com/news/flash/uxlink-ceo-completes-1-token-buyback-expresses-confidence-in-2026-growth"
+  },
+  "openai-ondo-private-market-note": {
+   "text": "No news in the last 30 days; it is Ondo's tokenized note tracking OpenAI shares, launched October 2026.",
+   "url": "https://cryptobriefing.com/ondo-private-markets-tokenized-ai-notes/"
+  },
+  "vinuchain": {
+   "text": "No news in the last 30 days"
+  },
+  "uchain-2": {
+   "text": "No news in the last 30 days"
+  },
+  "swarm-bzz": {
+   "text": "No news found behind the 14% day and 3.5x trading."
+  },
+  "loosh": {
+   "text": "No news found; price down 53% this week."
+  },
+  "for-sale": {
+   "text": "No news found."
+  },
+  "piggycell": {
+   "text": "No news found; still fails a safety filter."
+  },
+  "musebook": {
+   "text": "No news found."
+  },
+  "projectvex": {
+   "text": "No news found; lost its last centralized exchange listing."
+  },
+  "streetvision-by-natix": {
+   "text": "No news found behind the 13.6x trading jump."
+  },
+  "ready": {
+   "text": "No news found behind the 53% one-day drop."
+  },
+  "trustswap": {
+   "text": "No news in the last 30 days; scanner now marks it quiet."
+  },
+  "nexst": {
+   "text": "No news in the last 30 days; score fell from 45 to 21."
+  },
+  "manta-network": {
+   "text": "No news in the last 30 days; down 60% since first pick and now quiet."
+  },
+  "cluster-protocol": {
+   "text": "The 'new' Bithumb listing is from 2026-09-08; today's 13x trading is flagged as fake-looking.",
+   "date": "2026-09-08",
+   "url": "https://cryptobriefing.com/upbit-lists-cluster-protocol-hemi-useless-tokens/"
+  },
+  "sophon": {
+   "text": "Sophon shut its own chain on 2026-11-30 after moving the token to Ethereum; HTX and WEEX have dropped it and trading now looks fake.",
+   "date": "2026-11-24",
+   "url": "https://phemex.com/announcements/delisting-discontinuation-notice-blast-and-sophon-networks"
+  },
+  "stargate-finance": {
+   "text": "STG is being swapped into LayerZero's ZRO and the swap window closes 2026-12-15; Bitfinex has dropped it.",
+   "date": "2026-11-04",
+   "url": "https://cryptoticker.io/en/stg-zro-token-merge-deadline/"
+  },
+  "zetachain": {
+   "text": "Holders voted in September to shut ZetaChain's own chain and move ZETA 1:1 to Solana; a follow-up proposal targets a chain halt around 2026-12-09, which looks like the driver of this week's 211% run.",
+   "date": "2026-09-20",
+   "url": "https://www.theblock.co/news/defi/2026-09-20-zetachain-votes-to-shut-down-layer-1-network-and-move-zeta-to-solana-415878"
+  }
+ },
+ "sectorNews": {
+  "AI": "I found no dated AI-token news for this week; the latest roundups describe a rebound led by large names like Bittensor and Render after a sharp November sell-off. Bittensor subnet tokens behave like leveraged bets on TAO, so a TAO bounce lifts them fast and a TAO drop hits them hardest; that helps today's two subnet coins only if TAO keeps rising.",
+  "RWA": "Tokenization keeps drawing big-institution headlines (large real-estate and fund deals, banks forecasting trillions on-chain), but none I found is dated this week. That money flows to the biggest platforms, not to small RWA tokens with heavy unlocks, so it is a weak tailwind for OpenEden and none for the OpenAI note.",
+  "DeFi": "No perpetual-exchange news dated this week; on-chain futures volume has cooled from its 2025 peak but keeps taking share from centralized exchanges. The leaders (Hyperliquid, Aster, Lighter) take most of the flow, which leaves little room for a tiny exchange token like Rails."
+ },
+ "athMcap": {}
+}
