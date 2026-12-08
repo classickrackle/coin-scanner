@@ -1,379 +1,294 @@
-# Coin Scanner — 2026-12-07
+# Coin Scanner — 2026-12-08
 
-Scanned 15,500 coins · 1,135 passed the safety filters · 118 checked in depth · tracking 1,066 past picks (121 changed today) · CoinGecko calls this run: 192 (this month: 1,421 of 10,000)
+Scanned 15,500 coins · 1,156 passed the safety filters · 116 checked in depth · tracking 1,069 past picks (147 changed today) · CoinGecko calls this run: 186 (this month: 1,607 of 10,000)
 
 _A research list, not buy advice. Every coin here can still go to zero._
 
-## New today (14)
+## New today (10)
 
-### 1. ZetaChain (ZETA) — score 71 · Mid cap · BACK ON THE RADAR
-Back because: new exchange listing (Upbit Indonesia); trading spike (3.6x normal); score up 38 since first picked (33 → 71)
-Price $0.0401 · Market cap $70.34M · 24h trading $10.98M · Week +33.7%
-Exchanges (34): LBank, OKX, Bybit, Coinbase Exchange, Paribu, Bithumb, BVOX, Deepcoin, …
-Life: alive · last code push 2026-12-04
-Back to ATH: price $0.0401 vs ATH $2.85 (2024-02-15) = 71.1x to get back to the ATH (99% below it)
-ATH market cap: about $5.00B at today's supply (now $70.34M)
-Potential: 2.5x its all-time high ($2.85 on 2024-02-15) = $7.13, about 178x from here · it would need a $12.50B market cap · 0.0x to reach a typical "AI Applications" coin
+### 1. OpenEden (EDEN) — score 71 · Small cap · BACK ON THE RADAR
+Back because: new exchange listing (Bitkub); trading spike (41.5x normal); score up 17 since first picked (54 → 71)
+Price $0.0671 · Market cap $27.00M · 24h trading $47.85M · Week +52.9%
+Exchanges (20): Binance, Bithumb, OrangeX, Toobit, Hibt, Bitvavo, KuCoin, KCEX, …
+Life: alive · last Telegram post 2026-12-04
+Back to ATH: price $0.0671 vs ATH $1.31 (2025-09-30) = 19.5x to get back to the ATH (95% below it)
+ATH market cap: about $526.70M at today's supply (now $27.00M)
+Potential: 2.5x its all-time high ($1.31 on 2025-09-30) = $3.28, about 48.8x from here · it would need a $1.32B market cap · 0.0x to reach a typical "RWA Protocol" coin
 
 **Why it's here**
-- back on the radar: new exchange listing (Upbit Indonesia); trading spike (3.6x normal); score up 38 since first picked (33 → 71)
-- healthy trading for its size (16% of its value traded in a day)
-- trading is 3.6x its normal level
-- price up on the day (+43.5%) and the week (+33.7%)
-- climbed from #383 to #289 in size ranking over 10 days
-- in a sector you're watching (Artificial Intelligence (AI))
-- alive: code pushed 3 days ago
-- newly listed on Upbit Indonesia
+- back on the radar: new exchange listing (Bitkub); trading spike (41.5x normal); score up 17 since first picked (54 → 71)
+- trading is 41.5x its normal level
+- price up on the day (+74.0%) and the week (+52.9%)
+- 95% below its all-time high, but still actively traded
+- climbed from #814 to #560 in size ranking over 10 days
+- in a sector you're watching (Real World Assets (RWA))
+- alive: Telegram post 4 days ago
+- newly listed on Bitkub
 
 **Watch out**
-- 2.5x its old high is 178x away — coins this far below their peak rarely get back
+- only 40% of tokens released so far — future unlocks could weigh on price
 
-[CoinGecko](https://www.coingecko.com/en/coins/zetachain) · [Website](https://www.zetachain.com/) · [X](https://x.com/ZetaChain) · [Telegram](https://t.me/zetachainofficial) (67,732 members)
+[CoinGecko](https://www.coingecko.com/en/coins/openeden) · [Website](https://openeden.com/) · [X](https://x.com/OpenEden_X) · [Telegram](https://t.me/openeden) (2,246 members)
 
-### 2. Aztec (AZTEC) — score 63 · Small cap · BACK ON THE RADAR
-Back because: score up 18 since first picked (45 → 63)
-Price $0.0105 · Market cap $41.91M · 24h trading $40.88M · Week +34.4%
-Exchanges (20): Coinstore, Bybit, Ourbit, Coinbase Exchange, Toobit, Bitvavo, Gate, KuCoin, …
-Life: unknown
-Back to ATH: price $0.0105 vs ATH $0.0399 (2026-02-20) = 3.8x to get back to the ATH (74% below it)
-ATH market cap: about $159.21M at today's supply (now $41.91M)
-Potential: 2.5x its all-time high ($0.0399 on 2026-02-20) = $0.0997, about 9.5x from here · it would need a $398.03M market cap · 0.2x to reach a typical "Privacy Blockchain" coin
-
-**Why it's here**
-- back on the radar: score up 18 since first picked (45 → 63)
-- healthy trading for its size (98% of its value traded in a day)
-- trading is 17.9x its normal level
-- price up on the day (+48.9%) and the week (+34.4%)
-- climbed from #512 to #410 in size ranking over 10 days
-- on CoinGecko's trending searches
-
-**Watch out**
-- only 39% of tokens released so far — future unlocks could weigh on price
-- couldn't check community size (no Telegram or X follower count)
-
-[CoinGecko](https://www.coingecko.com/en/coins/aztec) · [Website](https://aztec.network/) · [X](https://x.com/aztecnetwork)
-
-### 3. Storb (SN26) — score 54 · Micro cap · BACK ON THE RADAR
-Back because: trading spike (20.8x normal)
-Price $1.98 · Market cap $422K · 24h trading $99K · Week -9.6%
-Exchanges (1): Subnet Tokens
-Life: unknown
-Back to ATH: price $1.98 vs ATH $6.11 (2026-11-16) = 3.1x to get back to the ATH (68% below it)
-ATH market cap: about $1.30M at today's supply (now $422K)
-Potential: 2.5x its all-time high ($6.11 on 2026-11-16) = $15.28, about 7.7x from here · it would need a $3.26M market cap · 5.6x to reach a typical "Bittensor Subnets" coin
+### 2. Rails (RAILS) — score 54 · Micro cap
+Price $0.047 · Market cap $1.70M · 24h trading $144K · Week +163.2%
+Exchanges (1): Kraken
+Life: alive · last code push 2026-12-02
+Back to ATH: price $0.047 vs ATH $1.09 (2026-02-04) = 23.2x to get back to the ATH (96% below it)
+ATH market cap: about $39.39M at today's supply (now $1.70M)
+Potential: 2.5x its all-time high ($1.09 on 2026-02-04) = $2.73, about 58.0x from here · it would need a $98.49M market cap · 0.3x to reach a typical "Derivatives" coin
 
 **Why it's here**
-- back on the radar: trading spike (20.8x normal)
-- tiny market cap ($422K) — lots of room to grow
-- healthy trading for its size (23% of its value traded in a day)
-- trading is 20.8x its normal level
-- climbed from #4435 to #3531 in size ranking over 10 days
-- in a sector you're watching (Artificial Intelligence (AI))
-- valued at $422K vs a typical $2.35M for "Bittensor Subnets" coins
-
-**Watch out**
-- already up +493.7% this month — may be late
-- couldn't check community size (no Telegram or X follower count)
-
-[CoinGecko](https://www.coingecko.com/en/coins/storb) · [Website](https://storb.dev/)
-
-### 4. BugsCoin (BGSC) — score 53 · Micro cap · BACK ON THE RADAR
-Back because: trading spike (13.1x normal); score up 24 since first picked (29 → 53)
-Price $0.00103 · Market cap $9.61M · 24h trading $3.25M · Week +20.6%
-Exchanges (4): Gate, Bitget, Biconomy.com, DigiFinex
-Life: zombie · last code push 2025-12-25
-Back to ATH: price $0.00103 vs ATH $0.0123 (2025-04-23) = 11.9x to get back to the ATH (92% below it)
-ATH market cap: about $114.60M at today's supply (now $9.61M)
-Potential: 2.5x its all-time high ($0.0123 on 2025-04-23) = $0.0307, about 29.8x from here · it would need a $286.49M market cap · 0.0x to reach a typical "Retail" coin
-
-**Why it's here**
-- back on the radar: trading spike (13.1x normal); score up 24 since first picked (29 → 53)
-- small market cap ($9.61M)
-- healthy trading for its size (34% of its value traded in a day)
-- trading is 13.1x its normal level
-- price up on the day (+68.9%) and the week (+20.6%)
-- 92% below its all-time high, but still actively traded
-- climbed from #1294 to #1061 in size ranking over 10 days
-
-**Watch out**
-- zombie: still trades, but last sign of life was 347 days ago
-- couldn't check community size (no Telegram or X follower count)
-
-[CoinGecko](https://www.coingecko.com/en/coins/bugscoin) · [Website](https://www.bugscoin.com) · [X](https://x.com/ADEN_PerpDEX)
-
-### 5. Gods Unchained (GODS) — score 53 · Micro cap · BACK ON THE RADAR
-Back because: trading spike (12.2x normal)
-Price $0.0181 · Market cap $8.25M · 24h trading $716K · Week +3.2%
-Exchanges (3): Coinbase Exchange, KuCoin, Crypto.com Exchange
-Life: alive · last code push 2026-12-06
-Back to ATH: price $0.0181 vs ATH $8.80 (2021-12-10) = 486x to get back to the ATH (100% below it)
-ATH market cap: about $4.01B at today's supply (now $8.25M)
-Potential: 2.5x its all-time high ($8.80 on 2021-12-10) = $22.00, about 1,216x from here · it would need a $10.03B market cap · 0.0x to reach a typical "Action Games" coin
-
-**Why it's here**
-- back on the radar: trading spike (12.2x normal)
-- small market cap ($8.25M)
+- tiny market cap ($1.70M) — lots of room to grow
 - healthy trading for its size (9% of its value traded in a day)
-- trading is 12.2x its normal level
-- price up on the day (+8.9%) and the week (+3.2%)
-- in a sector you're watching (Gaming (GameFi))
+- trading is 618.2x its normal level
+- price up on the day (+307.7%) and the week (+163.2%)
+- 96% below its all-time high, but still actively traded
+- climbed from #3228 to #2116 in size ranking over 10 days
+- alive: code pushed 6 days ago
+
+**Watch out**
+- already up +163.2% this week — may be late
+- couldn't check community size (no Telegram or X follower count)
+
+[CoinGecko](https://www.coingecko.com/en/coins/rails) · [Website](https://rails.xyz/) · [X](https://x.com/rails_xyz)
+
+### 3. FlameWire (SN97) — score 53 · Micro cap · BACK ON THE RADAR
+Back because: trading spike (13.6x normal)
+Price $1.38 · Market cap $3.26M · 24h trading $346K · Week -18.7%
+Exchanges (1): Subnet Tokens
+Life: alive · last code push 2026-12-07
+Back to ATH: price $1.38 vs ATH $22.34 (2026-04-13) = 16.2x to get back to the ATH (94% below it)
+ATH market cap: about $52.77M at today's supply (now $3.26M)
+Potential: 2.5x its all-time high ($22.34 on 2026-04-13) = $55.85, about 40.5x from here · it would need a $131.92M market cap · 0.7x to reach a typical "Bittensor Subnets" coin
+
+**Why it's here**
+- back on the radar: trading spike (13.6x normal)
+- tiny market cap ($3.26M) — lots of room to grow
+- healthy trading for its size (11% of its value traded in a day)
+- trading is 13.6x its normal level
+- 94% below its all-time high, but still actively traded
+- in a sector you're watching (Artificial Intelligence (AI))
 - alive: code pushed 1 day ago
 
 **Watch out**
 - couldn't check community size (no Telegram or X follower count)
-- 2.5x its old high is 1,216x away — coins this far below their peak rarely get back
 
-[CoinGecko](https://www.coingecko.com/en/coins/gods-unchained) · [Website](https://godsunchained.com) · [X](https://x.com/GodsUnchained)
+[CoinGecko](https://www.coingecko.com/en/coins/flamewire) · [Website](https://flamewire.io/) · [X](https://x.com/FlameWire_SN)
 
-### 6. MARBLEX (MBX) — score 49 · Micro cap · BACK ON THE RADAR
-Back because: trading spike (15.6x normal)
-Price $0.011 · Market cap $3.43M · 24h trading $59K · Week +1.5%
-Exchanges (3): HTX, Gate, Bitkub
-Life: unknown
-Back to ATH: price $0.011 vs ATH $20.74 (2022-06-30) = 1,890x to get back to the ATH (100% below it)
-ATH market cap: about $6.48B at today's supply (now $3.43M)
-Potential: 2.5x its all-time high ($20.74 on 2022-06-30) = $51.85, about 4,724x from here · it would need a $16.20B market cap · 1.5x to reach a typical "Gaming Blockchains" coin
-
-**Why it's here**
-- back on the radar: trading spike (15.6x normal)
-- tiny market cap ($3.43M) — lots of room to grow
-- trading is 15.6x its normal level
-- price up on the day (+0.6%) and the week (+1.5%)
-- in a sector you're watching (Gaming (GameFi))
-
-**Watch out**
-- 2.5x its old high is 4,724x away — coins this far below their peak rarely get back
-
-[CoinGecko](https://www.coingecko.com/en/coins/marblex) · [Website](https://marblex.io) · [X](https://x.com/MARBLEXofficial) · [Telegram](https://t.me/MARBLEX_official_ENG) (8,883 members)
-
-### 7. Klever (KLV) — score 47 · Micro cap
-Price $0.000412 · Market cap $3.72M · 24h trading $611K · Week +17.2%
-Exchanges (5): Bitget, KuCoin, MEXC, Gate, Bitcoin me
-Life: alive · last code push 2026-12-05
-Back to ATH: price $0.000412 vs ATH $0.167 (2021-03-10) = 404x to get back to the ATH (100% below it)
-ATH market cap: about $1.50B at today's supply (now $3.72M)
-Potential: 2.5x its all-time high ($0.167 on 2021-03-10) = $0.417, about 1,011x from here · it would need a $3.76B market cap
-
-**Why it's here**
-- tiny market cap ($3.72M) — lots of room to grow
-- healthy trading for its size (16% of its value traded in a day)
-- trading is 2.6x its normal level
-- price up on the day (+16.1%) and the week (+17.2%)
-- alive: code pushed 2 days ago
-
-**Watch out**
-- 2.5x its old high is 1,011x away — coins this far below their peak rarely get back
-
-[CoinGecko](https://www.coingecko.com/en/coins/klever) · [Website](https://www.klever.org) · [X](https://x.com/klever_io) · [Telegram](https://t.me/Klever_io) (18,504 members)
-
-### 8. ORIGYN (OGY) — score 43 · Micro cap
-Price $0.0008 · Market cap $6.49M · 24h trading $222K · Week +8.1%
-Exchanges (3): Bitrue, MEXC, LBank
-Life: alive · last code push 2026-12-03
-Back to ATH: price $0.0008 vs ATH $0.0456 (2022-07-12) = 57.0x to get back to the ATH (98% below it)
-ATH market cap: about $370.24M at today's supply (now $6.49M)
-Potential: 2.5x its all-time high ($0.0456 on 2022-07-12) = $0.114, about 143x from here · it would need a $925.61M market cap · 0.1x to reach a typical "RWA Protocol" coin
-
-**Why it's here**
-- small market cap ($6.49M)
-- price up on the day (+7.3%) and the week (+8.1%)
-- climbed from #1451 to #1293 in size ranking over 10 days
-- in a sector you're watching (Real World Assets (RWA))
-- alive: code pushed 4 days ago
-
-**Watch out**
-- couldn't check community size (no Telegram or X follower count)
-- 2.5x its old high is 143x away — coins this far below their peak rarely get back
-
-[CoinGecko](https://www.coingecko.com/en/coins/origyn-foundation) · [Website](https://www.origyn.com/)
-
-### 9. Gravity (by Galxe) (G) — score 43 · Small cap · BACK ON THE RADAR
-Back because: trading spike (6.0x normal)
-Price $0.00264 · Market cap $19.07M · 24h trading $19.48M · Week -2.6%
-Exchanges (35): Binance, HTX, LBank, BTCC, OrangeX, Toobit, Ourbit, Bitget, …
-Life: alive · last code push 2026-12-07 · last Telegram post 2026-11-20
-Back to ATH: price $0.00264 vs ATH $0.0917 (2024-07-18) = 34.8x to get back to the ATH (97% below it)
-ATH market cap: about $663.13M at today's supply (now $19.07M)
-Potential: 2.5x its all-time high ($0.0917 on 2024-07-18) = $0.229, about 86.9x from here · it would need a $1.66B market cap · 0.0x to reach a typical "Decentralized Identifier (DID)" coin
-
-**Why it's here**
-- back on the radar: trading spike (6.0x normal)
-- small market cap ($19.07M)
-- trading is 6.0x its normal level
-- 97% below its all-time high, but still actively traded
-- alive: code pushed today
-
-[CoinGecko](https://www.coingecko.com/en/coins/g-token) · [Website](https://gravity.xyz/) · [X](https://x.com/gravitychain) · [Telegram](https://t.me/gravitychain) (110,368 members)
-
-### 10. RealGo (RT) — score 39 · Micro cap
-Price $0.000332 · Market cap $1.66M · 24h trading $690K · Week -6.8%
-Exchanges (2): Bitget, MEXC
-Life: unknown
-Back to ATH: price $0.000332 vs ATH $0.00888 (2026-10-23) = 26.8x to get back to the ATH (96% below it)
-ATH market cap: about $44.42M at today's supply (now $1.66M)
-Potential: 2.5x its all-time high ($0.00888 on 2026-10-23) = $0.0222, about 66.9x from here · it would need a $111.04M market cap · 0.1x to reach a typical "Gaming Marketplace" coin
-
-**Why it's here**
-- tiny market cap ($1.66M) — lots of room to grow
-- healthy trading for its size (42% of its value traded in a day)
-- 96% below its all-time high, but still actively traded
-- in a sector you're watching (Gaming (GameFi))
-
-**Watch out**
-- only 50% of tokens released so far — future unlocks could weigh on price
-
-[CoinGecko](https://www.coingecko.com/en/coins/realgo) · [Website](https://www.realgo.game) · [X](https://x.com/RealGoOfficial) · [Telegram](https://t.me/RealGoOfficial) (10,070 members)
-
-### 11. Unitas (UP) — score 30 · Small cap
-Price $0.159 · Market cap $45.97M · 24h trading $8.67M · Week -23.5%
-Exchanges (6): Hotcoin, Gate, Bitget, Toobit, Ourbit, KCEX
-Life: alive · last code push 2026-12-05 · last Telegram post 2026-01-14
-Back to ATH: price $0.159 vs ATH $0.523 (2026-08-31) = 3.3x to get back to the ATH (70% below it)
-ATH market cap: about $150.80M at today's supply (now $45.97M)
-Potential: 2.5x its all-time high ($0.523 on 2026-08-31) = $1.31, about 8.2x from here · it would need a $376.99M market cap · 0.1x to reach a typical "Binance Wallet IDO" coin
-
-**Why it's here**
-- healthy trading for its size (19% of its value traded in a day)
-- climbed from #449 to #391 in size ranking over 10 days
-- alive: code pushed 2 days ago
-
-**Watch out**
-- only 29% of tokens released so far — future unlocks could weigh on price
-
-[CoinGecko](https://www.coingecko.com/en/coins/unitas) · [Website](https://unitas.so/) · [X](https://x.com/UnitasLabs) · [Telegram](https://t.me/UnitasLabs) (10,787 members)
-
-### 12. Artrade (ATR) — score 26 · Micro cap
-Price $0.000238 · Market cap $300K · 24h trading $41K · Week +5.3%
-Exchanges (2): MEXC, Gate
-Life: zombie · last code push 2022-03-16
-Back to ATH: price $0.000238 vs ATH $0.101 (2024-04-03) = 424x to get back to the ATH (100% below it)
-ATH market cap: about $127.30M at today's supply (now $300K)
-Potential: 2.5x its all-time high ($0.101 on 2024-04-03) = $0.253, about 1,060x from here · it would need a $318.25M market cap · 1.8x to reach a typical "NFT Marketplace" coin
-
-**Why it's here**
-- tiny market cap ($300K) — lots of room to grow
-- healthy trading for its size (14% of its value traded in a day)
-- price up on the day (+3.0%) and the week (+5.3%)
-- in a sector you're watching (Real World Assets (RWA))
-
-**Watch out**
-- zombie: still trades, but last sign of life was 1727 days ago
-- 2.5x its old high is 1,060x away — coins this far below their peak rarely get back
-
-[CoinGecko](https://www.coingecko.com/en/coins/artrade) · [Website](https://www.artrade.app/) · [X](https://x.com/artradeapp) · [Telegram](https://t.me/ArtradeEnglish) (8,969 members)
-
-### 13. Pearl (PEARL) — score 18 · Large cap
-Price $1.41 · Market cap $566.54M · 24h trading $13.32M · Week -12.8%
-Exchanges (10): BigONE, Gate, Ourbit, Coinbase Exchange, SafeTrade, LBank, Kraken, MEXC, …
+### 4. Swash (SWASH) — score 51 · Micro cap · BACK ON THE RADAR
+Back because: trading spike (69.4x normal); score up 24 since first picked (27 → 51)
+Price $0.000279 · Market cap $278K · 24h trading $53K · Week +6.3%
+Exchanges (1): Gate
 Life: alive · last code push 2026-12-07
-Back to ATH: price $1.41 vs ATH $2.48 (2026-11-23) = 1.8x to get back to the ATH (43% below it)
-ATH market cap: about $996.46M at today's supply (now $566.54M)
-Potential: 2.5x its all-time high ($2.48 on 2026-11-23) = $6.20, about 4.4x from here · it would need a $2.49B market cap · 0.0x to reach a typical "Artificial Intelligence (AI)" coin
+Back to ATH: price $0.000279 vs ATH $0.95 (2021-10-31) = 3,400x to get back to the ATH (100% below it)
+ATH market cap: about $945.49M at today's supply (now $278K)
+Potential: 2.5x its all-time high ($0.95 on 2021-10-31) = $2.38, about 8,500x from here · it would need a $2.36B market cap
 
 **Why it's here**
+- back on the radar: trading spike (69.4x normal); score up 24 since first picked (27 → 51)
+- tiny market cap ($278K) — lots of room to grow
+- healthy trading for its size (19% of its value traded in a day)
+- trading is 69.4x its normal level
+- price up on the day (+0.1%) and the week (+6.3%)
+- alive: code pushed 1 day ago
+
+**Watch out**
+- 2.5x its old high is 8,500x away — coins this far below their peak rarely get back
+
+[CoinGecko](https://www.coingecko.com/en/coins/swash) · [Website](https://swashapp.io/) · [X](https://x.com/swashapp) · [Telegram](https://t.me/swashapp_group) (7,470 members)
+
+### 5. ORO (SN15) — score 46 · Micro cap · BACK ON THE RADAR
+Back because: trading spike (8.3x normal)
+Price $2.09 · Market cap $5.04M · 24h trading $195K · Week -22.9%
+Exchanges (1): Subnet Tokens
+Life: alive · last code push 2026-12-07
+Back to ATH: price $2.09 vs ATH $11.01 (2026-08-28) = 5.3x to get back to the ATH (81% below it)
+ATH market cap: about $26.53M at today's supply (now $5.04M)
+Potential: 2.5x its all-time high ($11.01 on 2026-08-28) = $27.52, about 13.2x from here · it would need a $66.33M market cap · 0.0x to reach a typical "DeFAI" coin
+
+**Why it's here**
+- back on the radar: trading spike (8.3x normal)
+- small market cap ($5.04M)
+- trading is 8.3x its normal level
+- 81% below its all-time high, but still actively traded
 - in a sector you're watching (Artificial Intelligence (AI))
-- alive: code pushed today
+- alive: code pushed 1 day ago
 
 **Watch out**
 - couldn't check community size (no Telegram or X follower count)
 
-[CoinGecko](https://www.coingecko.com/en/coins/pearl-2) · [Website](https://pearlresearch.ai/) · [X](https://x.com/prlnet)
+[CoinGecko](https://www.coingecko.com/en/coins/bitquant) · [Website](https://oroagents.com/) · [X](https://x.com/oroagents)
 
-### 14. Galaxia (GXA) — score 16 · Micro cap
-Price $0.000359 · Market cap $1.28M · 24h trading $21K · Week +71.5%
-Exchanges (1): LBank
-Life: zombie · last code push 2025-03-19
-Back to ATH: price $0.000359 vs ATH $0.0233 (2023-01-24) = 64.9x to get back to the ATH (98% below it)
-ATH market cap: about $83.34M at today's supply (now $1.28M)
-Potential: 2.5x its all-time high ($0.0233 on 2023-01-24) = $0.0583, about 162x from here · it would need a $208.34M market cap
+### 6. UXLINK (UXLINK) — score 44 · Micro cap · BACK ON THE RADAR
+Back because: trading spike (8.8x normal)
+Price $0.000153 · Market cap $153K · 24h trading $53K · Week +21.6%
+Exchanges (2): Gate, DigiFinex
+Life: unknown
+Back to ATH: price $0.000153 vs ATH $3.68 (2024-12-24) = 24,026x to get back to the ATH (100% below it)
+ATH market cap: about $3.67B at today's supply (now $153K)
+Potential: 2.5x its all-time high ($3.68 on 2024-12-24) = $9.20, about 60,064x from here · it would need a $9.19B market cap · 1.0x to reach a typical "SocialFi" coin
 
 **Why it's here**
-- tiny market cap ($1.28M) — lots of room to grow
-- price up on the day (+12.0%) and the week (+71.5%)
-- climbed from #3218 to #2451 in size ranking over 10 days
+- back on the radar: trading spike (8.8x normal)
+- tiny market cap ($153K) — lots of room to grow
+- healthy trading for its size (35% of its value traded in a day)
+- trading is 8.8x its normal level
 
 **Watch out**
-- only 47% of tokens released so far — future unlocks could weigh on price
-- zombie: still trades, but last sign of life was 628 days ago
-- 2.5x its old high is 162x away — coins this far below their peak rarely get back
+- 2.5x its old high is 60,064x away — coins this far below their peak rarely get back
 
-[CoinGecko](https://www.coingecko.com/en/coins/galaxia) · [Website](http://www.galaxiacoin.io/) · [X](https://x.com/GXA__galaxia) · [Telegram](https://t.me/GXACommunity) (5,722 members)
+[CoinGecko](https://www.coingecko.com/en/coins/uxlink) · [Website](https://www.uxlink.io/) · [X](https://x.com/UXLINKofficial) · [Telegram](https://t.me/uxlinkofficial2) (80,018 members)
 
-## Tracking — what changed today (121 of 1066 past picks)
+### 7. OpenAI (Ondo Private Market Note) (OPAIPON) — score 40 · Small cap · BACK ON THE RADAR
+Back because: trading spike (555.1x normal)
+Price $867.20 · Market cap $14.66M · 24h trading $1.51M · Week -13.5%
+Exchanges (1): Ondo Perps (Spot)
+Life: unknown
+Back to ATH: price $867.20 vs ATH $1K (2026-10-14) = 1.3x to get back to the ATH (24% below it)
+ATH market cap: about $19.19M at today's supply (now $14.66M)
+Potential: 2.5x its all-time high ($1K on 2026-10-14) = $3K, about 3.3x from here · it would need a $47.97M market cap · 1.3x to reach a typical "Real World Assets (RWA)" coin
 
-- **tensorprox (SN91)** · first picked 2026-12-06 at $0.407 · now $0.416 (+2.4%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **HubSuite (HSUITE)** · first picked 2026-12-06 at $0.0000466 · now $0.0000474 (+1.6%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Chirp Token (CHIRP)** · first picked 2026-12-05 at $0.00493 · now $0.00567 (+15.0%) · last rating: skip: climbed from #3445 to #2872 in size ranking over 10 days; price up 51% this week
-- **PolarisCloud.ai (SN49)** · first picked 2026-12-04 at $0.236 · now $0.179 (-24.1%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Paparazzi Token (PAPARAZZI)** · first picked 2026-11-30 at $0.00004 · now $0.0000229 (-42.7%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **PACT (PACT)** · first picked 2026-11-30 at $0.000246 · now $0.000249 (+1.1%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **4EVERLAND (4EVER)** · first picked 2026-11-29 at $0.000098 · now $0.0000978 (-0.3%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **Nebius Group N.V. (Backpack Securities) (NBIS)** · first picked 2026-11-29 at $89.06 · now $98.58 (+10.7%) · last rating: skip: passes the safety filters again
-- **Mori Finance (MORI)** · first picked 2026-11-23 at $0.0951 · now $0.0502 (-47.2%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **Aleph Zero (AZERO)** · first picked 2026-11-23 at $0.00478 · now $0.001 (-79.1%) · last rating: skip: price up 68% in a day
-- **Uquid Coin (UQC)** · first picked 2026-11-22 at $2.74 · now $2.69 (-1.8%) · last rating: skip: passes the safety filters again
-- **SuiNS Token (NS)** · first picked 2026-11-22 at $0.00688 · now $0.00433 (-37.0%) · last rating: skip: passes the safety filters again
-- **Sapien (SAPIEN)** · first picked 2026-11-20 at $0.04 · now $0.0307 (-23.1%) · last rating: skip · re-checked in depth: trading jumped to 8.7x its normal level
-- **Syscoin (SYS)** · first picked 2026-11-19 at $0.00281 · now $0.00212 (-24.6%) · last rating: skip · re-checked in depth: trading jumped to 20.2x its normal level
-- **Artificial Liquid Intelligence (ALI)** · first picked 2026-11-18 at $0.00103 · now $0.00123 (+18.9%) · last rating: skip: climbed from #1234 to #935 in size ranking over 10 days; price up 66% this week; price up 29% in a day
-- **HeyElsa (ELSA)** · first picked 2026-11-17 at $0.0587 · now $0.113 (+91.8%) · last rating: caution: price up 26% in a day
-- **ALEX Lab (ALEX)** · first picked 2026-11-17 at $0.0026 · now $0.000769 (-70.5%) · last rating: caution: passes the safety filters again
-- **MXNB (MXNB)** · first picked 2026-11-17 at $0.0539 · now $0.0498 (-7.6%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **DeBox (BOX)** · first picked 2026-11-15 at $0.0199 · now $0.0179 (-10.1%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **Common (COMMON)** · first picked 2026-11-15 at $0.0000445 · now $0.000024 (-45.9%) · last rating: skip: price up 50% in a day; passes the safety filters again
-- **KYVE Network (KYVE)** · first picked 2026-11-15 at $0.00286 · now $0.00177 (-37.9%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **CESS Network (CESS)** · first picked 2026-11-14 at $0.00134 · now $0.00104 (-22.3%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **Bit2Me (B2M)** · first picked 2026-11-13 at $0.00373 · now $0.00302 (-19.1%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Aurelius (SN37)** · first picked 2026-11-13 at $0.56 · now $0.374 (-33.2%) · last rating: caution: trading jumped to 3.2x its normal level
-- **SilverTimes Token (STT)** · first picked 2026-11-11 at $53.42 · now $46.16 (-13.6%) · last rating: skip: passes the safety filters again
-- **Phoenic Token (PNIC)** · first picked 2026-11-11 at $0.00109 · now $0.000324 (-70.3%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **United States Oil Fund • Robinhood Token (USO)** · first picked 2026-11-11 at $142.89 · now $139.35 (-2.5%) · last rating: skip: climbed from #2344 to #1952 in size ranking over 10 days
-- **Masx.ai (SN104)** · first picked 2026-11-10 at $0.882 · now $0.714 (-19.0%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **ShopinX (SHOPINX)** · first picked 2026-11-10 at $0.0183 · now $0.0115 (-36.9%) · last rating: skip: passes the safety filters again
-- **Tokenised GBP (TGBP)** · first picked 2026-11-09 at $1.34 · now $1.30 (-3.0%) · last rating: skip: trading jumped to 4.3x its normal level
-- **BugsCoin (BGSC)** · first picked 2026-11-09 at $0.000506 · now $0.00103 (+103.8%) · last rating: skip · re-checked in depth: back on the New list: trading spike (13.1x normal); score up 24 since first picked (29 → 53); score 53 now vs 29 when first picked; climbed from #1294 to #1061 in size ranking over 10 days; trading jumped to 13.1x its normal level
-- **Parano1d (NOID)** · first picked 2026-11-09 at $0.316 · now $0.206 (-34.9%) · last rating: skip: price up 82% this week; trading jumped to 3.6x its normal level
-- **Venice Token (VVV)** · first picked 2026-11-08 at $20.37 · now $24.69 (+21.2%) · last rating: caution: on CoinGecko's trending searches
-- **DOVU (DOVU)** · first picked 2026-11-08 at $0.001 · now $0.000441 (-55.9%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Swarm (BZZ)** · first picked 2026-11-08 at $0.0619 · now $0.0973 (+57.1%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **TrueFi (TRU)** · first picked 2026-11-08 at $0.000926 · now $0.00000708 (-99.2%) · last rating: skip: price down 30% in a day
-- **Vanar (VANRY)** · first picked 2026-11-08 at $0.000382 · now $0.000216 (-43.5%) · last rating: caution: now fails a safety filter: suspicious, fake-looking trading volume
-- **Everything (EV)** · first picked 2026-11-07 at $0.000254 · now $0.00014 (-44.8%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Chainflip (FLIP)** · first picked 2026-11-07 at $0.334 · now $0.162 (-51.5%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **ThetaDrop (TDROP)** · first picked 2026-11-07 at $0.000418 · now $0.000241 (-42.4%) · last rating: skip: trading jumped to 3.2x its normal level
-- **Epic Private Internet Cash (EPIC)** · first picked 2026-11-05 at $0.786 · now $0.991 (+26.2%) · last rating: skip: now fails a safety filter: stablecoin or gold token
-- **Ridges AI (SN62)** · first picked 2026-11-05 at $1.91 · now $1.01 (-47.0%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **CoinMarketCap 20 Index DTF (CMC20)** · first picked 2026-11-05 at $163.06 · now $98.98 (-39.3%) · last rating: skip: passes the safety filters again
-- **Star Atlas DAO (POLIS)** · first picked 2026-11-05 at $0.00967 · now $0.00679 (-29.8%) · last rating: skip: passes the safety filters again
-- **iota (SN9)** · first picked 2026-11-04 at $5.29 · now $3.75 (-29.1%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- **Camp Network (CAMP)** · first picked 2026-11-04 at $0.000136 · now $0.0000277 (-79.6%) · last rating: skip: passes the safety filters again
-- **Vidaio (SN85)** · first picked 2026-11-04 at $1.06 · now $0.488 (-54.1%) · last rating: caution: passes the safety filters again
-- **THORChain Yield (TCY)** · first picked 2026-11-03 at $0.184 · now $0.087 (-52.7%) · last rating: skip: passes the safety filters again
-- **ShareToken (SHR)** · first picked 2026-11-03 at $0.000235 · now $0.000176 (-25.2%) · last rating: skip: price up 30% in a day
-- **Forever (FOREVER)** · first picked 2026-11-03 at $0.006 · now $0.000764 (-87.3%) · last rating: skip: price down 58% this week
-- **Manadia (UMXM)** · first picked 2026-11-02 at $0.0193 · now $0.000842 (-95.6%) · last rating: skip: price down 69% this week; price up 41% in a day
-- **SMARDEX (SDEX)** · first picked 2026-11-02 at $0.000662 · now $0.00058 (-12.3%) · last rating: skip · re-checked in depth: score 25 now vs 42 when first picked; trading jumped to 4.7x its normal level; passes the safety filters again
-- **Radix (XRD)** · first picked 2026-11-01 at $0.000198 · now $0.000464 (+134.2%) · last rating: caution: passes the safety filters again
-- **Vara Network (VARA)** · first picked 2026-11-01 at $0.000454 · now $0.00035 (-23.0%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **TrustSwap (SWAP)** · first picked 2026-11-01 at $0.0374 · now $0.028 (-25.1%) · last rating: caution: now fails a safety filter: too little trading to sell out of
-- **embercurve (EMBER)** · first picked 2026-10-31 at $0.00185 · now $0.000907 (-50.9%) · last rating: skip: price up 47% in a day
-- **Mysterium (MYST)** · first picked 2026-10-30 at $0.0932 · now $0.111 (+19.5%) · last rating: caution: trading jumped to 3.4x its normal level
-- **xMoney (XMN)** · first picked 2026-10-30 at $0.00039 · now $0.000639 (+63.9%) · last rating: skip · re-checked in depth: no longer on Kraken, MEXC, BTSE; climbed from #3123 to #1919 in size ranking over 10 days; price up 268% this week; price up 395% in a day; trading jumped to 8.5x its normal level
-- **Nesa (NES)** · first picked 2026-10-29 at $0.116 · now $0.163 (+41.2%) · last rating: skip: price down 26% in a day
-- **Perpetual Protocol (PERP)** · first picked 2026-10-28 at $0.0204 · now $0.0122 (-40.3%) · last rating: skip: now fails a safety filter: too little trading to sell out of
-- …and 61 more (see tracked.json or the dashboard)
+**Why it's here**
+- back on the radar: trading spike (555.1x normal)
+- small market cap ($14.66M)
+- healthy trading for its size (10% of its value traded in a day)
+- trading is 555.1x its normal level
+- in a sector you're watching (Real World Assets (RWA))
+
+**Watch out**
+- couldn't check community size (no Telegram or X follower count)
+
+[CoinGecko](https://www.coingecko.com/en/coins/openai-ondo-private-market-note) · [Website](https://app.ondo.finance/) · [X](https://x.com/ondo)
+
+### 8. VinuChain (VC) — score 36 · Micro cap
+Price $0.000306 · Market cap $303K · 24h trading $51K · Week -33.1%
+Exchanges (1): Gate
+Life: unknown
+Back to ATH: price $0.000306 vs ATH $0.226 (2023-12-18) = 737x to get back to the ATH (100% below it)
+ATH market cap: about $223.49M at today's supply (now $303K)
+Potential: 2.5x its all-time high ($0.226 on 2023-12-18) = $0.564, about 1,843x from here · it would need a $558.72M market cap
+
+**Why it's here**
+- tiny market cap ($303K) — lots of room to grow
+- healthy trading for its size (17% of its value traded in a day)
+- trading is 4.2x its normal level
+
+**Watch out**
+- 2.5x its old high is 1,843x away — coins this far below their peak rarely get back
+
+[CoinGecko](https://www.coingecko.com/en/coins/vinuchain) · [Website](https://vinuchain.org/) · [X](https://x.com/vinuchain) · [Telegram](https://t.me/vitainu) (15,466 members)
+
+### 9. UCHAIN (UCN) — score 22 · Small cap · BACK ON THE RADAR
+Back because: trading spike (31.0x normal)
+Price $105.63 · Market cap $10.56M · 24h trading $509K · Week -3.8%
+Exchanges (1): BingX
+Life: zombie · last code push 2019-09-17
+Back to ATH: price $105.63 vs ATH $2K (2026-01-11) = 17.1x to get back to the ATH (94% below it)
+ATH market cap: about $180.66M at today's supply (now $10.56M)
+Potential: 2.5x its all-time high ($2K on 2026-01-11) = $5K, about 42.8x from here · it would need a $451.65M market cap
+
+**Why it's here**
+- back on the radar: trading spike (31.0x normal)
+- small market cap ($10.56M)
+- trading is 31.0x its normal level
+- 94% below its all-time high, but still actively traded
+
+**Watch out**
+- zombie: still trades, but last sign of life was 2639 days ago
+- couldn't check community size (no Telegram or X follower count)
+
+[CoinGecko](https://www.coingecko.com/en/coins/uchain-2) · [Website](https://uchain.com/)
+
+### 10. FOREVERS (FRVRS) — score 17 · Small cap
+Price $0.0219 · Market cap $18.95M · 24h trading $525K · Week n/a
+Exchanges (1): WEEX
+Life: alive · last Telegram post 2026-12-07
+Back to ATH: price $0.0219 vs ATH $0.0221 (2026-12-08) = 1.0x to get back to the ATH (1% below it)
+ATH market cap: about $19.11M at today's supply (now $18.95M)
+Potential: 2.5x its all-time high ($0.0221 on 2026-12-08) = $0.0553, about 2.5x from here · it would need a $47.77M market cap
+
+**Why it's here**
+- small market cap ($18.95M)
+- alive: Telegram post 1 day ago
+
+[CoinGecko](https://www.coingecko.com/en/coins/forevers) · [Website](https://forevers.market/) · [X](https://x.com/FOREVERSToken) · [Telegram](https://t.me/FOREVERStoken) (1,146 members)
+
+## Tracking — what changed today (147 of 1069 past picks)
+
+- **Galaxia (GXA)** · first picked 2026-12-07 at $0.000359 · now $0.000396 (+10.1%) · last rating: skip: climbed from #3138 to #2360 in size ranking over 10 days; price up 79% this week
+- **RealGo (RT)** · first picked 2026-12-07 at $0.000332 · now $0.000271 (-18.2%) · last rating: skip: price down 67% this week
+- **Aster (ASTER)** · first picked 2026-12-05 at $0.369 · now $0.39 (+5.8%) · last rating: caution: now fails a safety filter: bigger than $1.00B (above your size bands)
+- **Extended (XTEN)** · first picked 2026-12-01 at $0.149 · now $0.13 (-12.9%) · last rating: caution: on CoinGecko's trending searches; price up 27% in a day
+- **SOON (SOON)** · first picked 2026-11-30 at $0.246 · now $0.22 (-10.4%) · last rating: skip: climbed from #272 to #176 in size ranking over 10 days
+- **PACT (PACT)** · first picked 2026-11-30 at $0.000246 · now $0.000257 (+4.6%) · last rating: caution: climbed from #1325 to #983 in size ranking over 10 days; passes the safety filters again
+- **Phantasma Phoenix (SOUL)** · first picked 2026-11-29 at $0.00573 · now $0.00285 (-50.2%) · last rating: skip: price down 53% this week
+- **4EVERLAND (4EVER)** · first picked 2026-11-29 at $0.000098 · now $0.0000977 (-0.3%) · last rating: caution: passes the safety filters again
+- **Oobit (OOB)** · first picked 2026-11-25 at $0.00419 · now $0.00258 (-38.5%) · last rating: caution: passes the safety filters again
+- **FC Porto (PORTO)** · first picked 2026-11-25 at $0.315 · now $0.231 (-26.6%) · last rating: skip: trading jumped to 3.7x its normal level
+- **FAR Labs (FAR)** · first picked 2026-11-25 at $0.000326 · now $0.000302 (-7.3%) · last rating: caution: passes the safety filters again
+- **Voxies (VOXEL)** · first picked 2026-11-25 at $0.00179 · now $0.00149 (-16.8%) · last rating: skip: passes the safety filters again
+- **Secret (SCRT)** · first picked 2026-11-24 at $0.00363 · now $0.00308 (-15.2%) · last rating: skip: passes the safety filters again
+- **Harvest Finance (FARM)** · first picked 2026-11-23 at $5.11 · now $4.53 (-11.4%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Ondo Big 5 Core Allocation Portfolio (BIG5ON)** · first picked 2026-11-19 at $23.65 · now $22.22 (-6.0%) · last rating: skip: trading jumped to 5.1x its normal level
+- **ALEX Lab (ALEX)** · first picked 2026-11-17 at $0.0026 · now $0.00082 (-68.5%) · last rating: caution: now fails a safety filter: too little trading to sell out of
+- **MXNB (MXNB)** · first picked 2026-11-17 at $0.0539 · now $0.0507 (-6.0%) · last rating: skip: trading jumped to 3.8x its normal level; passes the safety filters again
+- **Bluzelle (BLZ)** · first picked 2026-11-16 at $0.00682 · now $0.00557 (-18.2%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Common (COMMON)** · first picked 2026-11-15 at $0.0000445 · now $0.0000219 (-50.8%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **JAGENT (JAGENT)** · first picked 2026-11-15 at $0.00000187 · now $1.53e-9 (-99.9%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Bit2Me (B2M)** · first picked 2026-11-13 at $0.00373 · now $0.00284 (-23.9%) · last rating: skip: passes the safety filters again
+- **higher.fun (HIGH)** · first picked 2026-11-13 at $0.000463 · now $0.000192 (-58.6%) · last rating: skip: price up 44% in a day; passes the safety filters again
+- **Dynex (DNX)** · first picked 2026-11-13 at $0.001 · now $0.000351 (-65.0%) · last rating: skip: price down 67% this week
+- **KONET (KONET)** · first picked 2026-11-12 at $0.013 · now $0.00607 (-53.2%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Superform (UP)** · first picked 2026-11-11 at $0.0559 · now $0.0376 (-32.7%) · last rating: caution: trading jumped to 9.8x its normal level
+- **Phoenic Token (PNIC)** · first picked 2026-11-11 at $0.00109 · now $0.000224 (-79.4%) · last rating: skip: price down 31% in a day
+- **τaos (SN79)** · first picked 2026-11-11 at $0.671 · now $0.427 (-36.4%) · last rating: caution: passes the safety filters again
+- **ShopinX (SHOPINX)** · first picked 2026-11-10 at $0.0183 · now $0.0115 (-37.1%) · last rating: skip: now fails a safety filter: most tokens not released yet (big unlocks coming)
+- **Ontology Gas (ONG)** · first picked 2026-11-09 at $0.0611 · now $0.0474 (-22.5%) · last rating: skip: trading jumped to 3.3x its normal level
+- **Palladium Network (PLLDV3)** · first picked 2026-11-09 at $0.648 · now $0.163 (-74.8%) · last rating: skip: passes the safety filters again
+- **SAFEbit (SAFE)** · first picked 2026-11-08 at $0.0183 · now $0.00807 (-55.8%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Swarm (BZZ)** · first picked 2026-11-08 at $0.0619 · now $0.109 (+76.1%) · last rating: skip · re-checked in depth: climbed from #1526 to #1262 in size ranking over 10 days; trading jumped to 3.5x its normal level; passes the safety filters again
+- **TrueFi (TRU)** · first picked 2026-11-08 at $0.000926 · now $0.0000104 (-98.9%) · last rating: skip: price down 91% this week
+- **ItsAI (SN32)** · first picked 2026-11-08 at $0.552 · now $0.34 (-38.3%) · last rating: caution: trading jumped to 4.5x its normal level; passes the safety filters again
+- **Emblem Vault (EMBLEM)** · first picked 2026-11-08 at $0.00221 · now $0.000895 (-59.5%) · last rating: skip: price down 29% in a day; trading jumped to 4.4x its normal level
+- **Chainflip (FLIP)** · first picked 2026-11-07 at $0.334 · now $0.178 (-46.6%) · last rating: skip: passes the safety filters again
+- **Sταking (SN88)** · first picked 2026-11-07 at $0.544 · now $0.337 (-38.0%) · last rating: caution: passes the safety filters again
+- **OpenKaito (SN5)** · first picked 2026-11-06 at $2.73 · now $1.83 (-33.0%) · last rating: skip: passes the safety filters again
+- **00 Token (00)** · first picked 2026-11-06 at $0.00836 · now $0.00315 (-62.3%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Epic Private Internet Cash (EPIC)** · first picked 2026-11-05 at $0.786 · now $0.891 (+13.4%) · last rating: skip: passes the safety filters again
+- **Ridges AI (SN62)** · first picked 2026-11-05 at $1.91 · now $0.994 (-47.9%) · last rating: caution: passes the safety filters again
+- **ZAR Universal (ZARU)** · first picked 2026-11-05 at $0.0607 · now $0.0566 (-6.7%) · last rating: skip: passes the safety filters again
+- **Star Atlas DAO (POLIS)** · first picked 2026-11-05 at $0.00967 · now $0.0062 (-35.9%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **River (RIVER)** · first picked 2026-11-04 at $0.893 · now $0.675 (-24.4%) · last rating: skip: climbed from #725 to #552 in size ranking over 10 days; price up 25% in a day
+- **iota (SN9)** · first picked 2026-11-04 at $5.29 · now $3.69 (-30.2%) · last rating: skip: passes the safety filters again
+- **Pirate Chain (ARRR)** · first picked 2026-11-04 at $0.193 · now $0.175 (-9.4%) · last rating: skip: price up 53% this week
+- **Vidaio (SN85)** · first picked 2026-11-04 at $1.06 · now $0.482 (-54.6%) · last rating: caution: now fails a safety filter: too little trading to sell out of
+- **UCHAIN (UCN)** · first picked 2026-11-03 at $137.79 · now $105.63 (-23.3%) · last rating: skip · re-checked in depth: back on the New list: trading spike (31.0x normal); trading jumped to 31.0x its normal level; passes the safety filters again
+- **THORChain Yield (TCY)** · first picked 2026-11-03 at $0.184 · now $0.104 (-43.4%) · last rating: skip: trading jumped to 3.4x its normal level
+- **ShareToken (SHR)** · first picked 2026-11-03 at $0.000235 · now $0.000182 (-22.5%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Forever (FOREVER)** · first picked 2026-11-03 at $0.006 · now $0.000519 (-91.3%) · last rating: skip: price down 32% in a day; now fails a safety filter: suspicious, fake-looking trading volume
+- **Swash (SWASH)** · first picked 2026-11-02 at $0.000884 · now $0.000279 (-68.4%) · last rating: skip · re-checked in depth: back on the New list: trading spike (69.4x normal); score up 24 since first picked (27 → 51); score 51 now vs 27 when first picked; signs of life: zombie → alive; trading jumped to 69.4x its normal level; passes the safety filters again
+- **SMARDEX (SDEX)** · first picked 2026-11-02 at $0.000662 · now $0.000576 (-12.9%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Astra Nova (RVV)** · first picked 2026-11-02 at $0.000036 · now $0.0000143 (-60.4%) · last rating: skip: climbed from #7288 to #5336 in size ranking over 10 days
+- **XDB CHAIN (XDB)** · first picked 2026-11-02 at $0.0000774 · now $0.0000406 (-47.5%) · last rating: skip: now fails a safety filter: too little trading to sell out of
+- **Radix (XRD)** · first picked 2026-11-01 at $0.000198 · now $0.000548 (+176.5%) · last rating: caution: trading jumped to 4.4x its normal level
+- **Guild of Guardians (GOG)** · first picked 2026-11-01 at $0.000841 · now $0.000569 (-32.3%) · last rating: skip: trading jumped to 3.6x its normal level
+- **TrustSwap (SWAP)** · first picked 2026-11-01 at $0.0374 · now $0.0285 (-23.7%) · last rating: caution · re-checked in depth: signs of life: alive → quiet; trading jumped to 5.2x its normal level; passes the safety filters again
+- **Credible Finance (CRED)** · first picked 2026-10-31 at $0.686 · now $0.7 (+2.0%) · last rating: caution: passes the safety filters again
+- **BNB Attestation Service (BAS)** · first picked 2026-10-30 at $0.0153 · now $0.0114 (-25.6%) · last rating: skip: passes the safety filters again
+- …and 87 more (see tracked.json or the dashboard)
 
 ## Thrown out today
-- memecoin or other sector you excluded: 8,640
-- too little trading to sell out of: 4,807
-- already picked before (watched in Tracking instead): 800
-- no market cap data: 393
-- stablecoin or gold token: 207
-- most tokens not released yet (big unlocks coming): 207
+- memecoin or other sector you excluded: 8,617
+- too little trading to sell out of: 4,786
+- already picked before (watched in Tracking instead): 826
+- no market cap data: 412
+- most tokens not released yet (big unlocks coming): 211
+- stablecoin or gold token: 210
 - bigger than $1.00B (above your size bands): 59
-- no centralized exchange listing: 58
-- suspicious, fake-looking trading volume: 29
-- community too small (under your minimum): 27
+- no centralized exchange listing: 56
+- community too small (under your minimum): 28
+- suspicious, fake-looking trading volume: 26
 - wrapped or staked copy of another coin: 24
-- looks dead (website down, no code or posts in months): 3
-- no working website or X account: 2
+- no working website or X account: 6
+- looks dead (website down, no code or posts in months): 2
