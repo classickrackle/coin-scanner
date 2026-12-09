@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-09",
+ "ratings": {
+  "rayls": "caution",
+  "antseed": "caution",
+  "cambria": "caution",
+  "ovr": "caution",
+  "warden-2": "caution",
+  "decentrawood": "caution",
+  "vanar-chain-2": "skip",
+  "byteleap": "skip",
+  "voxies": "skip",
+  "macropod": "skip",
+  "compute-substrate": "skip",
+  "neural-engine-byte": "skip",
+  "palm-ai": "skip",
+  "harvest-finance": "skip",
+  "acala": "skip",
+  "goldfinch": "skip",
+  "vidaio": "skip",
+  "zip-coin": "skip",
+  "keeta": "skip",
+  "ai-factory": "skip",
+  "tenset": "skip",
+  "katana-network-token": "skip",
+  "bem-2": "skip",
+  "stratis": "skip",
+  "logicnet": "skip",
+  "inverse-finance": "skip",
+  "airswap": "skip",
+  "xpla": "skip"
+ },
+ "conviction": {
+  "rayls": "medium",
+  "antseed": "medium",
+  "cambria": "low",
+  "ovr": "low",
+  "warden-2": "low",
+  "decentrawood": "low"
+ },
+ "cases": {
+  "rayls": {
+   "upside": "Insiders pushed their unlock from December 2026 to monthly from May 2027 (announced around 2026-10-28), so the biggest supply overhang is off the table for five months; any named bank or institution going live on Rayls would be the trigger, but none is dated.",
+   "cheap": "A real company (Parfin) with Coinbase, Kraken and Binance Alpha listings trading at under $3M market cap; the market has written off RWA chains with no visible on-chain usage.",
+   "wrongIf": "No named institution deploys on Rayls by the end of March 2027, or daily trading falls back under $300K.",
+   "vsScanner": "Agree it is real and alive, but today's 6.5x volume has no news behind it and only 28% of supply is out, so the tiny market cap is less cheap than it looks (fully diluted about $10M).",
+   "catalystDate": "2027-05"
+  },
+  "antseed": {
+   "upside": "A working peer-to-peer marketplace for AI model access on Base (live since May 2026, about 150B tokens processed and $285K settled by September); growth in paid usage would show up on-chain.",
+   "cheap": "Just started trading (high on 2026-12-03) and only on Kraken, so few buyers can reach it yet; a bigger exchange listing would get it noticed.",
+   "wrongIf": "Price falls below $0.20, or on-chain settled volume stops growing by the end of January 2027.",
+   "vsScanner": "Real product, but a week-old token with 71% of supply still locked and an undisclosed private-sale price; the scanner's size-rank climb is just launch-week trading."
+  },
+  "cambria": {
+   "upside": "Real game whose token only launched on 2026-10-29 on Base; a reported move to Robinhood Chain could bring attention, but it is unconfirmed and undated.",
+   "cheap": "Fresh launches with 73% of supply locked usually drift down as airdrop holders sell; not overlooked, just being sold.",
+   "wrongIf": "Price makes a new low under $0.0006 or the Robinhood Chain expansion is not announced by the end of Q1 2027.",
+   "vsScanner": "Today's +21% is noise inside a 71% fall since launch six weeks ago."
+  },
+  "ovr": {
+   "upside": "No dated catalyst found; the AR mapping app still runs and the team claims buybacks from Web2 revenue, but nothing new is announced.",
+   "cheap": "A 2021 metaverse token the market has moved on from; no reason found it is mispriced.",
+   "wrongIf": "Today's +29% jump is fully given back within a week.",
+   "vsScanner": "The rise has no news behind it and the 2021 high was a bull-run spike, so the 120x ATH gap is irrelevant."
+  },
+  "warden-2": {
+   "upside": "No dated catalyst found; the AI agent network parts are still labelled 'coming soon'.",
+   "cheap": "Down 99% since its February 2026 launch with 75% of supply still locked; unwanted, not overlooked.",
+   "wrongIf": "No agent-network launch by the end of Q1 2027, or a new low under $0.001.",
+   "vsScanner": "Big-exchange listings make it look sturdier than it is; ongoing unlocks into a $343K market cap are a heavy weight."
+  },
+  "decentrawood": {
+   "upside": "Claims a steady stream of launches (AI agents, a game, DAO), but I could not confirm the October launches happened.",
+   "cheap": "Coverage reads like paid press releases; no sign of real users outside them.",
+   "wrongIf": "No verifiable user numbers or launches by the end of January 2027.",
+   "vsScanner": "Scanner sees a +25% week; the story behind it is promotional, and 71% of supply is still locked."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin today has a dated, verified catalyst ahead of it; the two real projects (Rayls, AntSeed) have no event in the next few months that I can confirm.",
+ "athCheck": {
+  "rayls": "stretch",
+  "antseed": "realistic",
+  "cambria": "stretch",
+  "ovr": "unlikely",
+  "warden-2": "unlikely",
+  "decentrawood": "stretch",
+  "vanar-chain-2": "unlikely",
+  "byteleap": "unlikely",
+  "voxies": "unlikely",
+  "macropod": "unlikely",
+  "compute-substrate": "unlikely",
+  "neural-engine-byte": "unlikely",
+  "palm-ai": "unlikely"
+ },
+ "lifeCheck": {
+  "rayls": "alive",
+  "antseed": "alive",
+  "cambria": "alive",
+  "ovr": "quiet",
+  "warden-2": "quiet",
+  "decentrawood": "quiet",
+  "vanar-chain-2": "quiet",
+  "byteleap": "zombie",
+  "voxies": "zombie",
+  "macropod": "alive",
+  "compute-substrate": "quiet",
+  "neural-engine-byte": "alive",
+  "palm-ai": "zombie"
+ },
+ "news": {
+  "rayls": {
+   "text": "Investors and team extended vesting so their RLS unlocks monthly over four years from May 2027 instead of in December 2026.",
+   "date": "2026-10-28",
+   "url": "https://x.com/RaylsLabs"
+  },
+  "antseed": {
+   "text": "The token began trading in early December and hit its high on 2026-12-03; Kraken is its only exchange.",
+   "date": "2026-12-03",
+   "url": "https://beincrypto.com/price/antseed/"
+  },
+  "cambria": {
+   "text": "RSGP launched on Base on 2026-10-29 with a 15% airdrop to past players.",
+   "date": "2026-10-29",
+   "url": "https://www.bitrue.com/blog/cambria-rsgp-tge"
+  },
+  "ovr": {
+   "text": "No news in the last 30 days; price set an all-time low on 2026-11-21 before this bounce."
+  },
+  "warden-2": {
+   "text": "No news in the last 30 days; the last notable items are the KuCoin listing on 2026-02-04 and a 25% one-day drop in March."
+  },
+  "decentrawood": {
+   "text": "No verified news in the last 30 days; the last dated items are planned October 2026 launches I couldn't confirm."
+  },
+  "vanar-chain-2": {
+   "text": "No news in the last 30 days; earlier this year it moved to Base, total supply was raised from 2.4B to 10B, and Binance put it under a monitoring tag on 2026-07-03.",
+   "url": "https://coinmarketcap.com/cmc-ai/vanar/latest-updates/"
+  },
+  "byteleap": {
+   "text": "No news in the last 30 days; the website is down."
+  },
+  "voxies": {
+   "text": "No news in the last 30 days; down 46% in a day today, Binance delisted it in December 2025.",
+   "url": "https://tr.tradingview.com/news/coindar:efd0c99e8094b:0-voxies-to-hold-ama-on-discord-on-december-18th"
+  },
+  "macropod": {
+   "text": "No news in the last 30 days; it is an Australian-dollar stablecoin, not a coin to rate."
+  },
+  "compute-substrate": {
+   "text": "No news in the last 30 days; only a self-hosted page with no team, token details or listing besides SafeTrade."
+  },
+  "neural-engine-byte": {
+   "text": "A new proof-of-work coin launched 2026-11-18, mined by training small models; trades only on SafeTrade.",
+   "date": "2026-11-18",
+   "url": "https://bitcointalk.org/index.php?topic=5600283"
+  },
+  "palm-ai": {
+   "text": "No news in the last 30 days; no code or posts in about 21 months."
+  },
+  "harvest-finance": {
+   "text": "No news found; score fell to 16 and the jump in trading has no cause."
+  },
+  "acala": {
+   "text": "Chain shutdown vote passed in November; a 38% one-day bounce on a shutting chain is noise."
+  },
+  "goldfinch": {
+   "text": "Protocol has been in wind-down since the 2026-06-23 vote; today's 41% drop fits that."
+  },
+  "vidaio": {
+   "text": "Scanner now reads it as zombie; no news, and my November case (no new low under $0.80) is broken."
+  },
+  "zip-coin": {
+   "text": "No exchange listing left; still down 98%."
+  },
+  "keeta": {
+   "text": "No news since October; down 50% and score keeps falling."
+  },
+  "ai-factory": {
+   "text": "Went quiet; down 71% with no news."
+  },
+  "tenset": {
+   "text": "No news; down 65%, score fell to 21."
+  },
+  "katana-network-token": {
+   "text": "Now flagged for fake-looking volume behind a 33% one-day pop."
+  },
+  "bem-2": {
+   "text": "No news; down 83%."
+  },
+  "stratis": {
+   "text": "Score down to 9; no news."
+  },
+  "logicnet": {
+   "text": "Up 620% since first picked, but now too thin to sell; I could not confirm the 0xMarkets mainnet my case depended on."
+  },
+  "inverse-finance": {
+   "text": "A 34% one-day drop with no news found; my October caution case (spike with no cause) played out as a 60% loss."
+  },
+  "airswap": {
+   "text": "A 76% one-day jump with no news; the treasury has been selling AST to cover costs."
+  },
+  "xpla": {
+   "text": "Lost its Digital X listing; my November case (volume fades, no news) came true."
+  }
+ },
+ "sectorNews": {
+  "AI": "Crypto sold off hard last week, with Bitcoin at its weakest in nearly three years before bouncing above $48,000 on 2026-12-07, partly on fears that new AI models can break older cryptography. Larger AI names (Bittensor, NEAR) got attention, but tiny AI tokens are being sold, not bought.",
+  "Gaming": "No real gaming-token news this week; coverage is about studios backing away from NFTs. Small gaming tokens have no sector tailwind.",
+  "Infrastructure": "The week's chain news is ZetaChain's shutdown today (2026-12-09) and BNB Chain's planned AI-agent chain for early 2027; nothing that helps tiny new chains."
+ },
+ "athMcap": {}
+}
