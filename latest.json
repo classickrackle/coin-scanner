@@ -1,263 +1,384 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "stats": {
     "scanned": 15500,
-    "passed": 1144,
-    "fresh": 328,
+    "passed": 1173,
+    "fresh": 335,
     "deep": 116,
-    "calls": 239,
-    "monthCalls": 1846,
+    "calls": 191,
+    "monthCalls": 2037,
     "budget": 10000,
     "tossed": {
-      "bigger than $1.00B (above your size bands)": 58,
-      "memecoin or other sector you excluded": 8630,
-      "stablecoin or gold token": 203,
-      "too little trading to sell out of": 4789,
-      "most tokens not released yet (big unlocks coming)": 200,
+      "bigger than $1.00B (above your size bands)": 59,
+      "memecoin or other sector you excluded": 8617,
+      "too little trading to sell out of": 4761,
+      "stablecoin or gold token": 202,
+      "most tokens not released yet (big unlocks coming)": 205,
       "wrapped or staked copy of another coin": 24,
-      "suspicious, fake-looking trading volume": 37,
-      "no market cap data": 416,
-      "already picked before (watched in Tracking instead)": 816,
-      "no centralized exchange listing": 54,
+      "suspicious, fake-looking trading volume": 29,
+      "no market cap data": 431,
+      "already picked before (watched in Tracking instead)": 838,
+      "no centralized exchange listing": 63,
+      "no working website or X account": 4,
       "looks dead (website down, no code or posts in months)": 2,
-      "community too small (under your minimum)": 25,
-      "no working website or X account": 5
+      "community too small (under your minimum)": 23
     },
     "warning": null,
     "bands": [
       {
         "name": "Micro",
         "max": 10000000,
-        "listed": 11
+        "listed": 7
       },
       {
         "name": "Small",
         "max": 50000000,
-        "listed": 2
+        "listed": 4
       },
       {
         "name": "Mid",
         "max": 250000000,
-        "listed": 0
+        "listed": 1
       },
       {
         "name": "Large",
         "max": 1000000000,
-        "listed": 0
+        "listed": 1
       }
     ],
     "tracked": {
-      "total": 1078,
-      "changedToday": 131,
+      "total": 1081,
+      "changedToday": 135,
       "rechecked": 20,
-      "back": 4
+      "back": 10
     }
   },
   "coins": [
     {
-      "id": "rayls",
-      "name": "Rayls",
-      "symbol": "rls",
-      "score": 70,
-      "price": 0.001027,
-      "marketCap": 2849050,
-      "volume24h": 2706653,
-      "week": -0.4905,
+      "id": "subsquid",
+      "name": "SQD",
+      "symbol": "sqd",
+      "score": 75,
+      "price": 0.01325783,
+      "marketCap": 17435669,
+      "volume24h": 4386041,
+      "week": 5.5167,
       "why": [
-        "tiny market cap ($2.85M) — lots of room to grow",
-        "healthy trading for its size (95% of its value traded in a day)",
-        "trading is 6.5x its normal level",
-        "97% below its all-time high, but still actively traded",
-        "climbed from #2067 to #1805 in size ranking over 10 days",
-        "in a sector you're watching (Real World Assets (RWA))",
-        "alive: code pushed today"
+        "back on the radar: trading spike (4.4x normal); score up 36 since first picked (39 → 75)",
+        "small market cap ($17.44M)",
+        "healthy trading for its size (25% of its value traded in a day)",
+        "trading is 4.4x its normal level",
+        "price up on the day (+2.8%) and the week (+5.5%)",
+        "95% below its all-time high, but still actively traded",
+        "climbed from #890 to #752 in size ranking over 10 days",
+        "in a sector you're watching (Artificial Intelligence (AI))",
+        "alive: code pushed 1 day ago"
       ],
-      "flags": [
-        "only 28% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
+      "flags": [],
+      "back": "trading spike (4.4x normal); score up 36 since first picked (39 → 75)",
       "exchanges": [
+        "Bybit",
         "Coinbase Exchange",
-        "Bitget",
         "Gate",
         "Toobit",
-        "Kraken",
+        "Bitunix",
+        "KuCoin",
         "MEXC",
-        "Ourbit",
+        "WEEX",
         "KCEX",
-        "Bitfinex"
+        "Bitrue",
+        "CoinUp.io",
+        "Mudrex"
       ],
-      "homepage": "https://www.rayls.com/",
-      "xHandle": "RaylsLabs",
-      "tgId": null,
-      "tgMembers": null,
+      "homepage": "https://sqd.dev",
+      "xHandle": "hellosqd",
+      "tgId": "subsquid",
+      "tgMembers": 31774,
       "website": "ok",
       "categories": [
-        "Smart Contract Platform",
+        "Artificial Intelligence (AI)",
+        "Big Data",
+        "Analytics",
         "BNB Chain Ecosystem",
-        "Layer 1 (L1)",
-        "Ethereum Ecosystem",
-        "Real World Assets (RWA)",
-        "Proof of Stake (PoS)",
-        "RWA Protocol",
-        "Binance Alpha Spotlight"
+        "Arbitrum Ecosystem",
+        "Base Ecosystem",
+        "CoinList Launchpad",
+        "Base Native"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.03644515,
-        "athDate": "2025-12-02",
+        "ath": 0.284777,
+        "athDate": "2025-06-11",
         "factor": 2.5,
-        "targetPrice": 0.09111287500000001,
-        "x": 88.7175024342746,
-        "targetMcap": 252760600.31037006,
-        "athMcap": 101104240.12414803,
-        "athX": 35.48700097370984,
+        "targetPrice": 0.7119425,
+        "x": 53.69977590601177,
+        "targetMcap": 936291518.0713964,
+        "athMcap": 374516607.22855854,
+        "athX": 21.47991036240471,
+        "extreme": false
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 1,
+        "lastCode": "2026-12-09",
+        "codeDays": 1,
+        "repo": "https://github.com/subsquid/squid-sdk",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Analytics",
+        "median": 33126.5,
+        "count": 164,
+        "x": 0.0018999270977213434
+      },
+      "band": "Small"
+    },
+    {
+      "id": "allora",
+      "name": "Allora",
+      "symbol": "allo",
+      "score": 63,
+      "price": 0.131172,
+      "marketCap": 57503296,
+      "volume24h": 119523677,
+      "week": 12.1156,
+      "why": [
+        "back on the radar: trading spike (19.5x normal); score up 21 since first picked (42 → 63)",
+        "trading is 19.5x its normal level",
+        "price up on the day (+13.1%) and the week (+12.1%)",
+        "92% below its all-time high, but still actively traded",
+        "climbed from #405 to #337 in size ranking over 10 days",
+        "in a sector you're watching (Artificial Intelligence (AI))",
+        "alive: code pushed today"
+      ],
+      "flags": [],
+      "back": "trading spike (19.5x normal); score up 21 since first picked (42 → 63)",
+      "exchanges": [
+        "Binance",
+        "OrangeX",
+        "OKX",
+        "BtcTurk | Kripto",
+        "HTX",
+        "BloFin",
+        "LBank",
+        "Coinbase Exchange",
+        "Paribu",
+        "Hibt",
+        "KCEX",
+        "Gate",
+        "Toobit",
+        "Bitget",
+        "DigiFinex",
+        "BitKan",
+        "KuCoin",
+        "BingX",
+        "Kraken",
+        "Bitunix",
+        "Hotcoin",
+        "Ourbit",
+        "MEXC",
+        "Bitrue",
+        "Webot"
+      ],
+      "homepage": "https://www.allora.network/",
+      "xHandle": "AlloraNetwork",
+      "tgId": "AlloraNetworkOfficial",
+      "tgMembers": 2060,
+      "website": "ok",
+      "categories": [
+        "Artificial Intelligence (AI)",
+        "BNB Chain Ecosystem",
+        "Ethereum Ecosystem",
+        "Base Ecosystem",
+        "Binance Alpha Spotlight",
+        "AI Framework",
+        "Base Native"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 1.6,
+        "athDate": "2025-11-11",
+        "factor": 2.5,
+        "targetPrice": 4,
+        "x": 30.49431281066081,
+        "targetMcap": 1753523495.8680205,
+        "athMcap": 701409398.3472083,
+        "athX": 12.197725124264325,
         "extreme": false
       },
       "life": {
         "status": "alive",
         "lastSignDays": 0,
-        "lastCode": "2026-12-09",
+        "lastCode": "2026-12-10",
         "codeDays": 0,
-        "repo": "https://github.com/raylsnetwork/axyl",
+        "repo": "https://github.com/allora-network/docs",
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
-        "name": "RWA Protocol",
-        "median": 793191.5,
-        "count": 88,
-        "x": 0.2784056088871729
+        "name": "AI Framework",
+        "median": 52288,
+        "count": 136,
+        "x": 0.0009093043988295905
       },
-      "band": "Micro"
+      "band": "Mid"
     },
     {
-      "id": "ovr",
-      "name": "Ovr",
-      "symbol": "ovr",
-      "score": 58,
-      "price": 0.02783516,
-      "marketCap": 2443746,
-      "volume24h": 272741,
-      "week": 28.6802,
+      "id": "uma",
+      "name": "UMA",
+      "symbol": "uma",
+      "score": 61,
+      "price": 0.308775,
+      "marketCap": 28478020,
+      "volume24h": 25276287,
+      "week": 42.3522,
       "why": [
-        "tiny market cap ($2.44M) — lots of room to grow",
-        "healthy trading for its size (11% of its value traded in a day)",
-        "trading is 2.6x its normal level",
-        "price up on the day (+29.3%) and the week (+28.7%)",
-        "climbed from #2196 to #1929 in size ranking over 10 days",
-        "in a sector you're watching (Artificial Intelligence (AI))",
-        "alive: code pushed 11 days ago"
+        "back on the radar: trading spike (14.7x normal); score up 31 since first picked (30 → 61)",
+        "healthy trading for its size (89% of its value traded in a day)",
+        "trading is 14.7x its normal level",
+        "price up on the day (+61.5%) and the week (+42.4%)",
+        "climbed from #710 to #542 in size ranking over 10 days",
+        "alive: code pushed 2 days ago"
       ],
       "flags": [
-        "2.5x its old high is 299x away — coins this far below their peak rarely get back"
+        "couldn't check community size (no Telegram or X follower count)",
+        "2.5x its old high is 336x away — coins this far below their peak rarely get back"
       ],
-      "back": null,
+      "back": "trading spike (14.7x normal); score up 31 since first picked (30 → 61)",
       "exchanges": [
-        "KuCoin",
+        "Binance",
+        "BtcTurk | Kripto",
+        "BTCC",
+        "Paribu",
+        "BloFin",
+        "CoinW",
+        "Ourbit",
+        "LBank",
+        "Bitvavo",
+        "OKX",
+        "Pionex",
+        "Coinbase Exchange",
+        "WhiteBIT",
+        "Bybit",
+        "Bitlo",
+        "XBO.com",
+        "SAFEbit",
+        "KCEX",
         "MEXC",
-        "Gate"
+        "Gate",
+        "Hibt",
+        "KuCoin",
+        "Bittime",
+        "Kraken",
+        "Biconomy.com",
+        "TokoCrypto",
+        "Bit2Me",
+        "Bitrue",
+        "Digital X",
+        "Mudrex"
       ],
-      "homepage": "https://www.overthereality.ai/",
-      "xHandle": "OVRtheReality",
-      "tgId": "OVRtheReality",
-      "tgMembers": 5880,
-      "website": "ok",
-      "categories": [
-        "Artificial Intelligence (AI)",
-        "Augmented Reality",
-        "BNB Chain Ecosystem",
-        "Polygon Ecosystem",
-        "Ethereum Ecosystem",
-        "DePIN",
-        "Base Ecosystem",
-        "Robotics",
-        "Base Native"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 3.33,
-        "athDate": "2021-12-02",
-        "factor": 2.5,
-        "targetPrice": 8.325,
-        "x": 299.08216802058973,
-        "targetMcap": 730880851.7716441,
-        "athMcap": 292352340.7086577,
-        "athX": 119.63286720823591,
-        "extreme": true
-      },
-      "life": {
-        "status": "alive",
-        "lastSignDays": 11,
-        "lastCode": "2026-11-28",
-        "codeDays": 11,
-        "repo": "https://github.com/OVR-Platform/ovr-maps-360-simkit",
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Augmented Reality",
-        "median": 647267.5,
-        "count": 8,
-        "x": 0.2648669297054604
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "neural-engine-byte",
-      "name": "Neural Engine Byte",
-      "symbol": "neb",
-      "score": 56,
-      "price": 0.33485,
-      "marketCap": 210664,
-      "volume24h": 25515,
-      "week": 61.1293,
-      "why": [
-        "tiny market cap ($211K) — lots of room to grow",
-        "healthy trading for its size (12% of its value traded in a day)",
-        "trading is 5.5x its normal level",
-        "price up on the day (+97.1%) and the week (+61.1%)",
-        "climbed from #5002 to #4326 in size ranking over 10 days",
-        "alive: code pushed 5 days ago"
-      ],
-      "flags": [
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "SafeTrade"
-      ],
-      "homepage": "https://neuralenginebyte.org",
-      "xHandle": "silas_eigen",
+      "homepage": "https://uma.xyz/",
+      "xHandle": "UMAprotocol",
       "tgId": null,
       "tgMembers": null,
       "website": "ok",
       "categories": [
-        "Smart Contract Platform",
-        "Layer 1 (L1)",
-        "Proof of Work (PoW)"
+        "Decentralized Finance (DeFi)",
+        "Oracle",
+        "Derivatives",
+        "Synthetic Issuer",
+        "Avalanche Ecosystem",
+        "Ethereum Ecosystem",
+        "Blockchain Capital Portfolio",
+        "Synthetic",
+        "Made in USA",
+        "Governance"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.599574,
-        "athDate": "2026-11-27",
+        "ath": 41.56,
+        "athDate": "2021-02-04",
         "factor": 2.5,
-        "targetPrice": 1.4989350000000001,
-        "x": 4.476437210691355,
-        "targetMcap": 943024.1685530836,
-        "athMcap": 377209.6674212335,
-        "athX": 1.790574884276542,
-        "extreme": false
+        "targetPrice": 103.9,
+        "x": 336.4909723908995,
+        "targetMcap": 9582596641.567484,
+        "athMcap": 3833038656.626994,
+        "athX": 134.59638895635982,
+        "extreme": true
       },
       "life": {
         "status": "alive",
-        "lastSignDays": 5,
-        "lastCode": "2026-12-04",
-        "codeDays": 5,
-        "repo": "https://github.com/SilasEigen/neb",
+        "lastSignDays": 2,
+        "lastCode": "2026-12-08",
+        "codeDays": 2,
+        "repo": "https://github.com/UMAprotocol/protocol",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Synthetic Issuer",
+        "median": 388440,
+        "count": 13,
+        "x": 0.013639993229866402
+      },
+      "band": "Small"
+    },
+    {
+      "id": "stockereum-fun",
+      "name": "Stockereum.fun",
+      "symbol": "stocker",
+      "score": 60,
+      "price": 0.00064923,
+      "marketCap": 649228,
+      "volume24h": 157705,
+      "week": 54.7612,
+      "why": [
+        "back on the radar: trading spike (4.0x normal)",
+        "tiny market cap ($649K) — lots of room to grow",
+        "healthy trading for its size (24% of its value traded in a day)",
+        "trading is 4.0x its normal level",
+        "price up on the day (+51.8%) and the week (+54.8%)",
+        "93% below its all-time high, but still actively traded",
+        "climbed from #3618 to #3092 in size ranking over 10 days"
+      ],
+      "flags": [
+        "couldn't check community size (no Telegram or X follower count)"
+      ],
+      "back": "trading spike (4.0x normal)",
+      "exchanges": [
+        "KCEX"
+      ],
+      "homepage": "https://stockereum.com/",
+      "xHandle": "Stockereum",
+      "tgId": null,
+      "tgMembers": null,
+      "website": "ok",
+      "categories": [
+        "Launchpad",
+        "Ethereum Ecosystem"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.00957576,
+        "athDate": "2026-09-29",
+        "factor": 2.5,
+        "targetPrice": 0.0239394,
+        "x": 36.873527101335426,
+        "targetMcap": 23939326.252945796,
+        "athMcap": 9575730.501178319,
+        "athX": 14.74941084053417,
+        "extreme": false
+      },
+      "life": {
+        "status": "unknown",
+        "lastSignDays": null,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
@@ -266,53 +387,51 @@
       "band": "Micro"
     },
     {
-      "id": "vanar-chain-2",
-      "name": "Vanar",
-      "symbol": "vanry",
+      "id": "tenex",
+      "name": "TENEX",
+      "symbol": "sn67",
       "score": 53,
-      "price": 0.00023096,
-      "marketCap": 958502,
-      "volume24h": 1633561,
-      "week": -3.8321,
+      "price": 0.335359,
+      "marketCap": 647449,
+      "volume24h": 70641,
+      "week": -7.5736,
       "why": [
-        "back on the radar: trading spike (6.3x normal)",
-        "tiny market cap ($959K) — lots of room to grow",
-        "trading is 6.3x its normal level",
-        "89% below its all-time high, but still actively traded",
+        "tiny market cap ($647K) — lots of room to grow",
+        "healthy trading for its size (11% of its value traded in a day)",
+        "trading is 87.9x its normal level",
         "in a sector you're watching (Artificial Intelligence (AI))",
-        "valued at $959K vs a typical $8.87M for \"Artificial Intelligence (AI)\" coins"
+        "valued at $647K vs a typical $8.87M for \"Artificial Intelligence (AI)\" coins"
       ],
       "flags": [
-        "only 41% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
+        "website is down",
+        "couldn't check community size (no Telegram or X follower count)",
+        "2.5x its old high is 359x away — coins this far below their peak rarely get back"
       ],
-      "back": "trading spike (6.3x normal)",
+      "back": null,
       "exchanges": [
-        "Paribu",
-        "BingX",
-        "Indodax"
+        "Subnet Tokens"
       ],
-      "homepage": "https://onvanar.com/",
-      "xHandle": "onvanar",
+      "homepage": "https://tenexium.io/",
+      "xHandle": "Tenex_SN67",
       "tgId": null,
       "tgMembers": null,
-      "website": "ok",
+      "website": "dead",
       "categories": [
         "Artificial Intelligence (AI)",
-        "Infrastructure",
-        "Base Ecosystem"
+        "Decentralized Finance (DeFi)",
+        "Bittensor Ecosystem"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.00202423,
-        "athDate": "2026-08-12",
+        "ath": 48.12,
+        "athDate": "2026-03-27",
         "factor": 2.5,
-        "targetPrice": 0.005060575,
-        "x": 21.911045202632494,
-        "targetMcap": 21001780.64881365,
-        "athMcap": 8400712.25952546,
-        "athX": 8.764418081052996,
-        "extreme": false
+        "targetPrice": 120.3,
+        "x": 358.7200582062804,
+        "targetMcap": 232252942.96559802,
+        "athMcap": 92901177.18623921,
+        "athX": 143.48802328251216,
+        "extreme": true
       },
       "life": {
         "status": "unknown",
@@ -322,60 +441,276 @@
         "repo": null,
         "lastPost": null,
         "tgDays": null,
-        "site": "ok"
+        "site": "dead"
       },
       "peer": {
         "name": "Artificial Intelligence (AI)",
         "median": 8871366.5,
         "count": 250,
-        "x": 9.25544912791001
+        "x": 13.702031356909965
       },
       "band": "Micro"
     },
     {
-      "id": "byteleap",
-      "name": "ByteLeap",
-      "symbol": "sn128",
-      "score": 52,
-      "price": 0.408788,
-      "marketCap": 1954058,
-      "volume24h": 124664,
-      "week": -21.8912,
+      "id": "api3",
+      "name": "Api3",
+      "symbol": "api3",
+      "score": 53,
+      "price": 0.169512,
+      "marketCap": 28195415,
+      "volume24h": 25539478,
+      "week": 0.3377,
       "why": [
-        "back on the radar: trading spike (7.2x normal)",
-        "tiny market cap ($1.95M) — lots of room to grow",
-        "healthy trading for its size (6% of its value traded in a day)",
-        "trading is 7.2x its normal level",
-        "in a sector you're watching (Artificial Intelligence (AI))",
-        "valued at $1.95M vs a typical $8.92M for \"Artificial Intelligence (AI)\" coins"
+        "back on the radar: trading spike (8.0x normal)",
+        "healthy trading for its size (91% of its value traded in a day)",
+        "trading is 8.0x its normal level",
+        "price up on the day (+14.3%) and the week (+0.3%)",
+        "alive: code pushed 1 day ago"
       ],
       "flags": [
-        "website is down",
-        "couldn't check community size (no Telegram or X follower count)"
+        "2.5x its old high is 152x away — coins this far below their peak rarely get back"
       ],
-      "back": "trading spike (7.2x normal)",
+      "back": "trading spike (8.0x normal)",
       "exchanges": [
-        "Subnet Tokens"
+        "Upbit",
+        "Binance",
+        "Pionex",
+        "HTX",
+        "BTCC",
+        "BtcTurk | Kripto",
+        "OrangeX",
+        "Paribu",
+        "BloFin",
+        "XT.COM",
+        "CoinW",
+        "Toobit",
+        "OKX",
+        "Coinbase Exchange",
+        "Bitvavo",
+        "WhiteBIT",
+        "BitDelta",
+        "BVOX",
+        "Hibt",
+        "Bitunix",
+        "Bitget",
+        "Gate",
+        "GroveX",
+        "Ourbit",
+        "KCEX",
+        "BingX",
+        "WEEX",
+        "MEXC",
+        "Kraken",
+        "Bittime",
+        "KuCoin",
+        "BitKan",
+        "Crypto.com Exchange",
+        "Bitlo",
+        "Bit2Me",
+        "CoinUp.io",
+        "Bitrue",
+        "Webot",
+        "CEX.IO",
+        "TokoCrypto",
+        "Indodax",
+        "Mudrex",
+        "Binance US"
       ],
-      "homepage": "https://byteleap.ai/",
-      "xHandle": "byteleap_ai",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "dead",
+      "homepage": "https://api3.org/",
+      "xHandle": "API3DAO",
+      "tgId": "API3DAO",
+      "tgMembers": 5470,
+      "website": "ok",
       "categories": [
-        "Artificial Intelligence (AI)",
-        "Bittensor Ecosystem"
+        "Decentralized Finance (DeFi)",
+        "Oracle",
+        "Ethereum Ecosystem",
+        "DWF Labs Portfolio",
+        "Pantera Capital Portfolio",
+        "Governance"
       ],
       "commits": null,
       "potential": {
-        "ath": 1.023,
-        "athDate": "2026-09-23",
+        "ath": 10.3,
+        "athDate": "2021-04-06",
         "factor": 2.5,
-        "targetPrice": 2.5574999999999997,
-        "x": 6.2562991085844,
-        "targetMcap": 12225171.323522216,
-        "athMcap": 4890068.529408886,
-        "athX": 2.50251964343376,
+        "targetPrice": 25.75,
+        "x": 151.90664967671907,
+        "targetMcap": 4283071028.89471,
+        "athMcap": 1713228411.557884,
+        "athX": 60.76265987068763,
+        "extreme": true
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 1,
+        "lastCode": "2026-12-09",
+        "codeDays": 1,
+        "repo": "https://github.com/api3dao/airnode",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Oracle",
+        "median": 968290,
+        "count": 40,
+        "x": 0.03434210845983292
+      },
+      "band": "Small"
+    },
+    {
+      "id": "iotex",
+      "name": "IoTeX",
+      "symbol": "iotx",
+      "score": 51,
+      "price": 0.00430144,
+      "marketCap": 40611470,
+      "volume24h": 63559246,
+      "week": 91.3751,
+      "why": [
+        "back on the radar: trading spike (82.9x normal); score up 15 since first picked (36 → 51)",
+        "trading is 82.9x its normal level",
+        "price up on the day (+127.0%) and the week (+91.4%)",
+        "climbed from #683 to #425 in size ranking over 10 days",
+        "in a sector you're watching (Artificial Intelligence (AI))",
+        "alive: code pushed 2 days ago"
+      ],
+      "flags": [
+        "already up +91.4% this week — may be late",
+        "2.5x its old high is 149x away — coins this far below their peak rarely get back"
+      ],
+      "back": "trading spike (82.9x normal); score up 15 since first picked (36 → 51)",
+      "exchanges": [
+        "Binance",
+        "BTCC",
+        "Pionex",
+        "XT.COM",
+        "OrangeX",
+        "Ourbit",
+        "WhiteBIT",
+        "Hibt",
+        "Upbit",
+        "Upbit Indonesia",
+        "Bitbaby",
+        "KuCoin",
+        "Gate",
+        "DigiFinex",
+        "Bitrue",
+        "WEEX",
+        "BitDelta",
+        "BitKan",
+        "BingX",
+        "KCEX",
+        "Bitunix",
+        "MEXC",
+        "Koinpark",
+        "TokoCrypto",
+        "OKJ",
+        "HashKey Exchange",
+        "WazirX",
+        "CoinUp.io",
+        "Coinone",
+        "Mudrex",
+        "BTSE",
+        "Azbit"
+      ],
+      "homepage": "https://iotex.io",
+      "xHandle": "iotex_io",
+      "tgId": "IoTeXGroup",
+      "tgMembers": 18243,
+      "website": "ok",
+      "categories": [
+        "Artificial Intelligence (AI)",
+        "Internet of Things (IOT)",
+        "Ethereum Ecosystem",
+        "DePIN",
+        "Base Ecosystem",
+        "Account Abstraction",
+        "AI Agents",
+        "GMCI DePIN Index",
+        "GMCI Index",
+        "Made in USA",
+        "Robotics",
+        "Base Native"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.255593,
+        "athDate": "2021-11-13",
+        "factor": 2.5,
+        "targetPrice": 0.6389825,
+        "x": 148.550834139265,
+        "targetMcap": 6032867744.121737,
+        "athMcap": 2413147097.6486945,
+        "athX": 59.420333655705996,
+        "extreme": true
+      },
+      "life": {
+        "status": "alive",
+        "lastSignDays": 2,
+        "lastCode": "2026-12-08",
+        "codeDays": 2,
+        "repo": "https://github.com/iotexproject/iotex-core",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Account Abstraction",
+        "median": 1483035,
+        "count": 19,
+        "x": 0.03651763898228751
+      },
+      "band": "Small"
+    },
+    {
+      "id": "minima",
+      "name": "Minima",
+      "symbol": "minima",
+      "score": 42,
+      "price": 0.00415661,
+      "marketCap": 2890794,
+      "volume24h": 46105,
+      "week": 108.2156,
+      "why": [
+        "back on the radar: trading spike (6.3x normal)",
+        "tiny market cap ($2.89M) — lots of room to grow",
+        "trading is 6.3x its normal level",
+        "price up on the day (+36.8%) and the week (+108.2%)",
+        "climbed from #2192 to #1796 in size ranking over 10 days"
+      ],
+      "flags": [
+        "already up +108.2% this week — may be late"
+      ],
+      "back": "trading spike (6.3x normal)",
+      "exchanges": [
+        "MEXC",
+        "XT.COM"
+      ],
+      "homepage": "https://www.minima.global/",
+      "xHandle": "Minima_Global",
+      "tgId": "Minima_Global",
+      "tgMembers": 6741,
+      "website": "ok",
+      "categories": [
+        "Smart Contract Platform",
+        "Layer 1 (L1)",
+        "DePIN",
+        "Proof of Work (PoW)",
+        "Mobile Mining",
+        "Quantum-Resistant"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 0.132047,
+        "athDate": "2024-12-06",
+        "factor": 2.5,
+        "targetPrice": 0.3301175,
+        "x": 79.41988784129376,
+        "targetMcap": 229586535.25228494,
+        "athMcap": 91834614.10091397,
+        "athX": 31.7679551365175,
         "extreme": false
       },
       "life": {
@@ -386,334 +721,274 @@
         "repo": null,
         "lastPost": null,
         "tgDays": null,
-        "site": "dead"
+        "site": "ok"
       },
       "peer": {
-        "name": "Artificial Intelligence (AI)",
-        "median": 8916773,
-        "count": 249,
-        "x": 4.563207949815205
+        "name": "Mobile Mining",
+        "median": 638947.5,
+        "count": 12,
+        "x": 0.22102837490322727
       },
       "band": "Micro"
     },
     {
-      "id": "warden-2",
-      "name": "Warden",
-      "symbol": "ward",
-      "score": 49,
-      "price": 0.00137008,
-      "marketCap": 342958,
-      "volume24h": 196954,
-      "week": 7.5236,
+      "id": "pinlink",
+      "name": "PinLink",
+      "symbol": "pin",
+      "score": 42,
+      "price": 0.03359948,
+      "marketCap": 3359948,
+      "volume24h": 82724,
+      "week": 9.4657,
       "why": [
-        "tiny market cap ($343K) — lots of room to grow",
-        "healthy trading for its size (57% of its value traded in a day)",
-        "price up on the day (+3.6%) and the week (+7.5%)",
-        "in a sector you're watching (Artificial Intelligence (AI))",
-        "alive: code pushed 8 days ago"
+        "tiny market cap ($3.36M) — lots of room to grow",
+        "price up on the day (+7.4%) and the week (+9.5%)",
+        "climbed from #1911 to #1681 in size ranking over 10 days",
+        "in a sector you're watching (Artificial Intelligence (AI))"
       ],
       "flags": [
-        "only 25% of tokens released so far — future unlocks could weigh on price",
         "couldn't check community size (no Telegram or X follower count)",
-        "2.5x its old high is 267x away — coins this far below their peak rarely get back"
+        "2.5x its old high is 318x away — coins this far below their peak rarely get back"
       ],
       "back": null,
       "exchanges": [
-        "Toobit",
         "MEXC",
-        "KuCoin",
-        "Bitget",
         "Gate",
-        "Kraken",
-        "XT.COM"
+        "KuCoin"
       ],
-      "homepage": "https://wardenprotocol.org",
-      "xHandle": "wardenprotocol",
+      "homepage": "https://pinlink.ai/",
+      "xHandle": "pinlinkai",
       "tgId": null,
       "tgMembers": null,
       "website": "ok",
       "categories": [
         "Artificial Intelligence (AI)",
-        "BNB Chain Ecosystem",
-        "Base Ecosystem",
-        "AI Agents",
-        "AI Agent Launchpad",
-        "Binance Alpha Spotlight",
-        "Venice Ecosystem"
+        "Ethereum Ecosystem",
+        "Real World Assets (RWA)",
+        "DePIN",
+        "RWA Protocol"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.146345,
-        "athDate": "2026-02-04",
+        "ath": 4.28,
+        "athDate": "2024-12-10",
         "factor": 2.5,
-        "targetPrice": 0.3658625,
-        "x": 267.037326287516,
-        "targetMcap": 91582587.34891392,
-        "athMcap": 36633034.93956558,
-        "athX": 106.81493051500642,
+        "targetPrice": 10.700000000000001,
+        "x": 318.45730945836067,
+        "targetMcap": 1070000000,
+        "athMcap": 428000000,
+        "athX": 127.38292378334427,
         "extreme": true
       },
       "life": {
-        "status": "alive",
-        "lastSignDays": 8,
-        "lastCode": "2026-12-01",
-        "codeDays": 8,
-        "repo": "https://github.com/warden-protocol/warden-mcp",
+        "status": "unknown",
+        "lastSignDays": null,
+        "lastCode": null,
+        "codeDays": null,
+        "repo": null,
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
-        "name": "AI Agents",
-        "median": 143036,
-        "count": 249,
-        "x": 0.4170656465223147
+        "name": "DePIN",
+        "median": 861247,
+        "count": 212,
+        "x": 0.2563274788776493
       },
       "band": "Micro"
     },
     {
-      "id": "antseed",
-      "name": "AntSeed",
-      "symbol": "ants",
-      "score": 48,
-      "price": 0.331412,
-      "marketCap": 14175889,
-      "volume24h": 1931106,
-      "week": null,
+      "id": "bella-protocol",
+      "name": "Bella Protocol",
+      "symbol": "bel",
+      "score": 39,
+      "price": 0.078659,
+      "marketCap": 6292741,
+      "volume24h": 2390477,
+      "week": 1.975,
       "why": [
-        "small market cap ($14.18M)",
-        "healthy trading for its size (14% of its value traded in a day)",
-        "trading is 4.7x its normal level",
-        "climbed from #1122 to #857 in size ranking over 5 days",
-        "in a sector you're watching (Artificial Intelligence (AI))",
-        "alive: code pushed today"
+        "small market cap ($6.29M)",
+        "healthy trading for its size (38% of its value traded in a day)",
+        "trading is 4.3x its normal level",
+        "price up on the day (+5.3%) and the week (+2.0%)"
       ],
       "flags": [
-        "only 29% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
+        "zombie: still trades, but last sign of life was 132 days ago",
+        "2.5x its old high is 318x away — coins this far below their peak rarely get back"
       ],
       "back": null,
       "exchanges": [
-        "Kraken"
+        "Binance",
+        "Pionex",
+        "BTCC",
+        "Toobit",
+        "GroveX",
+        "MEXC",
+        "Bitvavo",
+        "Bybit",
+        "KCEX",
+        "BitKan",
+        "BloFin",
+        "Azbit",
+        "WEEX",
+        "Gate",
+        "Bitrue",
+        "TokoCrypto",
+        "Mudrex"
       ],
-      "homepage": "https://antseed.com/",
-      "xHandle": "antseed",
+      "homepage": "https://bella.fi/",
+      "xHandle": "BellaProtocol",
+      "tgId": "bellaprotocol",
+      "tgMembers": 4890,
+      "website": "ok",
+      "categories": [
+        "Decentralized Finance (DeFi)",
+        "Yield Farming",
+        "BNB Chain Ecosystem",
+        "Binance Launchpool",
+        "Yield Aggregator",
+        "Ethereum Ecosystem",
+        "Manta Network Ecosystem",
+        "YZi Labs (Prev. Binance Labs) Portfolio"
+      ],
+      "commits": null,
+      "potential": {
+        "ath": 9.99,
+        "athDate": "2020-09-15",
+        "factor": 2.5,
+        "targetPrice": 24.975,
+        "x": 317.50975730685616,
+        "targetMcap": 1998006667.7049034,
+        "athMcap": 799202667.0819614,
+        "athX": 127.00390292274247,
+        "extreme": true
+      },
+      "life": {
+        "status": "zombie",
+        "lastSignDays": 132,
+        "lastCode": "2026-07-31",
+        "codeDays": 132,
+        "repo": "https://github.com/Bella-DeFinTech/landing-page",
+        "lastPost": null,
+        "tgDays": null,
+        "site": "ok"
+      },
+      "peer": {
+        "name": "Yield Aggregator",
+        "median": 383639,
+        "count": 46,
+        "x": 0.06096532496729168
+      },
+      "band": "Micro"
+    },
+    {
+      "id": "hash-2",
+      "name": "Provenance Blockchain",
+      "symbol": "hash",
+      "score": 33,
+      "price": 0.00650203,
+      "marketCap": 397730293,
+      "volume24h": 104266,
+      "week": 20.9652,
+      "why": [
+        "back on the radar: trading spike (7.6x normal)",
+        "trading is 7.6x its normal level",
+        "price up on the day (+16.5%) and the week (+21.0%)",
+        "in a sector you're watching (Real World Assets (RWA))",
+        "alive: code pushed today"
+      ],
+      "flags": [
+        "very little trading for its size",
+        "couldn't check community size (no Telegram or X follower count)"
+      ],
+      "back": "trading spike (7.6x normal)",
+      "exchanges": [
+        "Figure Markets"
+      ],
+      "homepage": "https://www.provenance.io/",
+      "xHandle": "provenancefdn",
       "tgId": null,
       "tgMembers": null,
       "website": "ok",
       "categories": [
-        "Artificial Intelligence (AI)",
-        "Base Ecosystem"
+        "Smart Contract Platform",
+        "Layer 1 (L1)",
+        "Real World Assets (RWA)",
+        "Proof of Stake (PoS)",
+        "Provenance Ecosystem"
       ],
       "commits": null,
       "potential": {
-        "ath": 0.399002,
-        "athDate": "2026-12-03",
+        "ath": 0.060147,
+        "athDate": "2025-09-14",
         "factor": 2.5,
-        "targetPrice": 0.9975050000000001,
-        "x": 3.009863855261729,
-        "targetMcap": 42667495.91730234,
-        "athMcap": 17066998.366920933,
-        "athX": 1.2039455421046916,
+        "targetPrice": 0.1503675,
+        "x": 23.126239036116413,
+        "targetMcap": 9198005827.822618,
+        "athMcap": 3679202331.1290474,
+        "athX": 9.250495614446566,
         "extreme": false
       },
       "life": {
         "status": "alive",
         "lastSignDays": 0,
-        "lastCode": "2026-12-09",
+        "lastCode": "2026-12-10",
         "codeDays": 0,
-        "repo": "https://github.com/Antseed/antseed",
+        "repo": "https://github.com/provenance-io/chain-registry",
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
-        "name": "Artificial Intelligence (AI)",
-        "median": 8916773,
+        "name": "Real World Assets (RWA)",
+        "median": 19325080,
         "count": 249,
-        "x": 0.6290097926133592
+        "x": 0.04858840359942108
       },
-      "band": "Small"
+      "band": "Large"
     },
     {
-      "id": "voxies",
-      "name": "Voxies",
-      "symbol": "voxel",
-      "score": 46,
-      "price": 0.00079523,
-      "marketCap": 237990,
-      "volume24h": 88864,
-      "week": -56.588,
+      "id": "zar-supercoin",
+      "name": "ZAR Supercoin",
+      "symbol": "zarsc",
+      "score": 31,
+      "price": 0.056942,
+      "marketCap": 538266,
+      "volume24h": 22794,
+      "week": -0.2153,
       "why": [
-        "back on the radar: trading spike (5.2x normal)",
-        "tiny market cap ($238K) — lots of room to grow",
-        "healthy trading for its size (37% of its value traded in a day)",
-        "trading is 5.2x its normal level",
-        "in a sector you're watching (Gaming (GameFi))"
-      ],
-      "flags": [
-        "still falling hard",
-        "website is down",
-        "couldn't check community size (no Telegram or X follower count)",
-        "2.5x its old high is 14,776x away — coins this far below their peak rarely get back"
-      ],
-      "back": "trading spike (5.2x normal)",
-      "exchanges": [
-        "Coinbase Exchange",
-        "Gate",
-        "Crypto.com Exchange",
-        "Binance US"
-      ],
-      "homepage": "https://voxies.io/",
-      "xHandle": "VoxieTactics",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "dead",
-      "categories": [
-        "Gaming (GameFi)",
-        "NFT",
-        "Polygon Ecosystem",
-        "Binance Launchpad",
-        "RPG",
-        "Gaming Utility Token",
-        "Strategy Games",
-        "YZi Labs (Prev. Binance Labs) Portfolio"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 4.7,
-        "athDate": "2021-12-15",
-        "factor": 2.5,
-        "targetPrice": 11.75,
-        "x": 14775.599512090843,
-        "targetMcap": 3516444927.8824997,
-        "athMcap": 1406577971.1529999,
-        "athX": 5910.2398048363375,
-        "extreme": true
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "dead"
-      },
-      "peer": {
-        "name": "Strategy Games",
-        "median": 51108.5,
-        "count": 30,
-        "x": 0.21475061977394008
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "macropod",
-      "name": "Macropod",
-      "symbol": "audm",
-      "score": 43,
-      "price": 0.658005,
-      "marketCap": 1972373,
-      "volume24h": 815278,
-      "week": -0.7396,
-      "why": [
-        "back on the radar: trading spike (570.0x normal)",
-        "tiny market cap ($1.97M) — lots of room to grow",
-        "healthy trading for its size (41% of its value traded in a day)",
-        "trading is 570.0x its normal level"
+        "back on the radar: trading spike (11228.6x normal)",
+        "tiny market cap ($538K) — lots of room to grow",
+        "trading is 11228.6x its normal level"
       ],
       "flags": [
         "couldn't check community size (no Telegram or X follower count)"
       ],
-      "back": "trading spike (570.0x normal)",
+      "back": "trading spike (11228.6x normal)",
       "exchanges": [
-        "BTC Markets"
+        "VALR"
       ],
-      "homepage": "https://www.macropod.com/",
-      "xHandle": "Macropod_AU",
+      "homepage": "https://www.supercoin.co.za",
+      "xHandle": "supercoinxyz",
       "tgId": null,
       "tgMembers": null,
       "website": "ok",
       "categories": [
         "Stablecoins",
         "Solana Ecosystem",
-        "Ethereum Ecosystem",
-        "Base Ecosystem",
-        "Fiat-backed Stablecoin",
-        "Redbelly Network Ecosystem",
-        "AUD Stablecoin"
+        "Solana Token-2022"
       ],
       "commits": null,
       "potential": {
-        "ath": 1.19,
-        "athDate": "2026-09-01",
+        "ath": 0.068949,
+        "athDate": "2026-09-27",
         "factor": 2.5,
-        "targetPrice": 2.9749999999999996,
-        "x": 4.52124223980061,
-        "targetMcap": 8917576.120242247,
-        "athMcap": 3567030.4480968993,
-        "athX": 1.8084968959202439,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": null,
-      "band": "Micro"
-    },
-    {
-      "id": "cambria",
-      "name": "Cambria",
-      "symbol": "rsgp",
-      "score": 43,
-      "price": 0.00074024,
-      "marketCap": 1009993,
-      "volume24h": 186086,
-      "week": 6.3219,
-      "why": [
-        "tiny market cap ($1.01M) — lots of room to grow",
-        "healthy trading for its size (18% of its value traded in a day)",
-        "trading is 2.6x its normal level",
-        "price up on the day (+21.0%) and the week (+6.3%)",
-        "in a sector you're watching (Gaming (GameFi))"
-      ],
-      "flags": [
-        "only 27% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "MEXC"
-      ],
-      "homepage": "https://lobby.cambria.gg/",
-      "xHandle": "playcambria",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Gaming (GameFi)",
-        "Play To Earn",
-        "Base Ecosystem"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.00259254,
-        "athDate": "2026-10-29",
-        "factor": 2.5,
-        "targetPrice": 0.00648135,
-        "x": 8.755741381173674,
-        "targetMcap": 8843237.504795743,
-        "athMcap": 3537295.001918297,
-        "athX": 3.5022965524694696,
+        "targetPrice": 0.17237249999999998,
+        "x": 3.0271592146394575,
+        "targetMcap": 1629416.8818271223,
+        "athMcap": 651766.752730849,
+        "athX": 1.210863685855783,
         "extreme": false
       },
       "life": {
@@ -727,205 +1002,74 @@
         "site": "ok"
       },
       "peer": {
-        "name": "Play To Earn",
-        "median": 142446,
-        "count": 185,
-        "x": 0.14103662104588843
+        "name": "Solana Token-2022",
+        "median": 14625.595000000001,
+        "count": 54,
+        "x": 0.027171686489579502
       },
       "band": "Micro"
     },
     {
-      "id": "decentrawood",
-      "name": "Decentrawood",
-      "symbol": "deod",
-      "score": 41,
-      "price": 0.01884114,
-      "marketCap": 10219776,
-      "volume24h": 682091,
-      "week": 25.581,
+      "id": "bitmind",
+      "name": "BitMind",
+      "symbol": "sn34",
+      "score": 25,
+      "price": 1.61,
+      "marketCap": 9631471,
+      "volume24h": 24253,
+      "week": -15.5105,
       "why": [
-        "small market cap ($10.22M)",
-        "healthy trading for its size (7% of its value traded in a day)",
-        "price up on the day (+7.3%) and the week (+25.6%)",
-        "climbed from #1197 to #1027 in size ranking over 10 days",
-        "in a sector you're watching (Gaming (GameFi))"
-      ],
-      "flags": [
-        "only 29% of tokens released so far — future unlocks could weigh on price",
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "MEXC",
-        "BingX",
-        "BloFin",
-        "XT.COM",
-        "Toobit",
-        "Poloniex"
-      ],
-      "homepage": "https://decentrawood.com/",
-      "xHandle": "decentrawood",
-      "tgId": "1",
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Gaming (GameFi)",
-        "BNB Chain Ecosystem",
-        "Metaverse"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.03902437,
-        "athDate": "2023-06-17",
-        "factor": 2.5,
-        "targetPrice": 0.097560925,
-        "x": 5.178079723413764,
-        "targetMcap": 52918814.88343062,
-        "athMcap": 21167525.95337225,
-        "athX": 2.0712318893655057,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Metaverse",
-        "median": 208685,
-        "count": 111,
-        "x": 0.02041972348513314
-      },
-      "band": "Small"
-    },
-    {
-      "id": "compute-substrate",
-      "name": "Compute Substrate",
-      "symbol": "csd",
-      "score": 35,
-      "price": 0.159928,
-      "marketCap": 1274197,
-      "volume24h": 62058,
-      "week": 207.8291,
-      "why": [
-        "tiny market cap ($1.27M) — lots of room to grow",
-        "trading is 19.6x its normal level",
-        "price up on the day (+220.0%) and the week (+207.8%)",
-        "climbed from #4049 to #2437 in size ranking over 10 days"
-      ],
-      "flags": [
-        "already up +158.6% this month — may be late",
-        "couldn't check community size (no Telegram or X follower count)"
-      ],
-      "back": null,
-      "exchanges": [
-        "SafeTrade"
-      ],
-      "homepage": "https://computesubstrate.org",
-      "xHandle": "ComputeSub",
-      "tgId": null,
-      "tgMembers": null,
-      "website": "ok",
-      "categories": [
-        "Infrastructure",
-        "Smart Contract Platform",
-        "Layer 1 (L1)",
-        "Proof of Work (PoW)"
-      ],
-      "commits": null,
-      "potential": {
-        "ath": 0.190039,
-        "athDate": "2026-11-01",
-        "factor": 2.5,
-        "targetPrice": 0.47509750000000006,
-        "x": 2.970696188284729,
-        "targetMcap": 3785252.171023837,
-        "athMcap": 1514100.8684095347,
-        "athX": 1.1882784753138915,
-        "extreme": false
-      },
-      "life": {
-        "status": "unknown",
-        "lastSignDays": null,
-        "lastCode": null,
-        "codeDays": null,
-        "repo": null,
-        "lastPost": null,
-        "tgDays": null,
-        "site": "ok"
-      },
-      "peer": {
-        "name": "Infrastructure",
-        "median": 1923477,
-        "count": 249,
-        "x": 1.5095601386598776
-      },
-      "band": "Micro"
-    },
-    {
-      "id": "palm-ai",
-      "name": "PaLM AI",
-      "symbol": "palm",
-      "score": 27,
-      "price": 0.02663805,
-      "marketCap": 2054485,
-      "volume24h": 24416,
-      "week": -30.057,
-      "why": [
-        "tiny market cap ($2.05M) — lots of room to grow",
-        "trading is 5.4x its normal level",
+        "back on the radar: trading spike (3.4x normal)",
+        "small market cap ($9.63M)",
+        "trading is 3.4x its normal level",
         "in a sector you're watching (Artificial Intelligence (AI))"
       ],
       "flags": [
-        "zombie: still trades, but last sign of life was 656 days ago",
-        "2.5x its old high is 187x away — coins this far below their peak rarely get back"
+        "very little trading for its size",
+        "quiet: last sign of life 50 days ago",
+        "couldn't check community size (no Telegram or X follower count)"
       ],
-      "back": null,
+      "back": "trading spike (3.4x normal)",
       "exchanges": [
-        "MEXC"
+        "Subnet Tokens"
       ],
-      "homepage": "https://palmai.tech/",
-      "xHandle": "palmaierc",
-      "tgId": "paLMEthereum",
-      "tgMembers": 4199,
+      "homepage": "https://bitmind.ai/",
+      "xHandle": "BitMindAI",
+      "tgId": null,
+      "tgMembers": null,
       "website": "ok",
       "categories": [
         "Artificial Intelligence (AI)",
-        "Ethereum Ecosystem",
-        "Telegram Apps"
+        "Bittensor Ecosystem",
+        "Bittensor Subnets"
       ],
       "commits": null,
       "potential": {
-        "ath": 1.99,
-        "athDate": "2024-03-10",
+        "ath": 11.75,
+        "athDate": "2025-06-10",
         "factor": 2.5,
-        "targetPrice": 4.975,
-        "x": 186.76291995848044,
-        "targetMcap": 383701617.6108987,
-        "athMcap": 153480647.04435948,
-        "athX": 74.70516798339217,
-        "extreme": true
+        "targetPrice": 29.375,
+        "x": 18.24534161490683,
+        "targetMcap": 175729478.64906833,
+        "athMcap": 70291791.45962733,
+        "athX": 7.298136645962733,
+        "extreme": false
       },
       "life": {
-        "status": "zombie",
-        "lastSignDays": 656,
-        "lastCode": "2025-02-21",
-        "codeDays": 656,
-        "repo": "https://github.com/palmaierc/auth",
+        "status": "quiet",
+        "lastSignDays": 50,
+        "lastCode": "2026-10-21",
+        "codeDays": 50,
+        "repo": "https://github.com/BitMind-AI/bitmind-subnet",
         "lastPost": null,
         "tgDays": null,
         "site": "ok"
       },
       "peer": {
-        "name": "Telegram Apps",
-        "median": 100917,
-        "count": 97,
-        "x": 0.049120339160422195
+        "name": "Bittensor Subnets",
+        "median": 2279227,
+        "count": 112,
+        "x": 0.23664370686471464
       },
       "band": "Micro"
     }
