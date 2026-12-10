@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-10",
+ "ratings": {
+  "iotex": "caution",
+  "subsquid": "caution",
+  "allora": "caution",
+  "pinlink": "caution",
+  "hash-2": "caution",
+  "uma": "skip",
+  "api3": "skip",
+  "bitmind": "skip",
+  "minima": "skip",
+  "bella-protocol": "skip",
+  "stockereum-fun": "skip",
+  "tenex": "skip",
+  "zar-supercoin": "skip",
+  "alexgo": "caution",
+  "magiccraft": "skip",
+  "america-s-official-launchpad": "skip",
+  "hermes-3": "skip",
+  "lcx": "skip",
+  "anvil": "skip",
+  "celium": "skip",
+  "rei-network": "skip",
+  "marlin": "skip",
+  "ronin": "skip",
+  "moonft": "skip",
+  "cjournal-2": "skip",
+  "galaxia": "skip",
+  "xmoney-2": "skip",
+  "edena": "skip"
+ },
+ "conviction": {
+  "iotex": "medium",
+  "subsquid": "low",
+  "allora": "low",
+  "pinlink": "low",
+  "hash-2": "low",
+  "alexgo": "low"
+ },
+ "cases": {
+  "iotex": {
+   "upside": "Upbit opened won and USDT markets on 2026-12-09; Korean retail flow can keep volume high for a few days.",
+   "cheap": "Not cheap any more: the listing is already priced in, up 127% in a day and 91% on the week.",
+   "wrongIf": "Price gives back more than half the move (under about $0.003) within a week, the usual Upbit-listing fade.",
+   "vsScanner": "Agree the listing is real (rare for this scanner), but a 83x volume spike after a 127% day is the end of a move, not the start."
+  },
+  "subsquid": {
+   "upside": "Working data-indexing network owned by Rezolve Ai, with emissions stopped and revenue pools since end-2025; no dated event found for the coming weeks.",
+   "cheap": "Small, quiet data-infrastructure token the market ignores; nothing found that would make people notice soon.",
+   "wrongIf": "Volume falls back to normal within a week with no announcement, or price breaks below $0.011.",
+   "vsScanner": "Score jump rests on a 4.4x volume spike with no news behind it; last time I flagged its volume as fake-looking."
+  },
+  "allora": {
+   "upside": "AI prediction network with a live mainnet and Binance/Coinbase/Upbit listings; no dated launch or listing found for December.",
+   "cheap": "Down about 90% from its Nov 2025 launch high with tokens still unlocking from a 1B max supply; that's supply pressure, not mispricing.",
+   "wrongIf": "The 19.5x volume spike fades with no news by 2026-12-17, or price falls back under $0.11.",
+   "vsScanner": "The 19.5x volume and +13% day have no reason I can find; I treat it as an unexplained spike."
+  },
+  "pinlink": {
+   "upside": "Tokenized-hardware (DePIN) marketplace that reported buybacks funded by revenue; no dated event found.",
+   "cheap": "Tiny and forgotten after a 99% fall from its Dec 2024 peak; no fresh news to bring attention back.",
+   "wrongIf": "No new buyback or revenue update by end of January, or daily trading stays under $100K.",
+   "vsScanner": "Agree it is tiny and thinly traded ($80K a day); the 'climbing in rank' signal is small moves on thin volume."
+  },
+  "hash-2": {
+   "upside": "Figure runs the foundation and promised a fee model that pays holders; a dated vote would be the catalyst, still none found.",
+   "cheap": "Trades almost only on Figure's own exchange with about $100K a day, so few people can buy it.",
+   "wrongIf": "No fee-model date by year end, or a token migration is confirmed.",
+   "vsScanner": "A 7.6x spike on $100K of daily trade for a $398M coin means nothing; agree with the scanner's 'very little trading' flag."
+  },
+  "alexgo": {
+   "upside": "The October switch from emissions to buybacks and burns could show on-chain by January.",
+   "cheap": "Hacked, small and forgotten; +108% today on almost no trading.",
+   "wrongIf": "Buybacks don't show on-chain by end of January, or DEX volume keeps shrinking.",
+   "vsScanner": "Scanner score of 4 is fair; today's jump is noise on a $1.3M coin."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "The only verified catalyst (IoTeX's Upbit listing) already moved the price 127% in a day; everything else is an unexplained volume spike.",
+ "athCheck": {
+  "iotex": "unlikely",
+  "subsquid": "stretch",
+  "allora": "stretch",
+  "pinlink": "unlikely",
+  "hash-2": "stretch",
+  "uma": "unlikely",
+  "api3": "unlikely",
+  "bitmind": "stretch",
+  "minima": "unlikely",
+  "bella-protocol": "unlikely",
+  "stockereum-fun": "unlikely",
+  "tenex": "unlikely",
+  "zar-supercoin": "realistic"
+ },
+ "lifeCheck": {
+  "iotex": "alive",
+  "subsquid": "alive",
+  "allora": "alive",
+  "pinlink": "quiet",
+  "hash-2": "alive",
+  "uma": "alive",
+  "api3": "alive",
+  "bitmind": "quiet",
+  "minima": "quiet",
+  "bella-protocol": "zombie",
+  "stockereum-fun": "quiet",
+  "tenex": "dead",
+  "zar-supercoin": "quiet"
+ },
+ "news": {
+  "iotex": {
+   "text": "Upbit listed IOTX with won and USDT markets, sending the price up about 130% in 24 hours.",
+   "date": "2026-12-09",
+   "url": "https://blockchainreporter.net/iotx-upbit-won-usdt-markets"
+  },
+  "subsquid": {
+   "text": "No news in the last 30 days"
+  },
+  "allora": {
+   "text": "No news in the last 30 days"
+  },
+  "pinlink": {
+   "text": "No news in the last 30 days"
+  },
+  "hash-2": {
+   "text": "No news in the last 30 days"
+  },
+  "uma": {
+   "text": "Price jumped about 50-60% on 12-09/12-10 on short covering; meanwhile Polymarket users dispute a $21M market resolved by UMA votes.",
+   "date": "2026-12-10",
+   "url": "https://analyticsinsight.net/news/polymarket-traders-dispute-usd-21m-satoshi-bet-after-arkham-wallet-error"
+  },
+  "api3": {
+   "text": "No project news; price set an all-time low on 2026-12-05."
+  },
+  "tenex": {
+   "text": "No news in the last 30 days; earlier reports describe a January 2026 exit costing users about $2.8M.",
+   "date": "2026-01-02",
+   "url": "https://subnetedge.substack.com/p/exploit"
+  },
+  "alexgo": {
+   "text": "No news in the last 30 days"
+  },
+  "magiccraft": {
+   "text": "No news in the last 30 days"
+  },
+  "america-s-official-launchpad": {
+   "text": "No news in the last 30 days"
+  },
+  "hermes-3": {
+   "text": "No news in the last 30 days"
+  },
+  "lcx": {
+   "text": "No news in the last 30 days"
+  },
+  "anvil": {
+   "text": "No news in the last 30 days"
+  },
+  "celium": {
+   "text": "No news in the last 30 days"
+  },
+  "rei-network": {
+   "text": "Scanner shows it was dropped from Bithumb; no announcement found."
+  },
+  "marlin": {
+   "text": "No news in the last 30 days"
+  },
+  "ronin": {
+   "text": "No news in the last 30 days"
+  },
+  "moonft": {
+   "text": "No news in the last 30 days"
+  },
+  "cjournal-2": {
+   "text": "No news in the last 30 days"
+  },
+  "galaxia": {
+   "text": "No news in the last 30 days"
+  },
+  "xmoney-2": {
+   "text": "No news in the last 30 days"
+  },
+  "edena": {
+   "text": "No news in the last 30 days"
+  }
+ },
+ "sectorNews": {
+  "AI": "The big AI story this week hit all of crypto: reports that AI models found weaknesses in widely used cryptography knocked Bitcoin sharply lower around Dec 3-8 before reassurance from the labs sparked a rebound on Dec 6. That's a risk-off backdrop for small AI tokens; today's AI movers (Allora, SQD) have no news of their own.",
+  "DeFi": "Total value locked in DeFi fell to about $56B on Dec 6, the lowest since early 2024, with no single hack behind it, while DEX trading rose. Shrinking deposits are a headwind for small DeFi tokens; UMA's jump is a short squeeze, not inflows.",
+  "DePIN": "No DePIN-specific news this week beyond IoTeX's Upbit listing on Dec 9. One listing doesn't make a sector wave; the other DePIN names on the list (Minima, PinLink) have no news.",
+  "RWA": "RWA tokens retreated this week even as tokenized-stock volume grew (Coinbase's on-chain stocks passed $10B on Dec 8) and the UK set out a tokenization roadmap on Dec 7. The money is going to big regulated platforms, not small RWA tokens like PinLink or Provenance.",
+  "Governance": "No governance-sector news this week; the only item is the ongoing dispute over UMA token-holder votes deciding Polymarket bets, which hurts UMA's reputation."
+ },
+ "athMcap": {}
+}
