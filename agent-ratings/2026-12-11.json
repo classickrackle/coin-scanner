@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-11",
+ "ratings": {
+  "jito-governance-token": "caution",
+  "tagger": "caution",
+  "kinesis-silver": "skip",
+  "openeden": "caution",
+  "apro": "caution",
+  "woo-network": "caution",
+  "gno-land": "caution",
+  "lombard-protocol": "skip",
+  "hemi": "skip",
+  "cere-network": "skip",
+  "bifi": "skip",
+  "shardeum-2": "skip",
+  "konet": "skip",
+  "olympique-de-marseille-fan-token": "skip",
+  "liquidv": "skip",
+  "etchy": "skip",
+  "aventus": "skip",
+  "nineteen-ai": "skip",
+  "openkaito": "skip",
+  "astra-nova": "skip",
+  "jagent": "skip",
+  "myshell": "skip",
+  "synapse-2": "skip",
+  "ondo-high-growth-powered-by-blackrock": "skip",
+  "clawd-atg-eth": "skip",
+  "foxsy-ai": "skip",
+  "my-neighbor-alice": "skip",
+  "hermes-3": "skip",
+  "4everland": "skip",
+  "dynex": "skip",
+  "alexgo": "skip",
+  "fireverse": "skip",
+  "bitcoinii": "skip",
+  "tenset": "skip"
+ },
+ "conviction": {
+  "jito-governance-token": "low",
+  "tagger": "low",
+  "openeden": "low",
+  "apro": "low",
+  "woo-network": "low",
+  "gno-land": "low"
+ },
+ "cases": {
+  "jito-governance-token": {
+   "upside": "A real Solana staking and block-building business (its BAM system had about 174M SOL behind it in mid-November) and a 250-validator governance proposal; nothing dated that should lift the token soon.",
+   "cheap": "Down 46% in four weeks with the rest of DeFi; the market is pricing a sector sell-off, not anything specific to Jito.",
+   "wrongIf": "JTO closes under $0.12 (a new low) or Solana staking flows into Jito shrink this quarter.",
+   "vsScanner": "The Bitstamp by Robinhood 'new listing' could not be dated and may be from August; treat it as old news, not a catalyst."
+  },
+  "tagger": {
+   "upside": "A small AI data-labeling business that says it pays for TAG buybacks from client revenue; I found nothing dated coming.",
+   "cheap": "Only about 27% of tokens are out and more are minted constantly as worker rewards, so the market discounts it for supply.",
+   "wrongIf": "Trading falls back under $5M a day or the price gives back this week's 17% gain by Dec 18.",
+   "vsScanner": "Back for a 7.4x volume spike with no news; the coverage I found is price trackers and a paid press release, which is not a story."
+  },
+  "openeden": {
+   "upside": "A real tokenized-treasury company (Ripple- and Lightspeed-backed, products with BNY and FalconX); RWA is the one growing corner of crypto, but I found no dated news behind this week's move.",
+   "cheap": "It isn't cheap any more: up 182% in a week on 57x normal trading, which looks like a Korean-exchange squeeze, and about 60% of tokens are still locked.",
+   "wrongIf": "The price gives back half of this week's gain by Dec 18, or the January 2027 team unlock lands with no new demand.",
+   "vsScanner": "The scanner sees a trading spike; I see a squeeze with no news ahead of a big January unlock. Being late to an 182% week is a reason to wait.",
+   "catalystDate": "2027-01"
+  },
+  "apro": {
+   "upside": "A working oracle network with BNB Chain partners and a Binance listing; no dated launch or listing ahead that I could find.",
+   "cheap": "Up 181% this week with no news, on heavy Binance Square promotion; this is momentum, not a missed story.",
+   "wrongIf": "The likely monthly unlock around Dec 23 pushes the price back below $0.10, or trading falls under $10M a day.",
+   "vsScanner": "The scanner's 'zombie' label is wrong (it is an active project with private code), but the rally looks campaign-driven and 68% of supply is still locked.",
+   "catalystDate": "2026-12-23"
+  },
+  "woo-network": {
+   "upside": "A real exchange-plus-DEX business that burns tokens with half its revenue every month; nothing dated is coming.",
+   "cheap": "Down 99% from 2021 and seen as a fading exchange token; the operator handover to FusionX adds doubt.",
+   "wrongIf": "Open interest unwinds and the price gives back the week's 70% by Dec 18, or the FusionX handover goes badly.",
+   "vsScanner": "This week's 70% move was driven by futures leverage (open interest at a yearly high), not news; crowded leverage usually ends in a sharp drop."
+  },
+  "gno-land": {
+   "upside": "A real new chain from Cosmos founder Jae Kwon; mainnet upgrades on Nov 18 and Dec 3. No dated adoption or listing catalyst ahead.",
+   "cheap": "It trades below its $0.0645 KuCoin sale price because only about 22% of supply is out and unlocks keep coming.",
+   "wrongIf": "Tomorrow's (Dec 12) unlock pushes the price under $0.035, or the chain halts again.",
+   "vsScanner": "The scanner doesn't weigh that an unlock lands tomorrow; that alone rules out worth a look.",
+   "catalystDate": "2026-12-12"
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a dated, verified catalyst: the two big movers (OpenEden, Apro) already ran 180% this week on no news ahead of unlocks, and the rest are unlock-heavy, exploited, sued or dead.",
+ "athCheck": {
+  "jito-governance-token": "unlikely",
+  "tagger": "stretch",
+  "kinesis-silver": "unlikely",
+  "openeden": "stretch",
+  "apro": "stretch",
+  "woo-network": "unlikely",
+  "gno-land": "stretch",
+  "lombard-protocol": "unlikely",
+  "hemi": "unlikely",
+  "cere-network": "unlikely",
+  "bifi": "unlikely",
+  "shardeum-2": "unlikely",
+  "konet": "unlikely",
+  "olympique-de-marseille-fan-token": "unlikely",
+  "liquidv": "unlikely",
+  "etchy": "stretch",
+  "aventus": "unlikely",
+  "nineteen-ai": "unlikely",
+  "openkaito": "unlikely"
+ },
+ "lifeCheck": {
+  "jito-governance-token": "alive",
+  "tagger": "alive",
+  "kinesis-silver": "alive",
+  "openeden": "alive",
+  "apro": "alive",
+  "woo-network": "alive",
+  "gno-land": "alive",
+  "lombard-protocol": "alive",
+  "hemi": "alive",
+  "cere-network": "quiet",
+  "bifi": "zombie",
+  "shardeum-2": "quiet",
+  "konet": "quiet",
+  "olympique-de-marseille-fan-token": "alive",
+  "liquidv": "quiet",
+  "etchy": "alive",
+  "aventus": "quiet",
+  "nineteen-ai": "quiet",
+  "openkaito": "zombie"
+ },
+ "news": {
+  "jito-governance-token": {
+   "text": "Jito's CEO said on Nov 17 the team is expanding its security staff and adding AI-based defenses.",
+   "date": "2026-11-17",
+   "url": "https://www.fxempire.com"
+  },
+  "tagger": {
+   "text": "No project news in the last 30 days; no reason found for today's volume spike."
+  },
+  "kinesis-silver": {
+   "text": "No coin news; the price simply tracks silver, which fell from a record $121.58 in January to a low of $38.19 on Nov 25.",
+   "date": "2026-11-25",
+   "url": "https://goldsilver.com/industry-news/article/silver-price-outlook-december-2026/"
+  },
+  "openeden": {
+   "text": "No dated news behind the rally; a 'listed on Bithumb' alert around Dec 9 looks like a stale repeat of the Dec 2025 listing. Team and adviser lock-up ends January 2027.",
+   "date": "2026-03-31",
+   "url": "https://www.cryptopolitan.com"
+  },
+  "apro": {
+   "text": "No news behind this week's 181% jump; the last real item was its Bithumb KRW listing on Oct 23.",
+   "date": "2026-10-23",
+   "url": "https://www.coinmarketcal.com"
+  },
+  "woo-network": {
+   "text": "WOO jumped 77% in a week as futures open interest hit a yearly high, with no project news behind it.",
+   "date": "2026-12-11",
+   "url": "https://coinedition.com/woo-price-prediction-woo-surges-77-weekly-as-open-interest-hits-yearly-high/"
+  },
+  "gno-land": {
+   "text": "Mainnet upgrade v1.8.1 shipped Dec 3 without a halt, after v1.8.0 briefly halted the chain on Nov 18; next unlock is Dec 12.",
+   "date": "2026-12-03",
+   "url": "https://coinlaunch.space/projects/gno-land/vesting/"
+  },
+  "lombard-protocol": {
+   "text": "About 20M BARD (around 2% of supply) unlock on Dec 18; staking rewards ended in October and the price is now below its August low.",
+   "date": "2026-12-18",
+   "url": "https://dropstab.com/coins/lombard/vesting"
+  },
+  "hemi": {
+   "text": "A September exploit drained about 124.5M HEMI; Upbit cancelled its listing and Bithumb put it on a delisting watch list. No reimbursement plan found.",
+   "date": "2026-09-07",
+   "url": "https://crypto.news/upbit-drops-hemi-after-exploit-lists-cp-and-useless/"
+  },
+  "cere-network": {
+   "text": "Founders face lawsuits totalling about $157M alleging diverted funds and wash trading (first suit filed Jan 13, 2026); CoinEx delisted CERE in March.",
+   "date": "2026-01-13",
+   "url": "https://cointelegraph.com/news/cere-network-co-founder-board-face-100m-fraud-lawsuit"
+  },
+  "bifi": {
+   "text": "No news in the last 30 days; the 111% week is on about $30K of trading on one exchange."
+  },
+  "shardeum-2": {
+   "text": "No news in the last 30 days; the token was split 240-for-1 in late Oct 2025, so price and ATH data are mixed up."
+  },
+  "konet": {
+   "text": "No news in the last 30 days; no reason found for the volume spike."
+  },
+  "olympique-de-marseille-fan-token": {
+   "text": "No news; the fan token launched Oct 14 and has slid from about $0.39 to $0.08 since."
+  },
+  "liquidv": {
+   "text": "No news found; a brand-new token with no named team, down 38% this week."
+  },
+  "etchy": {
+   "text": "Up about 68% on Dec 8 on buybacks and renewed interest in Bitcoin Runes, per Bitrue.",
+   "date": "2026-12-08",
+   "url": "https://www.bitrue.com/blog/why-is-etchy-coin-going-up"
+  },
+  "aventus": {
+   "text": "No news in the last 30 days; volume spike unexplained."
+  },
+  "nineteen-ai": {
+   "text": "No news in the last 30 days; subnet 19 changed products from Nineteen.ai to Blockmachine (node marketplace) around January."
+  },
+  "openkaito": {
+   "text": "No news; subnet 5 was relaunched as Hone in Aug 2025, and one source called it inactive in January."
+  },
+  "astra-nova": {
+   "text": "Down 44% in a day; no news, but KuCoin delisted it in October and closed withdrawals Nov 9."
+  },
+  "jagent": {
+   "text": "Up 41% in a day after falling 99.9%; a fair-mint meme token with no exchange listing. No news."
+  },
+  "myshell": {
+   "text": "Trading 15.6x normal, flagged as fake-looking volume; about 3.5M tokens unlock weekly and it has a history of market-maker trouble. No news."
+  },
+  "synapse-2": {
+   "text": "Legacy SYN is being converted to a new token (Cortex, 1 SYN = 5.5 CX); the 'Digital X listing' and fake-looking volume sit on a leftover token. Bridge TVL fell from about $44M to $8M."
+  },
+  "ondo-high-growth-powered-by-blackrock": {
+   "text": "Ondo's BlackRock-strategy portfolio token, launched Sep 24, has under $1M in assets; trading is now too thin. No news.",
+   "date": "2026-09-24",
+   "url": "https://www.theblock.co/news/markets/2026-09-24-ondo-launches-onchain-portfolio-tokens-based-blackrock-developed-strategies-416260"
+  },
+  "clawd-atg-eth": {
+   "text": "Score fell; it's a small AI-agent token on Base, not a Bittensor subnet. No news."
+  },
+  "foxsy-ai": {
+   "text": "Score fell from 49 to 38; no news since October."
+  },
+  "my-neighbor-alice": {
+   "text": "Signs of life slipped from quiet to zombie; no news since a September listing."
+  },
+  "hermes-3": {
+   "text": "Up 44% in a day, likely riding the AI/TAO rebound; no subnet-specific news."
+  },
+  "4everland": {
+   "text": "Down 42% in a day; no news, no delisting found."
+  },
+  "dynex": {
+   "text": "Up 41% in a day; no crypto news found and it still fails the liquidity filter."
+  },
+  "alexgo": {
+   "text": "Down 37% in a day and now fails the liquidity filter; MEXC delisted ALEX in early November, with withdrawals closing around Dec 7.",
+   "date": "2026-11-07"
+  },
+  "fireverse": {
+   "text": "Down 37% in a day; no news, Binance Alpha dropped it in May."
+  },
+  "bitcoinii": {
+   "text": "Down 36% in a day; trades mainly on two small exchanges, no news."
+  },
+  "tenset": {
+   "text": "Down 35% in a day and 58% this week; no news."
+  }
+ },
+ "sectorNews": {
+  "AI": "AI tokens got caught in this month's crash, which was partly driven by fears that AI models can break cryptography; the AI category bounced about 6% on Dec 7, led by NEAR and TAO. Small AI tokens move with those bounces but have nothing underneath them, so the sector is a headwind for them.",
+  "DeFi": "Money locked in DeFi fell 17% in six days to about $56B, the lowest since early 2024, mostly from forced liquidations (about $511M on Aave on Dec 6) rather than hacks. Shrinking liquidity hurts small DeFi tokens most.",
+  "RWA": "Tokenized real-world assets are the one bright spot: about $41.6B, up 66% this year while bitcoin fell, and BNB Chain launched a compliance token standard on Dec 9. The growth goes to big issuers like Ondo and BlackRock, not small RWA tokens, so it's neutral for them.",
+  "Infrastructure": "The theme is post-quantum upgrades (Chainlink roadmap Dec 8, Starknet code) and continuing consolidation after several 2026 layer-2 shutdowns; large unlocks for STRK and ARB land around Dec 15-16. That's a headwind for small chains."
+ },
+ "athMcap": {}
+}
