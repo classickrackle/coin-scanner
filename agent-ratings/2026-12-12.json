@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-12",
+ "ratings": {
+  "impossible-cloud-network-token": "caution",
+  "ondo-ai-leaders-portfolio": "skip",
+  "chainflip": "skip",
+  "storb": "skip",
+  "qubitcoin-2": "skip",
+  "tower": "skip",
+  "dovu-2": "skip",
+  "zer0zer0": "skip",
+  "turtsat": "skip",
+  "bitrise-token": "skip",
+  "zephyr-protocol": "skip",
+  "partisia-blockchain": "skip",
+  "blackcardcoin": "skip",
+  "river": "skip",
+  "salvium": "skip",
+  "radiant-capital": "skip",
+  "fc-porto": "skip",
+  "zklink": "skip",
+  "boundless": "skip",
+  "dkargo": "skip",
+  "aleo": "skip",
+  "apex-token-2": "skip",
+  "letstop": "skip",
+  "axiome": "skip",
+  "astra-nova": "skip",
+  "nodecoin": "skip"
+ },
+ "conviction": {
+  "impossible-cloud-network-token": "low"
+ },
+ "cases": {
+  "impossible-cloud-network-token": {
+   "upside": "A real Swiss decentralized-cloud company with a $34M raise and listings on Coinbase, Binance, Bybit and Upbit; growth in paying storage/compute customers could lift it, but I found no dated event.",
+   "cheap": "Not obviously cheap: it is up about 135% since first picked and 28% this week, and only about 36% of tokens are released, so unlock supply caps it.",
+   "wrongIf": "It falls back under $0.18 (the level before this week's run) or a large unlock tranche hits the market.",
+   "vsScanner": "The 'new Upbit listing' trigger is stale: Upbit listed ICNT on 2026-08-10, four months ago; the 'zombie' label also looks wrong for an operating company with private code."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin today has a verified, dated catalyst; the one real business on the list (ICNT) rests on a four-month-old listing and has already more than doubled.",
+ "athCheck": {
+  "impossible-cloud-network-token": "stretch",
+  "ondo-ai-leaders-portfolio": "stretch",
+  "chainflip": "unlikely",
+  "storb": "stretch",
+  "qubitcoin-2": "unlikely",
+  "tower": "unlikely",
+  "dovu-2": "unlikely",
+  "zer0zer0": "unlikely",
+  "turtsat": "unlikely",
+  "bitrise-token": "unlikely",
+  "zephyr-protocol": "unlikely"
+ },
+ "lifeCheck": {
+  "impossible-cloud-network-token": "alive",
+  "ondo-ai-leaders-portfolio": "alive",
+  "chainflip": "quiet",
+  "storb": "quiet",
+  "qubitcoin-2": "quiet",
+  "tower": "dead",
+  "dovu-2": "zombie",
+  "zer0zer0": "zombie",
+  "turtsat": "dead",
+  "bitrise-token": "quiet",
+  "zephyr-protocol": "zombie"
+ },
+ "news": {
+  "impossible-cloud-network-token": {
+   "text": "No news in the last 30 days; the Upbit listing behind today's 'back' flag happened on 2026-08-10.",
+   "date": "2026-08-10",
+   "url": "https://es.tradingview.com/news/coinmarketcal:5cfd3c8fa094b:0-impossible-cloud-network-token-upbit-opens-icnt-trading-in-btc-and-usdt-markets-10-aug-2026/"
+  },
+  "ondo-ai-leaders-portfolio": {
+   "text": "No news; it is an Ondo tokenized basket of AI stocks, not a crypto project.",
+   "url": "https://defillama.com/rwa/asset/BRAINon"
+  },
+  "chainflip": {
+   "text": "Second exploit in 10 weeks drained about $12M on 2026-11-21; protocol put in safe mode, no relaunch found since.",
+   "date": "2026-11-21",
+   "url": "https://cryptoslate.com/chainflip-founder-admits-heavy-losses-after-second-hack-in-10-weeks-drains-12-million/"
+  },
+  "storb": {
+   "text": "No news found; Bittensor storage-subnet token trading on a single subnet venue, up about 525% this month."
+  },
+  "qubitcoin-2": {
+   "text": "No news in the last 30 days; website down and the 2026 'quantum' coverage is about a different coin (Quantus) with the same ticker."
+  },
+  "tower": {
+   "text": "No news in the last 30 days"
+  },
+  "dovu-2": {
+   "text": "No news in the last 30 days; only price pages found."
+  },
+  "zer0zer0": {
+   "text": "No news in the last 30 days; aggregators show no announcements."
+  },
+  "turtsat": {
+   "text": "No news in the last 30 days"
+  },
+  "bitrise-token": {
+   "text": "No news in the last 30 days"
+  },
+  "zephyr-protocol": {
+   "text": "No news in the last 30 days"
+  },
+  "partisia-blockchain": {
+   "text": "Up 95% in a day with no news found; latest project news is from early 2026."
+  },
+  "blackcardcoin": {
+   "text": "Up 89% in a day with no news found."
+  },
+  "river": {
+   "text": "Up about 147% this week with no clear reason; a token unlock of about 3.4% of supply is scheduled for 2026-12-22.",
+   "date": "2026-12-01",
+   "url": "https://www.coingabbar.com/en/river-price-prediction-whale-wallets-and-token-unlock"
+  },
+  "salvium": {
+   "text": "Up 165% this week with no news found; last real news is from mid-2026."
+  },
+  "radiant-capital": {
+   "text": "Up 55% in a day with no news; scanner now finds no centralized exchange listing."
+  },
+  "fc-porto": {
+   "text": "Scanner shows a TokoCrypto listing but also flags today's trading as fake-looking; no announcement found."
+  },
+  "zklink": {
+   "text": "Down 51% this week, now too thinly traded to sell; no news found."
+  },
+  "boundless": {
+   "text": "Proof service closed to new requests on 2026-11-05 and the token is being repurposed; today's 23x volume is flagged as fake-looking.",
+   "date": "2026-11-05"
+  },
+  "dkargo": {
+   "text": "No news in the last 30 days"
+  },
+  "aleo": {
+   "text": "No news in the last 30 days"
+  },
+  "apex-token-2": {
+   "text": "No news in the last 30 days"
+  },
+  "letstop": {
+   "text": "No news in the last 30 days"
+  },
+  "axiome": {
+   "text": "Up 281% this week with no news found."
+  },
+  "astra-nova": {
+   "text": "Up 580% this week despite the KuCoin delisting in October; no news found."
+  },
+  "nodecoin": {
+   "text": "Up 50% in a day with no news found."
+  }
+ },
+ "sectorNews": {
+  "RWA": "Tokenization keeps drawing big institutions (Ondo's Broadridge tie-up, CFTC tokenized-collateral pilot, DTCC live tokenized trades earlier this year), but the money goes to big issuers and stock/fund tokens, not small RWA coins. Little help for micro caps like DOVU.",
+  "Infrastructure": "No fresh sector-wide news found for the last 7 days; the 2026 theme is DePIN revenue rising while tokens lag far below their highs. That favors operating businesses like ICN over dormant infrastructure tokens, but has not lifted small caps broadly."
+ }
+}
