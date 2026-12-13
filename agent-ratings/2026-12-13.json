@@ -1,0 +1,47 @@
+{"date": "2026-12-13",
+ "ratings": {"vericore": "skip", "hooked-protocol": "skip", "polariscloud-ai": "skip", "meta-2-2": "caution", "byteleap": "skip", "bonzo-finance": "skip", "neo": "skip", "archway": "skip", "gems-vip": "skip", "destra-network": "skip", "evaa-protocol": "caution",
+  "blocklords": "skip", "manchester-city-fan-token": "skip", "dymension": "skip", "juventus-fan-token": "skip", "tensor": "skip", "stablecorp-qcad": "skip", "omnipair": "skip", "pair": "skip", "nextplace": "skip", "tensorprox": "skip", "arpa": "skip", "chia": "skip", "terra-luna-2": "skip", "bedrock-token": "skip", "metadium": "caution"},
+ "conviction": {"meta-2-2": "low", "evaa-protocol": "low", "metadium": "low"},
+ "cases": {
+  "meta-2-2": {"upside": "MetaDAO is a working futarchy launchpad on Solana that takes a 0.5% fee on its markets; a run of new ICOs or a fee recovery could lift it, but nothing is scheduled.", "cheap": "Fee revenue fell from about $1.8M a quarter in late 2025 to a few hundred thousand dollars, so the market has priced in a slowdown; today's 24x volume spike has no story behind it.", "wrongIf": "Daily volume falls back under $2M within a week and price loses $2.", "vsScanner": "The scanner reads a trading spike as a reason to look again; I can't find any news behind it, and the 'new' Upbit listing isn't confirmed as recent."},
+  "evaa-protocol": {"upside": "EVAA is a real lending app on TON with a large community; the planned launch on EVM chains could bring new users, but the team has given no date.", "cheap": "It isn't cheap so much as broken: it spiked to about $20 on Dec 2 while TON deposits were frozen and the chains priced it differently, then lost 97% once bridging reopened (Dec 7).", "wrongIf": "No dated EVM launch by end of January 2027, or trading volume keeps running above the whole market cap (churn, not demand).", "vsScanner": "The scanner's ATH is a 3-day squeeze during a bridge freeze, not a real peak, and $20M a day of volume on an $11M coin is speculation; only 36% of tokens are out."},
+  "metadium": {"upside": "None dated; a Korea-listed chain whose planned mainnet hard fork (tested in May) has no confirmed date.", "cheap": "Korean retail coin that trades on volume bursts; no reason found for today's 22.6x spike.", "wrongIf": "Volume falls back to normal within a week with no announcement, or it loses its Korean listings.", "vsScanner": "Volume spike without news; lessons say these usually fade."}
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin today has a dated, verified catalyst: six of eleven are 'back' on unexplained volume spikes or stale listing badges, and the two with a real product (MetaDAO, EVAA) have no scheduled event.",
+ "athCheck": {"vericore": "unlikely", "hooked-protocol": "unlikely", "polariscloud-ai": "unlikely", "meta-2-2": "stretch", "byteleap": "stretch", "bonzo-finance": "unlikely", "neo": "unlikely", "archway": "unlikely", "gems-vip": "unlikely", "destra-network": "unlikely", "evaa-protocol": "unlikely"},
+ "lifeCheck": {"vericore": "zombie", "hooked-protocol": "zombie", "polariscloud-ai": "zombie", "meta-2-2": "alive", "byteleap": "quiet", "bonzo-finance": "quiet", "neo": "alive", "archway": "zombie", "gems-vip": "quiet", "destra-network": "zombie", "evaa-protocol": "alive"},
+ "news": {
+  "vericore": {"text": "No news in the last 30 days; one subnet directory now lists subnet 70 under a different name (NexisGen), so ownership may have changed."},
+  "hooked-protocol": {"text": "No news in the last 30 days; delisted earlier in 2026 by Binance, Bybit and Bitvavo, now trades only on Gate."},
+  "polariscloud-ai": {"text": "No news in the last 30 days; subnet 49 was reportedly taken over by Nepher AI, so the PolarisCloud name is stale.", "url": "https://taodaily.io/bittensor-subnet-49-takeover-polaris-deregistered-nepher-ai-assumes-ownership"},
+  "meta-2-2": {"text": "No news in the last 30 days; DefiLlama shows TVL slipping to about $12M by Dec 2.", "date": "2026-12-02", "url": "https://defillama.com/protocol/metadao"},
+  "byteleap": {"text": "No news in the last 30 days."},
+  "bonzo-finance": {"text": "No news in the last 30 days; Bonzo Lend has been paused since a $9M oracle exploit on 2026-07-11, with a compensation plan reported but not confirmed.", "date": "2026-07-11", "url": "https://forklog.com/en/news/bonzo-lend-loses-9m-in-oracle-price-attack"},
+  "neo": {"text": "Co-founder Erik Zhang outlined a post-quantum migration plan (no activation date); the 'new Upbit listing' could not be confirmed as recent.", "date": "2026-12-08", "url": "https://onekey.so/blog/ecosystem/neo-completes-post-quantum-upgrade-design-and-advances-consensus-layer-changes-c3b8e22e9ad2/"},
+  "archway": {"text": "No news found behind the 1,800% weekly jump; nothing on CoinGecko or official channels."},
+  "gems-vip": {"text": "No news in the last 30 days; newest found update is from December 2025."},
+  "destra-network": {"text": "No news in the last 30 days; AI mainnet date is still 'TBD'."},
+  "evaa-protocol": {"text": "EVAA paused TON deposits for an upgrade on Dec 2 (price spiked to about $20 then crashed), and said the upgrade was complete and bridging restored on Dec 7.", "date": "2026-12-07", "url": "https://www.coingabbar.com/en/evaa-protocol-upgrade-complete-deposits-bridging-restored"},
+  "blocklords": {"text": "No news found behind the 29x volume jump."},
+  "manchester-city-fan-token": {"text": "No club or token news found; the scanner now flags its volume as fake-looking."},
+  "dymension": {"text": "No news found; the scanner now flags its volume as fake-looking."},
+  "juventus-fan-token": {"text": "No news found behind the volume jump."},
+  "tensor": {"text": "No news found; the scanner now flags its volume as fake-looking."},
+  "stablecorp-qcad": {"text": "No news; it is a Canadian-dollar stablecoin, not a coin to rate."},
+  "omnipair": {"text": "No news found."},
+  "pair": {"text": "No news found; the scanner's deep re-check found no centralized exchange listing."},
+  "nextplace": {"text": "No news found; the coin now shows under a different name (Quantum Compute), which suggests the subnet changed hands."},
+  "tensorprox": {"text": "No news found."},
+  "arpa": {"text": "No news found; score fell."},
+  "chia": {"text": "No news found; score fell."},
+  "terra-luna-2": {"text": "No news found; score fell."},
+  "bedrock-token": {"text": "No news found; score fell."},
+  "metadium": {"text": "No news found behind the 22.6x volume jump."}
+ },
+ "sectorNews": {
+  "AI": "Bittensor's TAO is around $150 and down about 3 to 8% this week with bearish sentiment; the main dated event is a quantum-resistant key switch on Dec 17. A soft TAO drags most small subnet tokens, and subnet names keep changing hands, so this backdrop hurts the four small AI coins today.",
+  "DeFi": "I found no dated DeFi news from this week; the visible stories are older exploits (Bonzo's $9M in July) and lending shutdowns. Nothing in the sector is pulling money into small lending tokens right now.",
+  "Infrastructure": "No dated layer-1 or infrastructure news turned up for this week; the only theme still running is the quantum-safety rotation that lifted Starknet early in December and has since faded. Neutral to slightly negative for small chains."
+ }
+}
