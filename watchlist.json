@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "count": 62,
  "items": [
   {
@@ -13,10 +13,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-16",
    "daysListed": 17,
-   "price": 4.88,
-   "marketCap": 488038799,
+   "price": 4.85,
+   "marketCap": 485228716,
    "band": "Large",
-   "changePct": -40.704738760631834,
+   "changePct": -41.06925880923452,
    "onListToday": false
   },
   {
@@ -30,10 +30,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-31",
    "daysListed": 14,
-   "price": 0.105533,
-   "marketCap": 12632870,
+   "price": 0.107076,
+   "marketCap": 12814492,
    "band": "Small",
-   "changePct": -33.86247696877781,
+   "changePct": -32.89547898675156,
    "onListToday": false
   },
   {
@@ -47,10 +47,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-12-06",
    "daysListed": 12,
-   "price": 0.861348,
-   "marketCap": 51613943,
+   "price": 0.843701,
+   "marketCap": 50592805,
    "band": "Mid",
-   "changePct": -48.729285714285716,
+   "changePct": -49.77970238095238,
    "onListToday": false
   },
   {
@@ -64,10 +64,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-16",
    "daysListed": 14,
-   "price": 0.186606,
-   "marketCap": 153550202,
+   "price": 0.187254,
+   "marketCap": 154095739,
    "band": "Mid",
-   "changePct": -62.08944247268029,
+   "changePct": -61.95779589498341,
    "onListToday": false
   },
   {
@@ -81,10 +81,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-10",
    "daysListed": 8,
-   "price": 1.012,
-   "marketCap": 61481207,
+   "price": 1.042,
+   "marketCap": 63325289,
    "band": "Mid",
-   "changePct": -45,
+   "changePct": -43.369565217391305,
    "onListToday": false
   },
   {
@@ -98,10 +98,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-11",
    "daysListed": 9,
-   "price": 0.01493495,
-   "marketCap": 7804201,
+   "price": 0.01437843,
+   "marketCap": 7513386,
    "band": "Micro",
-   "changePct": -53.41837302791569,
+   "changePct": -55.15414094427996,
    "onListToday": false
   },
   {
@@ -115,10 +115,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-15",
    "daysListed": 18,
-   "price": 0.260497,
-   "marketCap": 171514121,
+   "price": 0.264348,
+   "marketCap": 174042782,
    "band": "Mid",
-   "changePct": -67.45536773983983,
+   "changePct": -66.9742513399048,
    "onListToday": false
   },
   {
@@ -132,10 +132,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-26",
    "daysListed": 9,
-   "price": 0.04581898,
-   "marketCap": 17440979,
+   "price": 0.04677479,
+   "marketCap": 17792383,
    "band": "Small",
-   "changePct": -72.05392943185629,
+   "changePct": -71.47095849470891,
    "onListToday": false
   },
   {
@@ -149,10 +149,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-04",
    "daysListed": 4,
-   "price": 1407.46,
-   "marketCap": 50486180,
+   "price": 1405.13,
+   "marketCap": 50402460,
    "band": "Mid",
-   "changePct": -42.822670084539546,
+   "changePct": -42.917325121771874,
    "onListToday": false
   },
   {
@@ -166,10 +166,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-04",
    "daysListed": 4,
-   "price": 0.069067,
-   "marketCap": 80619359,
+   "price": 0.068794,
+   "marketCap": 80301747,
    "band": "Mid",
-   "changePct": -72.2264445329119,
+   "changePct": -72.3362246108437,
    "onListToday": false
   },
   {
@@ -183,10 +183,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-07",
    "daysListed": 8,
-   "price": 0.00432007,
-   "marketCap": 1553116,
+   "price": 0.00428647,
+   "marketCap": 1539770,
    "band": "Micro",
-   "changePct": -64.40156037298651,
+   "changePct": -64.67843263928488,
    "onListToday": false
   },
   {
@@ -200,10 +200,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-08",
    "daysListed": 12,
-   "price": 1.9,
-   "marketCap": 124875523,
+   "price": 1.93,
+   "marketCap": 126428156,
    "band": "Mid",
-   "changePct": -60.08403361344538,
+   "changePct": -59.45378151260504,
    "onListToday": false
   },
   {
@@ -217,10 +217,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-12-06",
    "daysListed": 7,
-   "price": 0.519473,
-   "marketCap": 2758813,
+   "price": 0.532716,
+   "marketCap": 2832704,
    "band": "Micro",
-   "changePct": -58.44216,
+   "changePct": -57.38272,
    "onListToday": false
   },
   {
@@ -234,10 +234,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-07",
    "daysListed": 3,
-   "price": 0.196561,
-   "marketCap": 371431555,
+   "price": 0.199363,
+   "marketCap": 376774408,
    "band": "Large",
-   "changePct": -48.734674077184486,
+   "changePct": -48.00388087183995,
    "onListToday": false
   },
   {
@@ -251,10 +251,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-30",
    "daysListed": 7,
-   "price": 0.075797,
-   "marketCap": 45829426,
+   "price": 0.073697,
+   "marketCap": 44635094,
    "band": "Small",
-   "changePct": -56.49276477037258,
+   "changePct": -57.69815804427812,
    "onListToday": false
   },
   {
@@ -268,10 +268,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-12-01",
    "daysListed": 6,
-   "price": 0.029185,
-   "marketCap": 195745302,
+   "price": 0.02985284,
+   "marketCap": 200675457,
    "band": "Mid",
-   "changePct": -60.333532673697945,
+   "changePct": -59.42584538436447,
    "onListToday": false
   },
   {
@@ -285,10 +285,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-13",
    "daysListed": 5,
-   "price": 0.055747,
-   "marketCap": 83636209,
+   "price": 0.057597,
+   "marketCap": 86154413,
    "band": "Mid",
-   "changePct": -46.90812468452681,
+   "changePct": -45.14623670250759,
    "onListToday": false
   },
   {
@@ -302,10 +302,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-10",
    "daysListed": 2,
-   "price": 1.056,
-   "marketCap": 587711735,
+   "price": 1.065,
+   "marketCap": 592782341,
    "band": "Large",
-   "changePct": -44.99999999999999,
+   "changePct": -44.53125,
    "onListToday": false
   },
   {
@@ -319,10 +319,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-12-11",
    "daysListed": 6,
-   "price": 0.151237,
-   "marketCap": 83521779,
+   "price": 0.156626,
+   "marketCap": 86505323,
    "band": "Mid",
-   "changePct": -73.17417972449954,
+   "changePct": -72.21830024087666,
    "onListToday": false
   },
   {
@@ -336,10 +336,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-20",
    "daysListed": 6,
-   "price": 0.01327755,
-   "marketCap": 10420634,
+   "price": 0.01353555,
+   "marketCap": 10633927,
    "band": "Small",
-   "changePct": -31.837922972907762,
+   "changePct": -30.513445499805435,
    "onListToday": false
   },
   {
@@ -353,10 +353,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-09",
    "daysListed": 6,
-   "price": 0.633524,
-   "marketCap": 415275182,
+   "price": 0.650633,
+   "marketCap": 426435533,
    "band": "Large",
-   "changePct": -65.56934782608695,
+   "changePct": -64.63951086956521,
    "onListToday": false
   },
   {
@@ -370,10 +370,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-15",
    "daysListed": 5,
-   "price": 0.02442986,
-   "marketCap": 12350553,
+   "price": 0.02454483,
+   "marketCap": 12412495,
    "band": "Small",
-   "changePct": -42.779199522556084,
+   "changePct": -42.509911224101174,
    "onListToday": false
   },
   {
@@ -387,10 +387,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-05",
    "daysListed": 3,
-   "price": 0.379375,
-   "marketCap": 114106001,
+   "price": 0.374922,
+   "marketCap": 112776288,
    "band": "Mid",
-   "changePct": -49.40452375236723,
+   "changePct": -49.99839961590782,
    "onListToday": false
   },
   {
@@ -404,10 +404,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-18",
    "daysListed": 5,
-   "price": 0.04692985,
-   "marketCap": 3858006,
+   "price": 0.04224146,
+   "marketCap": 3471709,
    "band": "Micro",
-   "changePct": -66.03150763262087,
+   "changePct": -69.42503094305754,
    "onListToday": false
   },
   {
@@ -421,10 +421,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-14",
    "daysListed": 4,
-   "price": 0.200878,
-   "marketCap": 89849210,
+   "price": 0.200494,
+   "marketCap": 89675891,
    "band": "Mid",
-   "changePct": -54.27878202998038,
+   "changePct": -54.366183077882525,
    "onListToday": false
   },
   {
@@ -438,10 +438,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-09-30",
    "daysListed": 2,
-   "price": 0.04877558,
-   "marketCap": 29828474,
+   "price": 0.04953113,
+   "marketCap": 30289681,
    "band": "Small",
-   "changePct": -58.41915381533295,
+   "changePct": -57.77505264144993,
    "onListToday": false
   },
   {
@@ -455,10 +455,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-11",
    "daysListed": 5,
-   "price": 0.02388652,
-   "marketCap": 476453891,
+   "price": 0.02389097,
+   "marketCap": 476545695,
    "band": "Large",
-   "changePct": -31.841425620571652,
+   "changePct": -31.828727845592773,
    "onListToday": false
   },
   {
@@ -472,10 +472,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-12",
    "daysListed": 10,
-   "price": 0.00817087,
-   "marketCap": 57449524,
+   "price": 0.00839999,
+   "marketCap": 59055077,
    "band": "Mid",
-   "changePct": -56.86763574822461,
+   "changePct": -55.65815777374126,
    "onListToday": false
   },
   {
@@ -489,10 +489,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-11",
    "daysListed": 1,
-   "price": 0.01724374,
-   "marketCap": 16547324,
+   "price": 0.01686649,
+   "marketCap": 16186058,
    "band": "Small",
-   "changePct": -51.66346455183193,
+   "changePct": -52.720947325164246,
    "onListToday": false
   },
   {
@@ -506,10 +506,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-12",
    "daysListed": 3,
-   "price": 0.00126953,
-   "marketCap": 63738191,
+   "price": 0.00122678,
+   "marketCap": 61432228,
    "band": "Mid",
-   "changePct": -16.307049291642763,
+   "changePct": -19.125315612865794,
    "onListToday": false
   },
   {
@@ -523,10 +523,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-11",
    "daysListed": 2,
-   "price": 0.06216,
-   "marketCap": 19554082,
+   "price": 0.063378,
+   "marketCap": 19993778,
    "band": "Small",
-   "changePct": -24.260701100266846,
+   "changePct": -22.776620243447745,
    "onListToday": false
   },
   {
@@ -540,10 +540,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-11",
    "daysListed": 3,
-   "price": 0.02336066,
-   "marketCap": 151549256,
+   "price": 0.02531974,
+   "marketCap": 164280581,
    "band": "Mid",
-   "changePct": -56.219831705991496,
+   "changePct": -52.54832361925823,
    "onListToday": false
   },
   {
@@ -557,10 +557,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-15",
    "daysListed": 4,
-   "price": 1.17,
-   "marketCap": 6843072,
+   "price": 1.19,
+   "marketCap": 6983418,
    "band": "Micro",
-   "changePct": -10.687022900763369,
+   "changePct": -9.160305343511459,
    "onListToday": false
   },
   {
@@ -574,10 +574,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-11-10",
    "daysListed": 6,
-   "price": 4.51,
-   "marketCap": 19953334,
+   "price": 4.48,
+   "marketCap": 19822395,
    "band": "Small",
-   "changePct": -20.318021201413433,
+   "changePct": -20.84805653710247,
    "onListToday": false
   },
   {
@@ -591,10 +591,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-20",
    "daysListed": 4,
-   "price": 4.47,
-   "marketCap": 36746845,
+   "price": 4.48,
+   "marketCap": 36844350,
    "band": "Small",
-   "changePct": -14.367816091954024,
+   "changePct": -14.176245210727956,
    "onListToday": false
   },
   {
@@ -609,7 +609,7 @@
    "lastRatingDate": "2026-10-21",
    "daysListed": 5,
    "price": 4.94,
-   "marketCap": 7265546,
+   "marketCap": 7255039,
    "band": "Micro",
    "changePct": -1.7892644135188838,
    "onListToday": false
@@ -625,10 +625,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-27",
    "daysListed": 13,
-   "price": 0.03622121,
-   "marketCap": 20363775,
+   "price": 0.03581898,
+   "marketCap": 20137273,
    "band": "Small",
-   "changePct": -57.75656605710021,
+   "changePct": -58.22567176712074,
    "onListToday": false
   },
   {
@@ -642,10 +642,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-17",
    "daysListed": 2,
-   "price": 4.63,
-   "marketCap": 3253734,
+   "price": 3.98,
+   "marketCap": 2834923,
    "band": "Micro",
-   "changePct": -56.60731021555764,
+   "changePct": -62.69915651358949,
    "onListToday": false
   },
   {
@@ -659,10 +659,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-10",
    "daysListed": 2,
-   "price": 0.04106961,
-   "marketCap": 17543083,
+   "price": 0.04289708,
+   "marketCap": 18279376,
    "band": "Small",
-   "changePct": -50.67542995772483,
+   "changePct": -48.48063989239048,
    "onListToday": false
   },
   {
@@ -676,10 +676,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-16",
    "daysListed": 6,
-   "price": 0.231499,
-   "marketCap": 231153742,
+   "price": 0.237507,
+   "marketCap": 237214918,
    "band": "Mid",
-   "changePct": -52.186915887850475,
+   "changePct": -50.946042236794554,
    "onListToday": false
   },
   {
@@ -693,10 +693,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-11",
    "daysListed": 4,
-   "price": 0.331737,
-   "marketCap": 295472998,
+   "price": 0.34029,
+   "marketCap": 304523275,
    "band": "Large",
-   "changePct": -57.37945654268645,
+   "changePct": -56.280593563307,
    "onListToday": false
   },
   {
@@ -710,10 +710,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-12-10",
    "daysListed": 5,
-   "price": 0.150266,
-   "marketCap": 24996180,
+   "price": 0.149062,
+   "marketCap": 24793865,
    "band": "Small",
-   "changePct": -52.745500687122046,
+   "changePct": -53.12412537382899,
    "onListToday": false
   },
   {
@@ -727,10 +727,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-10-07",
    "daysListed": 5,
-   "price": 0.01234685,
-   "marketCap": 26482307,
+   "price": 0.01225552,
+   "marketCap": 26288436,
    "band": "Small",
-   "changePct": -56.86926516170118,
+   "changePct": -57.188304431861724,
    "onListToday": false
   },
   {
@@ -744,10 +744,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-21",
    "daysListed": 3,
-   "price": 0.226553,
-   "marketCap": 3136495,
+   "price": 0.226659,
+   "marketCap": 3137967,
    "band": "Micro",
-   "changePct": -22.855352722245495,
+   "changePct": -22.819258154477946,
    "onListToday": false
   },
   {
@@ -761,10 +761,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-12-02",
    "daysListed": 3,
-   "price": 0.02279289,
-   "marketCap": 8066288,
+   "price": 0.0235832,
+   "marketCap": 8340768,
    "band": "Micro",
-   "changePct": -68.62298670190799,
+   "changePct": -67.53503482833622,
    "onListToday": false
   },
   {
@@ -778,10 +778,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-27",
    "daysListed": 3,
-   "price": 0.667885,
-   "marketCap": 3315178,
+   "price": 0.679733,
+   "marketCap": 3376867,
    "band": "Micro",
-   "changePct": -56.91064516129033,
+   "changePct": -56.14625806451613,
    "onListToday": false
   },
   {
@@ -795,10 +795,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-04",
    "daysListed": 6,
-   "price": 0.03898915,
-   "marketCap": 647509115,
+   "price": 0.03860112,
+   "marketCap": 641064156,
    "band": "Large",
-   "changePct": -12.684787450342444,
+   "changePct": -13.553770793801931,
    "onListToday": false
   },
   {
@@ -812,10 +812,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-09-30",
    "daysListed": 1,
-   "price": 0.344813,
-   "marketCap": 344293328,
+   "price": 0.361296,
+   "marketCap": 360767075,
    "band": "Large",
-   "changePct": -54.94360322595819,
+   "changePct": -52.78978481416243,
    "onListToday": false
   },
   {
@@ -829,10 +829,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-11-17",
    "daysListed": 3,
-   "price": 0.376588,
-   "marketCap": 2274956,
+   "price": 0.383064,
+   "marketCap": 2316950,
    "band": "Micro",
-   "changePct": -68.87702479338843,
+   "changePct": -68.34181818181817,
    "onListToday": false
   },
   {
@@ -846,10 +846,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-12-06",
    "daysListed": 6,
-   "price": 0.886198,
-   "marketCap": 4473238,
+   "price": 0.923217,
+   "marketCap": 4663399,
    "band": "Micro",
-   "changePct": -15.519733079122966,
+   "changePct": -11.99075309818875,
    "onListToday": false
   },
   {
@@ -863,10 +863,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-01",
    "daysListed": 4,
-   "price": 0.01090133,
-   "marketCap": 4882087,
+   "price": 0.01072461,
+   "marketCap": 4802950,
    "band": "Micro",
-   "changePct": -29.957549173118032,
+   "changePct": -31.092997958736536,
    "onListToday": false
   },
   {
@@ -880,10 +880,10 @@
    "lastRating": "worth a look",
    "lastRatingDate": "2026-09-29",
    "daysListed": 1,
-   "price": 0.00901739,
-   "marketCap": 1519684,
+   "price": 0.00877639,
+   "marketCap": 1481533,
    "band": "Micro",
-   "changePct": -8.899793096202185,
+   "changePct": -11.334549701363466,
    "onListToday": false
   },
   {
@@ -897,10 +897,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-09-30",
    "daysListed": 2,
-   "price": 7.9,
-   "marketCap": 57205838,
+   "price": 7.88,
+   "marketCap": 57095261,
    "band": "Mid",
-   "changePct": -25.330812854442343,
+   "changePct": -25.51984877126654,
    "onListToday": false
   },
   {
@@ -914,10 +914,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-25",
    "daysListed": 3,
-   "price": 0.00532708,
-   "marketCap": 8081090,
+   "price": 0.00534817,
+   "marketCap": 8115423,
    "band": "Micro",
-   "changePct": -44.60306566003203,
+   "changePct": -44.38374825814771,
    "onListToday": false
   },
   {
@@ -931,10 +931,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-14",
    "daysListed": 2,
-   "price": 0.01829388,
-   "marketCap": 113336196,
+   "price": 0.01847759,
+   "marketCap": 114611662,
    "band": "Mid",
-   "changePct": -61.19765843916165,
+   "changePct": -60.807999265266254,
    "onListToday": false
   },
   {
@@ -948,10 +948,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-11-04",
    "daysListed": 4,
-   "price": 8.03,
-   "marketCap": 7922486,
+   "price": 7.84,
+   "marketCap": 7735894,
    "band": "Micro",
-   "changePct": -45.15027322404372,
+   "changePct": -46.44808743169399,
    "onListToday": false
   },
   {
@@ -965,10 +965,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-01",
    "daysListed": 2,
-   "price": 0.0103035,
-   "marketCap": 9613126,
+   "price": 0.01041756,
+   "marketCap": 9719915,
    "band": "Micro",
-   "changePct": -55.02911421299967,
+   "changePct": -54.531285394358896,
    "onListToday": false
   },
   {
@@ -982,10 +982,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-14",
    "daysListed": 12,
-   "price": 0.326902,
-   "marketCap": 239972258,
+   "price": 0.321579,
+   "marketCap": 236014019,
    "band": "Mid",
-   "changePct": -47.92804588802926,
+   "changePct": -48.77594223536889,
    "onListToday": false
   },
   {
@@ -999,10 +999,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-11",
    "daysListed": 2,
-   "price": 0.336597,
-   "marketCap": 56758124,
+   "price": 0.344043,
+   "marketCap": 57922613,
    "band": "Mid",
-   "changePct": -63.18797594401374,
+   "changePct": -62.37364209338264,
    "onListToday": false
   },
   {
@@ -1016,10 +1016,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-10-17",
    "daysListed": 2,
-   "price": 0.00000272,
-   "marketCap": 258560,
+   "price": 0.0000027,
+   "marketCap": 255310,
    "band": "Micro",
-   "changePct": -64.21052631578948,
+   "changePct": -64.47368421052633,
    "onListToday": false
   },
   {
@@ -1033,10 +1033,10 @@
    "lastRating": "skip",
    "lastRatingDate": "2026-10-12",
    "daysListed": 4,
-   "price": 0.01114427,
-   "marketCap": 10869164,
+   "price": 0.011153,
+   "marketCap": 10872298,
    "band": "Small",
-   "changePct": -49.17755274684932,
+   "changePct": -49.13774036214221,
    "onListToday": false
   },
   {
@@ -1050,10 +1050,10 @@
    "lastRating": "caution",
    "lastRatingDate": "2026-10-15",
    "daysListed": 7,
-   "price": 0.065396,
-   "marketCap": 69787977,
+   "price": 0.066071,
+   "marketCap": 70512366,
    "band": "Mid",
-   "changePct": -75.22587879637382,
+   "changePct": -74.97016695142233,
    "onListToday": false
   }
  ]
