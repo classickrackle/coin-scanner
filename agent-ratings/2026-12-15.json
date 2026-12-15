@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-15",
+ "ratings": {
+  "staking-2": "caution",
+  "macropod": "skip",
+  "pla-form": "skip",
+  "boba-network": "skip",
+  "alltoscan": "skip",
+  "vooi": "skip",
+  "tellor": "caution",
+  "ondo-finance": "caution",
+  "kinesis-silver": "skip",
+  "astra-nova": "skip",
+  "magic-square": "skip",
+  "openeden": "skip",
+  "lorenzo-protocol": "skip",
+  "centrifuge-2": "skip",
+  "mira-3": "skip",
+  "digitalbits": "skip",
+  "bitcoinii": "skip",
+  "ac-milan-fan-token": "caution",
+  "omega-any-to-any": "skip",
+  "platon-network": "skip",
+  "masx-ai": "skip",
+  "kora": "skip",
+  "taraxa": "skip",
+  "archway": "skip"
+ },
+ "conviction": {
+  "staking-2": "low",
+  "tellor": "low",
+  "ondo-finance": "low",
+  "ac-milan-fan-token": "low"
+ },
+ "cases": {
+  "staking-2": {
+   "upside": "The subnet runs a real product (an AI-scored staking strategy fund launched December 2025), but I found no dated event ahead; the 15x trading spike has no news behind it.",
+   "cheap": "No reason found beyond the whole Bittensor subnet group being out of favour; it is down 40% since my November call.",
+   "wrongIf": "Trading falls back to normal within a week with price under $0.30, or the subnet changes owner or name.",
+   "vsScanner": "The scanner counts a 15x volume spike as a reason to come back; in my results subnet spikes with no news fade, so I don't."
+  },
+  "tellor": {
+   "upside": "A MEXC listing was announced to start around Dec 2, 2026, and the team pushed code yesterday for its new Tellor Layer chain, but neither is a fresh dated event ahead.",
+   "cheap": "Old oracle coin far from its 2023 squeeze peak; the market has moved on to bigger oracles and a MEXC listing adds little to a coin already on Binance, Coinbase and 40 other exchanges.",
+   "wrongIf": "Daily trading drops below $2M or the price makes a new low under $10 by year-end.",
+   "vsScanner": "The 'new listing' is minor for a coin on 40 exchanges and I couldn't confirm it is live; MEXC's own page still says unlisted."
+  },
+  "ondo-finance": {
+   "upside": "Ondo has a real, growing tokenized-stocks business, but I found no dated launch ahead, and its yearly January token unlock (roughly half the supply is still locked) is the next big event.",
+   "cheap": "Down 91% from its ATH with RWA tokens out of favour; the business growth isn't reaching the token while new supply keeps arriving.",
+   "wrongIf": "The mid-January unlock lands and the price breaks under $0.18.",
+   "vsScanner": "Agree it is alive and real, but the scanner's own unlock flag is the bigger story: a large unlock is about a month away."
+  },
+  "ac-milan-fan-token": {
+   "upside": "No dated event found; fan tokens move around matches and club news.",
+   "cheap": "Not mispriced, just unwanted; down 40% since first pick.",
+   "wrongIf": "Daily trading falls below $100K or price makes a new low after the next unlock.",
+   "vsScanner": "Agree with the scanner's lower score."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst ahead: today's list is mostly volume spikes with no news, a stablecoin, tokenized silver, and two coins with token unlocks days to weeks away (VOOI on Dec 18, Ondo in January).",
+ "athCheck": {
+  "staking-2": "unlikely",
+  "macropod": "unlikely",
+  "pla-form": "unlikely",
+  "boba-network": "unlikely",
+  "alltoscan": "unlikely",
+  "vooi": "unlikely",
+  "tellor": "unlikely",
+  "ondo-finance": "stretch",
+  "kinesis-silver": "stretch"
+ },
+ "lifeCheck": {
+  "staking-2": "alive",
+  "macropod": "alive",
+  "pla-form": "quiet",
+  "boba-network": "quiet",
+  "alltoscan": "quiet",
+  "vooi": "quiet",
+  "tellor": "alive",
+  "ondo-finance": "alive",
+  "kinesis-silver": "alive"
+ },
+ "news": {
+  "staking-2": {
+   "text": "No news in the last 30 days; the spike has nothing behind it I could find."
+  },
+  "macropod": {
+   "text": "No news in the last 30 days; it is an Australian-dollar stablecoin and the scanner notes it dropped off OKX today."
+  },
+  "pla-form": {
+   "text": "No news in the last 30 days."
+  },
+  "boba-network": {
+   "text": "No news in the last 30 days; the newest project update I found is from January 2026."
+  },
+  "alltoscan": {
+   "text": "No news in the last 30 days; the last item is a token-burn plan from June 2026.",
+   "date": "2026-06-10",
+   "url": "https://chainwire.org/2026/06/10/alltoscan-announces-token-burn-protocol-to-adjust-ats-supply-dynamics/"
+  },
+  "vooi": {
+   "text": "A monthly token unlock is due on Dec 18, 2026, per a third-party vesting tracker.",
+   "date": "2026-12-18",
+   "url": "https://coinlaunch.space/projects/vooi/vesting/"
+  },
+  "tellor": {
+   "text": "MEXC announced a TRB listing with trading set to start Dec 2, 2026 (per CoinCarp's copy of the notice; not confirmed live).",
+   "date": "2026-12-02",
+   "url": "https://www.coincarp.com/de/events/tellor-new-listing-on-mexc-global/"
+  },
+  "ondo-finance": {
+   "text": "No news in the last 30 days; the latest dated items are a September 2026 Australian distribution deal and the Ondo Network launch."
+  },
+  "kinesis-silver": {
+   "text": "No coin news; the price tracks silver."
+  },
+  "astra-nova": {
+   "text": "No news found; the scanner shows it dropped off LBank and Biconomy today and fell 45% in a day."
+  },
+  "magic-square": {
+   "text": "No news in the last 30 days."
+  },
+  "openeden": {
+   "text": "No December news; the team and advisor token cliff is set for January 2027.",
+   "url": "https://coinmarketcap.com/cmc-ai/openeden/latest-updates/"
+  },
+  "lorenzo-protocol": {
+   "text": "No news found."
+  },
+  "centrifuge-2": {
+   "text": "No news found."
+  },
+  "mira-3": {
+   "text": "No news found."
+  },
+  "digitalbits": {
+   "text": "No news found."
+  },
+  "bitcoinii": {
+   "text": "No news found."
+  },
+  "ac-milan-fan-token": {
+   "text": "No news found."
+  },
+  "omega-any-to-any": {
+   "text": "No news found; the subnet now shows as 'SN21 AdTAO', a likely owner or name change."
+  },
+  "platon-network": {
+   "text": "No news found."
+  },
+  "masx-ai": {
+   "text": "No news found."
+  },
+  "kora": {
+   "text": "No news found."
+  },
+  "taraxa": {
+   "text": "No news found."
+  },
+  "archway": {
+   "text": "No news found."
+  }
+ },
+ "sectorNews": {
+  "AI": "I found no Bittensor or AI-token news from the last 7 days; the newest coverage is from the March rally. Subnet tokens act like leveraged bets on TAO and most of the group has kept sliding, which hurts small subnet tokens like today's two.",
+  "RWA": "No fresh dated headlines this week; the tokenization story (tokenized stocks, clearing-house approvals) keeps growing at the big-player level. That helps the businesses more than small RWA tokens, which have kept falling with heavy unlocks.",
+  "DeFi": "I found no DeFi news from this week; the backdrop is a year of hacks and a 39% drop in money parked in DeFi by mid-2026. That keeps buyers away from small DeFi tokens.",
+  "Infrastructure": "No dated news this week; older rollup news is about networks shutting down (Blast, Sophon) because costs exceed revenue. That is a headwind for small rollups and old layer-1s like Boba and Alltoscan."
+ },
+ "athMcap": {}
+}
