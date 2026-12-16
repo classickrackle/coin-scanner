@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-16",
+ "ratings": {
+  "hooked-protocol": "skip",
+  "tiger-alpha": "caution",
+  "concierge-io": "caution",
+  "ark": "skip",
+  "rujira": "caution",
+  "idos": "caution",
+  "creator-2": "skip",
+  "parcl": "caution",
+  "self-token-2": "skip",
+  "altlayer": "skip",
+  "access-protocol": "skip",
+  "gaia-2": "skip",
+  "omnipair": "skip",
+  "aspecta": "skip",
+  "streetvision-by-natix": "skip",
+  "flamewire": "skip",
+  "404-gen": "skip",
+  "bitmind": "skip",
+  "bitagent-rizzo": "skip",
+  "terrausd": "skip",
+  "apex-5": "skip",
+  "enfineo": "skip",
+  "airswap": "skip",
+  "arcs": "skip",
+  "phoenic-token": "skip",
+  "truefi": "skip"
+ },
+ "conviction": {
+  "tiger-alpha": "low",
+  "concierge-io": "medium",
+  "rujira": "low",
+  "idos": "low",
+  "parcl": "low"
+ },
+ "cases": {
+  "tiger-alpha": {
+   "upside": "Owned and run by a stock-market-listed company (Tiger Royalties, London AIM), which gives it more accountability than most subnets, but there is no dated launch or event ahead.",
+   "cheap": "Not clearly mispriced: it is down about 65% since my first look in October, and the 18x trading spike has no news behind it.",
+   "wrongIf": "Trading falls back to normal within a week and the price drops under $2.50, or the owner reports lower subnet emissions.",
+   "vsScanner": "The score jump comes from a trading spike I can't explain; the owner is real, the catalyst isn't."
+  },
+  "concierge-io": {
+   "upside": "Travala is a working travel-booking business that buys back AVA from the open market every month, and the AVA 3.0 plan (announced 2026-11-12) ties buybacks to bookings; better monthly booking numbers would help.",
+   "cheap": "Travel tokens are out of fashion and the buyback is small next to the selling; people would notice if buyback reports showed bookings growing.",
+   "wrongIf": "The monthly buyback reports stop or shrink, or the price breaks under $0.15.",
+   "vsScanner": "The 'new listing' trigger (Tothemoon) is a minor exchange and I could not date it; the real story is the buyback, which the scanner doesn't see.",
+   "catalystDate": "2027-01"
+  },
+  "rujira": {
+   "upside": "A working THORChain trading, lending and perps app that pays stakers real fees in USDC; the launch of recurring-swap and launchpad features could lift fees, but none has a date.",
+   "cheap": "THORChain apps are out of favour after past exploits and the token is down about 37% since October; a dated fee-growth report would get attention.",
+   "wrongIf": "The 32x trading spike fades this week with the price back under $0.09, or a new THORChain exploit or halt hits.",
+   "vsScanner": "Real product, but the trading spike that brought it back has no news behind it."
+  },
+  "idos": {
+   "upside": "An identity-data network with code pushed today, but its data marketplace is still being built and has no launch date.",
+   "cheap": "Not mispriced so much as overhung: only about a quarter to a third of tokens are out, with monthly unlocks since August 2026.",
+   "wrongIf": "The next monthly unlock pushes the price under $0.002, or trading stays near $30K a day.",
+   "vsScanner": "Agree it is alive, but the unlock schedule outweighs the low price."
+  },
+  "parcl": {
+   "upside": "Parcl is moving its token onto its own Parcl Chain (devnet shown around 2026-09-24); a dated mainnet launch would be the catalyst, but none is announced.",
+   "cheap": "It has lost most of its value and OKX delisted it in August 2026; a mainnet date with staking would give people a reason to look.",
+   "wrongIf": "No mainnet date by the end of January 2027, or Coinbase or Kraken delist it.",
+   "vsScanner": "The scanner calls it a zombie from code activity; the chain project suggests it's quiet, not dead, but I couldn't confirm recent X posts."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin today has a verified, dated catalyst ahead of it; the 'back' triggers are unexplained trading spikes or old listings, and the real businesses (Travala, Rujira) have no dated event.",
+ "athCheck": {
+  "hooked-protocol": "unlikely",
+  "tiger-alpha": "stretch",
+  "concierge-io": "unlikely",
+  "ark": "unlikely",
+  "rujira": "unlikely",
+  "idos": "unlikely",
+  "creator-2": "unlikely",
+  "parcl": "unlikely",
+  "self-token-2": "unlikely",
+  "altlayer": "unlikely",
+  "access-protocol": "unlikely"
+ },
+ "lifeCheck": {
+  "hooked-protocol": "zombie",
+  "tiger-alpha": "quiet",
+  "concierge-io": "alive",
+  "ark": "alive",
+  "rujira": "alive",
+  "idos": "alive",
+  "creator-2": "quiet",
+  "parcl": "quiet",
+  "self-token-2": "quiet",
+  "altlayer": "alive",
+  "access-protocol": "zombie"
+ },
+ "news": {
+  "hooked-protocol": {
+   "text": "No news behind the 14x trading spike; the coin was dropped earlier in 2026 by Binance, Bybit and Bitvavo and now trades only on Gate."
+  },
+  "tiger-alpha": {
+   "text": "No news found behind the 18x trading spike; latest company filings on the subnet are from 2025-2026 and undated in results."
+  },
+  "concierge-io": {
+   "text": "Travala and the AVA Foundation announced AVA 3.0, a Travala-first plan built around buybacks funded by bookings.",
+   "date": "2026-11-12",
+   "url": "https://hackernoon.com/ava-foundation-and-travala-unveil-ava-30-a-travala-first-roadmap"
+  },
+  "ark": {
+   "text": "Price jumped about 38% in a day on 2026-12-16 with 112x normal trading, but no report names a cause; no ARK.io project news in the last 30 days.",
+   "date": "2026-12-16",
+   "url": "https://coinfomania.com/ark-price-soars-12-82-in-15-minutes-amid-market-buzz/"
+  },
+  "rujira": {
+   "text": "No news found behind the 32x trading spike; the latest dated product update I found was a lending expansion on 2026-08-05."
+  },
+  "idos": {
+   "text": "No news in the last 30 days; monthly token unlocks have run since 2026-08-05."
+  },
+  "creator-2": {
+   "text": "No news behind the 72x trading spike; one subnet directory earlier suggested it may have changed product."
+  },
+  "parcl": {
+   "text": "Newest item found is the Parcl Chain devnet with PRCL built in; OKX delisted PRCL pairs in August 2026.",
+   "date": "2026-09-24",
+   "url": "https://coinmarketcap.com/cmc-ai/parcl/latest-updates"
+  },
+  "self-token-2": {
+   "text": "SELF started trading on BingX on 2026-12-01 and has fallen since; the token issuer is a separate offshore company from the app's operator.",
+   "date": "2026-12-01",
+   "url": "https://blockspot.io/coin/self-token-self/"
+  },
+  "altlayer": {
+   "text": "The BtcTurk listing that brought it back was announced on 2026-11-01 with deposits from 2026-11-03, so it is six weeks old.",
+   "date": "2026-11-01",
+   "url": "https://en.coinotag.com/btcturk-lists-altlayer-nillion-plume-november-3"
+  },
+  "access-protocol": {
+   "text": "No news in the last 30 days; the Q1 2026 mobile launch on its roadmap is unconfirmed."
+  },
+  "gaia-2": {
+   "text": "No news; no exchange listing beyond subnet trading, $72K market cap."
+  },
+  "omnipair": {
+   "text": "No news; down 51% this week and now fails the trading filter."
+  },
+  "aspecta": {
+   "text": "No news; delisted from Bitkub and now flagged for fake-looking trading volume."
+  },
+  "streetvision-by-natix": {
+   "text": "No news behind the 11x trading spike."
+  },
+  "flamewire": {
+   "text": "No news in the last 30 days beyond an undated note that it accepts TAO payments."
+  },
+  "404-gen": {
+   "text": "No news behind the 50x trading spike."
+  },
+  "bitmind": {
+   "text": "No news behind the 7x trading spike."
+  },
+  "bitagent-rizzo": {
+   "text": "No news; no exchange listing."
+  },
+  "terrausd": {
+   "text": "No news; score dropped from 43 to 25."
+  },
+  "apex-5": {
+   "text": "No news behind the 7x trading spike; price $0.75 is under my $0.90 'wrong if' line."
+  },
+  "enfineo": {
+   "text": "No news; no exchange listing."
+  },
+  "airswap": {
+   "text": "No news; now flagged for fake-looking trading volume."
+  },
+  "arcs": {
+   "text": "No news; up 109% in a day after a 93% crash in late November."
+  },
+  "phoenic-token": {
+   "text": "No news behind a 57% one-day jump."
+  },
+  "truefi": {
+   "text": "No news; down 98% since first picked."
+  }
+ },
+ "sectorNews": {
+  "AI": "Bittensor subnet tokens keep throwing off huge one-day trading spikes with no news behind them (three on today's list), and I found no dated AI-sector news this week; the broader market is weak (DeFi deposits at their lowest since early 2024 on 2026-12-06). That hurts small AI coins, which rise and fall with the leaders.",
+  "DeFi": "Total DeFi deposits fell to about $56B on 2026-12-06, the lowest since February 2024, and stablecoin supply shrank. Money is leaving, which hurts small DeFi tokens like Rujira and Parcl unless they show real fee growth.",
+  "Infrastructure": "Ethereum layer-2 networks are consolidating: Abstract shuts down on 2026-12-15 after Blast and Sophon, and Base takes most new money. That's a headwind for second-tier infrastructure tokens like AltLayer and ARK.",
+  "Governance": "No dated governance-sector news this week; DAO activity keeps shifting to small teams, and governance-only tokens get little new money. Neutral to negative for small coins."
+ },
+ "athMcap": {}
+}
