@@ -1,0 +1,200 @@
+{
+ "date": "2026-12-17",
+ "ratings": {
+  "elrond-erd-2": "caution",
+  "xmaquina": "caution",
+  "ovr": "caution",
+  "finetuning": "caution",
+  "itsai": "caution",
+  "peaq-2": "skip",
+  "yei-finance": "skip",
+  "telos": "skip",
+  "oasys": "skip",
+  "hermes-3": "skip",
+  "graphite": "skip",
+  "chain-games": "skip",
+  "dtravel": "skip",
+  "taohash": "skip",
+  "dent": "skip",
+  "roaland-core": "skip",
+  "nextplace": "skip",
+  "wemix-token": "skip",
+  "openkaito": "skip",
+  "rei-network": "skip",
+  "nkn": "skip",
+  "merlin-chain": "skip",
+  "apertum": "skip",
+  "compute-substrate": "skip",
+  "cjournal-2": "skip",
+  "archway": "skip",
+  "liquidv": "skip"
+ },
+ "conviction": {
+  "elrond-erd-2": "low",
+  "xmaquina": "medium",
+  "ovr": "low",
+  "finetuning": "low",
+  "itsai": "low"
+ },
+ "cases": {
+  "elrond-erd-2": {
+   "upside": "If Upbit has really lifted its trading-warning label (put on after the September 2026 exploit attempt), Korean money can come back; one report says it was lifted, another dated 12-17 still lists the warning.",
+   "cheap": "Exchanges flagged it after a security incident and the price slid about 30% in a month; that fear may fade if the warning is gone.",
+   "wrongIf": "Upbit still shows the warning label after 12-19, or the price gives back today's +26% within a week.",
+   "vsScanner": "The 'new Upbit Indonesia listing' could not be confirmed, and the 26% jump has already priced in the good news, so the score of 80 overstates it.",
+   "catalystDate": "2026-12"
+  },
+  "xmaquina": {
+   "upside": "The DAO says it holds about $10M in robotics company stakes and cash against a $6.3M market cap, and plans a robotics capital-markets protocol for Q4 2026; launching it on time would be the first real test.",
+   "cheap": "A small robotics token far from its May 2026 launch price; if the treasury claims hold, it trades below what it says it owns.",
+   "wrongIf": "No protocol launch by end of January 2027, or treasury holdings can't be checked on-chain or in a report.",
+   "vsScanner": "The scanner sees only a volume jump; the possible discount to its treasury is the real story, but it is unverified and the unlock schedule is unknown.",
+   "catalystDate": "2026-12"
+  },
+  "ovr": {
+   "upside": "No dated catalyst; the AR mapping app runs and the team claims buybacks from Web2 revenue, but nothing new is announced.",
+   "cheap": "Not cheap any more: up about 190% in a week and 193% since my 12-09 caution with no news.",
+   "wrongIf": "Half of this week's rise is given back within 7 days.",
+   "vsScanner": "The scanner flags the rally as a plus; with no news behind it, I read it as late-stage risk."
+  },
+  "finetuning": {
+   "upside": "Aurelius runs an AI alignment subnet with recent code; a named lab using its data would be a catalyst, but none is dated.",
+   "cheap": "A $1.9M subnet token; nothing specific makes it mispriced.",
+   "wrongIf": "No named customer or dataset release by end of January 2027, or price under $0.30.",
+   "vsScanner": "The 19x trading spike lines up with Bittensor's V508 upgrade (12-16), which changed subnet pool mechanics, so it says little about demand."
+  },
+  "itsai": {
+   "upside": "Nothing dated; AI-text-detection subnet with code pushed yesterday, but no news found.",
+   "cheap": "Small and unknown.",
+   "wrongIf": "Daily trading falls below $50K or price under $0.30.",
+   "vsScanner": "The 60x spike most likely comes from the V508 pool changes, not new buyers."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a verified, dated catalyst ahead: the two real stories (MultiversX's Upbit warning possibly lifting, XMAQUINA's treasury discount) are unconfirmed, and the big movers (OVR, Clovis) ran on no news.",
+ "athCheck": {
+  "elrond-erd-2": "unlikely",
+  "xmaquina": "stretch",
+  "ovr": "unlikely",
+  "finetuning": "unlikely",
+  "itsai": "stretch",
+  "peaq-2": "unlikely",
+  "yei-finance": "unlikely",
+  "telos": "unlikely",
+  "oasys": "unlikely",
+  "hermes-3": "unlikely",
+  "graphite": "unlikely",
+  "chain-games": "unlikely"
+ },
+ "lifeCheck": {
+  "elrond-erd-2": "alive",
+  "xmaquina": "alive",
+  "ovr": "alive",
+  "finetuning": "alive",
+  "itsai": "alive",
+  "peaq-2": "alive",
+  "yei-finance": "zombie",
+  "telos": "alive",
+  "oasys": "quiet",
+  "hermes-3": "zombie",
+  "graphite": "zombie",
+  "chain-games": "zombie"
+ },
+ "news": {
+  "elrond-erd-2": {
+   "text": "Upbit kept its trading-caution label on EGLD through the week of Dec 14-18 after the September exploit attempt; a separate report says the warning has now been lifted (date unclear).",
+   "date": "2026-12-16",
+   "url": "https://crypto.news/multiversx-hit-by-upbit-warning-after-mainnet-exploit/"
+  },
+  "xmaquina": {
+   "text": "Plans a robotics capital-markets protocol for Q4 2026; launched on-chain trading of pre-IPO humanoid-robot equity earlier.",
+   "url": "https://www.kucoin.com/news/flash/xmaquina-launches-on-chain-market-for-pre-ipo-humanoid-robot-equity"
+  },
+  "ovr": {
+   "text": "No news in the last 30 days"
+  },
+  "finetuning": {
+   "text": "No coin news in the last 30 days; Bittensor's V508 upgrade went live 12-16 and changed how subnet pools work.",
+   "date": "2026-12-16",
+   "url": "https://www.tokenpost.com/news/technology/76936"
+  },
+  "itsai": {
+   "text": "No news in the last 30 days"
+  },
+  "peaq-2": {
+   "text": "No news in the last 30 days; the Bitkub listing the scanner flags dates from September 2025.",
+   "url": "https://www.coingabbar.com/en/crypto-listings/peaq-crypto-listing-on-bitkub-exchange"
+  },
+  "yei-finance": {
+   "text": "No news in the last 30 days"
+  },
+  "telos": {
+   "text": "No news in the last 30 days"
+  },
+  "oasys": {
+   "text": "No news in the last 30 days"
+  },
+  "hermes-3": {
+   "text": "No news in the last 30 days"
+  },
+  "graphite": {
+   "text": "No news in the last 30 days"
+  },
+  "chain-games": {
+   "text": "No news in the last 30 days"
+  },
+  "dtravel": {
+   "text": "No news found behind the +159% day; trades mainly on MEXC, KuCoin and Gate."
+  },
+  "taohash": {
+   "text": "No news found behind the -49% day on 381x volume; likely a big holder selling."
+  },
+  "dent": {
+   "text": "No news found; latest project news is from 2024."
+  },
+  "roaland-core": {
+   "text": "Dropped from GoPax per the scanner; no outside notice found."
+  },
+  "nextplace": {
+   "text": "No news found; subnet 48 is now a quantum-compute marketplace under a new name."
+  },
+  "wemix-token": {
+   "text": "No confirmed news; past Korean delisting (Dec 2025) and a July 2026 stablecoin exploit remain."
+  },
+  "openkaito": {
+   "text": "No news found; subnet 5 changed owner and relaunched as Hone in 2025."
+  },
+  "rei-network": {
+   "text": "No news found; Binance delisted REI on 2025-12-17."
+  },
+  "nkn": {
+   "text": "No news found; price near its all-time low after Binance and Upbit delistings in 2026."
+  },
+  "merlin-chain": {
+   "text": "No news found; latest update 2026-11-16."
+  },
+  "apertum": {
+   "text": "No news since an Alchemy Pay integration on 2026-03-19; coverage is mostly paid."
+  },
+  "compute-substrate": {
+   "text": "No news; trades almost only on SafeTrade and its volume is flagged as unreliable."
+  },
+  "cjournal-2": {
+   "text": "No news found."
+  },
+  "archway": {
+   "text": "Axelar voted to drop Archway from its bridge; bridged assets must leave by 2027-01-14.",
+   "date": "2026-12-14",
+   "url": "https://www.coingabbar.com/en/axelar-proposal-514-passes"
+  },
+  "liquidv": {
+   "text": "No news, no project site found."
+  }
+ },
+ "sectorNews": {
+  "AI": "Six of today's coins are tagged AI, four of them Bittensor subnets. The big news this week is Bittensor's V508 upgrade (live 12-16), which burns about 1,000 TAO a day and takes a cut from subnet pools; that explains the odd volume spikes on many subnet tokens rather than new demand. TAO itself was up about 5% to ~$152, which gives small subnets a little support but no real lift.",
+  "Gaming": "Two coins (Oasys, Chain Games). I found no fresh gaming-sector news this week; the sector is still about 90% below its highs and most small gaming tokens keep bleeding, which hurts tiny names like these.",
+  "DePIN": "Two coins (OVR, peaq). No sector-wide news this week; the robotics/machine-economy story keeps getting attention, but money is chasing single pumps (OVR) rather than the sector, so it doesn't help small names much."
+ },
+ "athMcap": {}
+}
