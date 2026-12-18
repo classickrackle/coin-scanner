@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-18",
+ "ratings": {
+  "lista": "caution",
+  "venus": "caution",
+  "numine-token": "caution",
+  "heyanon": "caution",
+  "whitebridge": "skip",
+  "aos-2": "skip",
+  "staking-2": "skip",
+  "maiar-dex": "skip",
+  "boba-network": "skip",
+  "the-syndicate": "skip",
+  "theoriq": "skip",
+  "playnance": "skip",
+  "permacast": "skip",
+  "goztepe-s-k-fan-token": "skip",
+  "coldint": "skip",
+  "harvest-finance": "skip",
+  "meteor-coin": "skip",
+  "samsunspor-fan-token": "skip",
+  "ambire-wallet": "skip",
+  "convex-finance": "skip",
+  "helium": "skip",
+  "cluster-protocol": "skip",
+  "omega-any-to-any": "skip",
+  "automata": "skip",
+  "constellation-labs": "skip",
+  "platon-network": "skip",
+  "kyo": "skip",
+  "unitas": "skip"
+ },
+ "conviction": {
+  "lista": "low",
+  "venus": "low",
+  "numine-token": "low",
+  "heyanon": "low"
+ },
+ "cases": {
+  "lista": {
+   "upside": "A real BNB Chain lending business whose fees fund LISTA buybacks; the thing to watch is whether this week's 42% jump gets an explanation, but I found no dated event.",
+   "cheap": "Not clearly cheap: it is already up 42% this week and 39% since the scanner first picked it, with no announcement I can find behind the move.",
+   "wrongIf": "Price gives back this week's gain (falls under $0.08) within 7 days, or the December unlock of about 30M tokens lands with no news.",
+   "vsScanner": "The scanner reads a 5.2x trading spike and a 28% day as strength; with no news, in my results that kind of jump usually fades."
+  },
+  "venus": {
+   "upside": "Long-running lending protocol on BNB Chain with protocol fees going to buybacks; I found no dated launch or listing ahead.",
+   "cheap": "DeFi deposits have fallen every month of 2026 and Venus took bad debt from a March exploit, so the market has little reason to bid it.",
+   "wrongIf": "Price makes a new low under $2 or daily trading drops under $300K.",
+   "vsScanner": "The 'new Indodax listing' could not be confirmed and Venus is already on Binance, so it adds nothing; the score jump is not a story."
+  },
+  "numine-token": {
+   "upside": "Korean-run content and gaming platform with an active Telegram; no dated launch found for the coming weeks.",
+   "cheap": "Only 43% of tokens are out and it is down 87% from its listing spike a year ago, so buyers are waiting out unlocks.",
+   "wrongIf": "The next unlock pushes the price under $0.018, or the Telegram goes quiet for a month.",
+   "vsScanner": "The scanner shows code last pushed in September 2025 yet calls it alive on Telegram alone; I would want a product update first."
+  },
+  "heyanon": {
+   "upside": "Has working products (the Pandora prediction market, an exchange on Robinhood Chain) and a merger that routes revenue to the token, but nothing dated ahead.",
+   "cheap": "It is a leftover of the early-2025 AI-agent bubble and hit a new all-time low on 2026-12-04, so the market has written it off.",
+   "wrongIf": "Price falls under its 12-04 low of about $0.17 or the products stop posting volume.",
+   "vsScanner": "The scanner sees only price and trading; the founder's past project collapse (Wonderland, 2022) is a trust concern it can't see."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin has a dated, verified catalyst: the biggest mover (Lista, +42% this week) has no news behind it, and most of the rest are spikes on tiny, dying or pumped-and-dumped tokens.",
+ "athCheck": {
+  "lista": "unlikely",
+  "venus": "unlikely",
+  "numine-token": "unlikely",
+  "heyanon": "unlikely",
+  "whitebridge": "unlikely",
+  "aos-2": "unlikely",
+  "staking-2": "unlikely",
+  "maiar-dex": "unlikely",
+  "boba-network": "unlikely",
+  "the-syndicate": "unlikely",
+  "theoriq": "unlikely",
+  "playnance": "stretch",
+  "permacast": "unlikely"
+ },
+ "lifeCheck": {
+  "lista": "alive",
+  "venus": "alive",
+  "numine-token": "quiet",
+  "heyanon": "alive",
+  "whitebridge": "quiet",
+  "aos-2": "alive",
+  "staking-2": "quiet",
+  "maiar-dex": "alive",
+  "boba-network": "quiet",
+  "the-syndicate": "quiet",
+  "theoriq": "zombie",
+  "playnance": "quiet",
+  "permacast": "quiet"
+ },
+ "news": {
+  "lista": {
+   "text": "No news found behind this week's 42% rise; the latest item is a mid-November note on worries about third-party managed vaults."
+  },
+  "venus": {
+   "text": "No news in the last 30 days; Venus dropped support for opBNB, Optimism and Unichain in late October, and the Indodax listing could not be confirmed."
+  },
+  "numine-token": {
+   "text": "No news in the last 30 days"
+  },
+  "heyanon": {
+   "text": "Price set a new all-time low of about $0.17 on 2026-12-04; no project news found since.",
+   "date": "2026-12-04"
+  },
+  "whitebridge": {
+   "text": "No news found at all; searches return nothing about the project."
+  },
+  "aos-2": {
+   "text": "No news in the last 30 days"
+  },
+  "staking-2": {
+   "text": "No news in the last 30 days"
+  },
+  "maiar-dex": {
+   "text": "No news in the last 30 days"
+  },
+  "boba-network": {
+   "text": "No news in the last 30 days; newest project update found is from January 2026."
+  },
+  "the-syndicate": {
+   "text": "No news; this appears to be the same GANG token the scanner picked on 2026-11-09 as 'Gang', now under a second id."
+  },
+  "theoriq": {
+   "text": "No news; the trading spike comes about a year after its 2025-12-16 launch, when early-backer tokens often start unlocking, and the price fell 33% this week."
+  },
+  "playnance": {
+   "text": "No news in the last 30 days"
+  },
+  "permacast": {
+   "text": "Listed on KuCoin on 2026-12-03, ran to a $3.38 high on 2026-11-22 per trackers, and now trades near $0.024, down 76% this week.",
+   "date": "2026-12-03",
+   "url": "https://www.kucoin.com/news/flash/permacast-pwt-listed-on-kucoin-for-spot-trading"
+  },
+  "goztepe-s-k-fan-token": {
+   "text": "Up 73% in a day on 27x volume that the scanner flags as fake-looking; no news found."
+  },
+  "coldint": {
+   "text": "No news; now fails the scanner's liquidity filter."
+  },
+  "harvest-finance": {
+   "text": "No news; dropped from Bancor V2, a minor venue."
+  },
+  "meteor-coin": {
+   "text": "Up 179% in a day with no news found."
+  },
+  "samsunspor-fan-token": {
+   "text": "Volume flagged as fake-looking; no news."
+  },
+  "ambire-wallet": {
+   "text": "Delisted from LATOKEN, a small exchange; no other news."
+  },
+  "convex-finance": {
+   "text": "No news in the last 30 days"
+  },
+  "helium": {
+   "text": "No news in the last 30 days"
+  },
+  "cluster-protocol": {
+   "text": "27.7x volume spike flagged as fake-looking; no news."
+  },
+  "omega-any-to-any": {
+   "text": "No news in the last 30 days"
+  },
+  "automata": {
+   "text": "No news in the last 30 days"
+  },
+  "constellation-labs": {
+   "text": "Fell 67% in a day and 73% this week; no news found to explain it."
+  },
+  "platon-network": {
+   "text": "Fell 73% in a day; no news found to explain it."
+  },
+  "kyo": {
+   "text": "Fell 82% in a day and 85% this week; no news found."
+  },
+  "unitas": {
+   "text": "Fell 59% this week, after the monthly unlock tracked for about 2026-12-13.",
+   "date": "2026-12-13"
+  }
+ },
+ "sectorNews": {
+  "AI": "Crypto AI tokens remain weak after a brutal November; weekly recaps describe Bittensor and NEAR near multi-year lows with only brief rebounds, and Bittensor's mid-December halving has not lifted subnet tokens. This hurts small AI coins: money is going to the few largest names, and most small agent and subnet tokens on today's list are at or near all-time lows.",
+  "DeFi": "Total DeFi deposits fell about 17% to around $56B in the first week of December, the lowest since early 2024, with Aave liquidating a record amount of collateral. Shrinking deposits mean less fee income for lending protocols like Lista and Venus, so this is a headwind for small DeFi tokens."
+ }
+}
