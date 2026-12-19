@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-19",
+ "ratings": {
+  "mamo": "caution",
+  "bitsec-ai": "caution",
+  "metya": "skip",
+  "green-satoshi-token": "skip",
+  "ondo-big-5-core-allocation-portfolio": "skip",
+  "ondo-magnificent-7-and-crypto-portfolio": "skip",
+  "ondo-ai-leaders-portfolio": "skip",
+  "rails": "caution",
+  "projectvex": "skip",
+  "phoenic-token": "skip",
+  "alkimi-2": "skip",
+  "orbofi-ai": "skip",
+  "streetvision-by-natix": "skip",
+  "aerodrome-finance": "skip",
+  "gala": "skip",
+  "orca": "skip",
+  "access-protocol": "skip",
+  "chaingpt": "skip",
+  "recall": "skip",
+  "aussie-dollar-token": "skip",
+  "stargate-finance": "skip",
+  "send-3": "skip"
+ },
+ "conviction": {
+  "mamo": "low",
+  "bitsec-ai": "low",
+  "rails": "low"
+ },
+ "cases": {
+  "mamo": {
+   "upside": "A working AI savings agent built by the Moonwell team on Base, with code pushed yesterday and a Coinbase listing; a product or fee milestone could re-rate a $3.5M token.",
+   "cheap": "The market still links it to the August oracle exploit that drained about $8.7M from Moonwell, and borrowing against MAMO is still capped at zero.",
+   "wrongIf": "Today's 53% jump fades back under $0.0036 (the early-December level) within two weeks with no product news.",
+   "vsScanner": "The scanner's ATH of $0.41 on 2026-08-27 is the exploit's price manipulation, not a real peak, so the 73x 'back to ATH' figure means nothing; the spike has no news behind it."
+  },
+  "bitsec-ai": {
+   "upside": "An AI code-security Bittensor subnet with a real auditing product and a V2 release; a named paying client or audit win would be the trigger.",
+   "cheap": "Subnet tokens trade only on subnet venues and the sector fell hard into the TAO halving, so few outside the Bittensor crowd follow it.",
+   "wrongIf": "No product or client news by the end of January 2027, or daily trading falls back under $50K.",
+   "vsScanner": "The 25.8x trading spike has no news I could find, and the scanner itself shows the project quiet for 59 days."
+  },
+  "rails": {
+   "upside": "A Kraken-backed US perpetual-futures exchange with a token burn plan (burning up to half the supply); a confirmed burn or fee buyback would be a real driver.",
+   "cheap": "Tiny $2.3M market cap and almost no coverage since its February 2026 Kraken listing.",
+   "wrongIf": "The price falls back under $0.03 by 2027-01-05, or daily trading drops under $20K.",
+   "vsScanner": "Today's 106% one-day jump has no news behind it; treat it as a spike, not a catalyst."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "All seven new coins are repeat 'back' coins on unexplained trading spikes or tokenized Ondo funds; none has a dated, verified catalyst.",
+ "athCheck": {
+  "mamo": "unlikely",
+  "bitsec-ai": "stretch",
+  "metya": "unlikely",
+  "green-satoshi-token": "unlikely",
+  "ondo-big-5-core-allocation-portfolio": "realistic",
+  "ondo-magnificent-7-and-crypto-portfolio": "realistic",
+  "ondo-ai-leaders-portfolio": "realistic"
+ },
+ "lifeCheck": {
+  "mamo": "alive",
+  "bitsec-ai": "quiet",
+  "metya": "quiet",
+  "green-satoshi-token": "quiet",
+  "ondo-big-5-core-allocation-portfolio": "alive",
+  "ondo-magnificent-7-and-crypto-portfolio": "alive",
+  "ondo-ai-leaders-portfolio": "alive"
+ },
+ "news": {
+  "mamo": {
+   "text": "The August 2026 Moonwell exploit used a faked MAMO price to borrow about $8.7M; no news found behind today's 53% jump.",
+   "date": "2026-08-27",
+   "url": "https://theblock.co/news/defi/2026-08-27-moonwell-investigates-base-lending-market-issue-412913"
+  },
+  "bitsec-ai": {
+   "text": "No news in the last 30 days"
+  },
+  "metya": {
+   "text": "No news in the last 30 days"
+  },
+  "green-satoshi-token": {
+   "text": "No news in the last 30 days"
+  },
+  "ondo-big-5-core-allocation-portfolio": {
+   "text": "No news in the last 30 days; it is a tokenized stock basket, not a coin."
+  },
+  "ondo-magnificent-7-and-crypto-portfolio": {
+   "text": "No news in the last 30 days; it is a tokenized stock-and-crypto basket, not a coin."
+  },
+  "ondo-ai-leaders-portfolio": {
+   "text": "No news in the last 30 days; it is a tokenized stock basket, not a coin."
+  },
+  "rails": {
+   "text": "No news behind the 106% one-day jump; latest dated item is the Kraken listing on 2026-02-05.",
+   "date": "2026-02-05",
+   "url": "https://blog.kraken.com/product/asset-listings/rails-is-available-for-trading"
+  },
+  "stargate-finance": {
+   "text": "STG was retired and its swap into ZRO closed on 2026-12-15; today's 476% jump is in a token with no further use.",
+   "date": "2026-12-15",
+   "url": "https://cryptobriefing.com/stargate-finance-deprecates-v1-stg-token/"
+  },
+  "projectvex": {
+   "text": "No news; still no centralized exchange listing."
+  },
+  "phoenic-token": {
+   "text": "No news behind a 269% week."
+  },
+  "alkimi-2": {
+   "text": "No news in the last 30 days"
+  },
+  "orbofi-ai": {
+   "text": "No news in the last 30 days"
+  },
+  "streetvision-by-natix": {
+   "text": "No news behind the trading spike."
+  },
+  "aerodrome-finance": {
+   "text": "No news in the last 30 days"
+  },
+  "gala": {
+   "text": "No news found; the scanner now flags its 81x trading jump as fake-looking volume."
+  },
+  "orca": {
+   "text": "No news in the last 30 days; the scanner's new 'stablecoin' flag looks like a data error."
+  },
+  "access-protocol": {
+   "text": "No news in the last 30 days"
+  },
+  "chaingpt": {
+   "text": "No news in the last 30 days"
+  },
+  "recall": {
+   "text": "No news in the last 30 days"
+  },
+  "aussie-dollar-token": {
+   "text": "No news; it is an Australian-dollar stablecoin."
+  },
+  "send-3": {
+   "text": "No news in the last 30 days"
+  }
+ },
+ "sectorNews": {
+  "AI": "AI tokens bounced in mid-December after a brutal November, led by large names like NEAR, ICP and TAO, and Bittensor's first halving cut TAO emissions in half around mid-month. The bounce has mostly helped big caps; small AI tokens are moving on spikes with no news, which tends to reverse.",
+  "RWA": "Tokenized real-world assets grew about 66% in 2026 (RedStone, 2026-12-10), the SEC said on 2026-12-18 that transfer agents may keep records on blockchains, and Euroclear launched tokenized commercial paper on 2026-12-15. This helps issuers like Ondo, but the three Ondo baskets on today's list just track stocks and are not small-coin bets."
+ }
+}
