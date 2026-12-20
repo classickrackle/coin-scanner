@@ -48008,6 +48008,11 @@
     "ret": -10.71703191080353,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -30.08458285274894,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48030,6 +48035,11 @@
     "ret": 0.5369008492587257,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -0.8712839567618924,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48052,6 +48062,11 @@
     "ret": -21.376558193113095,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -41.00876290780433,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48074,6 +48089,11 @@
     "ret": -25.72588232719952,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -38.627661203859695,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48096,6 +48116,11 @@
     "ret": 76.13535816825873,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": 21.1795084779429,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48118,6 +48143,11 @@
     "ret": -3.0579859120310804,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": 2.5051890343782857,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48140,6 +48170,11 @@
     "ret": -66.73621634518977,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -66.73621634518977,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48162,6 +48197,11 @@
     "ret": 3.3675078442796824,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -18.99975411457192,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48184,6 +48224,11 @@
     "ret": -12.050331683689585,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -36.243024112877755,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -48206,6 +48251,11 @@
     "ret": 1.2181308197169116,
     "mkt": -1.6660459491848356,
     "on": "2026-11-27"
+   },
+   "30": {
+    "ret": -21.20505133147259,
+    "mkt": -19.599537651652675,
+    "on": "2026-12-20"
    }
   },
   "agent": "skip"
@@ -54625,7 +54675,13 @@
   "life": "zombie",
   "back": "trading spike (6.2x normal)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 12.420615572380523,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54641,7 +54697,13 @@
   "life": "unknown",
   "back": "trading spike (38.7x normal)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": -24.485238522269704,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54657,7 +54719,13 @@
   "life": "zombie",
   "back": "trading spike (4.6x normal); score up 15 since first picked (37 → 52)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 20.348319304815753,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54673,7 +54741,13 @@
   "life": "alive",
   "back": "trading spike (24.4x normal)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": -21.238938053097336,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "caution"
  },
  {
@@ -54689,7 +54763,13 @@
   "life": "unknown",
   "back": "trading spike (4.8x normal)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 13.718218858102915,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54705,7 +54785,13 @@
   "life": "quiet",
   "back": null,
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": -39.70580192429858,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54721,7 +54807,13 @@
   "life": "alive",
   "back": "new exchange listing (Upbit)",
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 0.7299270072992581,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54737,7 +54829,13 @@
   "life": "alive",
   "back": null,
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": -52.76877914556988,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54753,7 +54851,13 @@
   "life": "quiet",
   "back": null,
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 5.280013138446393,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54769,7 +54873,13 @@
   "life": "zombie",
   "back": null,
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": 0.10897764099160323,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "skip"
  },
  {
@@ -54785,7 +54895,13 @@
   "life": "zombie",
   "back": null,
   "globalMcap": 1763793464656.618,
-  "results": {},
+  "results": {
+   "7": {
+    "ret": -23.388777999556453,
+    "mkt": -2.3233513464211653,
+    "on": "2026-12-20"
+   }
+  },
   "agent": "caution"
  },
  {
@@ -55617,7 +55733,8 @@
   "life": "alive",
   "back": "trading spike (3.5x normal); score up 19 since first picked (48 → 67)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "caution"
  },
  {
   "d": "2026-12-19",
@@ -55632,7 +55749,8 @@
   "life": "unknown",
   "back": "trading spike (11663.6x normal)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "skip"
  },
  {
   "d": "2026-12-19",
@@ -55647,7 +55765,8 @@
   "life": "unknown",
   "back": "trading spike (327.6x normal)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "skip"
  },
  {
   "d": "2026-12-19",
@@ -55662,7 +55781,8 @@
   "life": "quiet",
   "back": "trading spike (25.8x normal)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "caution"
  },
  {
   "d": "2026-12-19",
@@ -55677,7 +55797,8 @@
   "life": "unknown",
   "back": "trading spike (7.8x normal)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "skip"
  },
  {
   "d": "2026-12-19",
@@ -55692,7 +55813,8 @@
   "life": "unknown",
   "back": "trading spike (7.0x normal)",
   "globalMcap": 1768221365462.0261,
-  "results": {}
+  "results": {},
+  "agent": "skip"
  },
  {
   "d": "2026-12-19",
@@ -55707,6 +55829,142 @@
   "life": "unknown",
   "back": "trading spike (37.2x normal); score up 23 since first picked (15 → 38)",
   "globalMcap": 1768221365462.0261,
+  "results": {},
+  "agent": "skip"
+ },
+ {
+  "d": "2026-12-20",
+  "id": "idos",
+  "name": "IdOS",
+  "symbol": "idos",
+  "price": 0.00389951,
+  "mcap": 1299947,
+  "score": 51,
+  "athX": 25.8,
+  "band": "Micro",
+  "life": "alive",
+  "back": "trading spike (17.1x normal)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "gnosis",
+  "name": "Gnosis",
+  "symbol": "gno",
+  "price": 72.03,
+  "mcap": 190138650,
+  "score": 42,
+  "athX": 22.4,
+  "band": "Mid",
+  "life": "alive",
+  "back": "trading spike (11.6x normal); score up 35 since first picked (7 → 42)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "creatorbid",
+  "name": "CreatorBid",
+  "symbol": "bid",
+  "price": 0.00336411,
+  "mcap": 1296659,
+  "score": 38,
+  "athX": 197.2,
+  "band": "Micro",
+  "life": "zombie",
+  "back": null,
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "inverse-finance",
+  "name": "Inverse Finance",
+  "symbol": "inv",
+  "price": 3.88,
+  "mcap": 2769586,
+  "score": 37,
+  "athX": 1337,
+  "band": "Micro",
+  "life": "alive",
+  "back": "trading spike (8.4x normal)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "mossland",
+  "name": "Mossland",
+  "symbol": "moc",
+  "price": 0.0156395,
+  "mcap": 7139269,
+  "score": 36,
+  "athX": 82.6,
+  "band": "Micro",
+  "life": "alive",
+  "back": "trading spike (3.3x normal)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "shapeshift-fox-token",
+  "name": "ShapeShift FOX",
+  "symbol": "fox",
+  "price": 0.0026418,
+  "mcap": 2179353,
+  "score": 35,
+  "athX": 1561.4,
+  "band": "Micro",
+  "life": "unknown",
+  "back": null,
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "solv-protocol",
+  "name": "Solv Protocol",
+  "symbol": "solv",
+  "price": 0.00369348,
+  "mcap": 22509513,
+  "score": 34,
+  "athX": 135.4,
+  "band": "Small",
+  "life": "alive",
+  "back": "new exchange listing (Bitrue, Foxbit)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "iagon",
+  "name": "Iagon",
+  "symbol": "iag",
+  "price": 0.02655791,
+  "mcap": 13112887,
+  "score": 33,
+  "athX": 36.6,
+  "band": "Small",
+  "life": "unknown",
+  "back": "trading spike (4.4x normal)",
+  "globalMcap": 1722814345447.43,
+  "results": {}
+ },
+ {
+  "d": "2026-12-20",
+  "id": "chex-token",
+  "name": "Chintai",
+  "symbol": "chex",
+  "price": 0.0061701,
+  "mcap": 7705963,
+  "score": 25,
+  "athX": 325.9,
+  "band": "Micro",
+  "life": "zombie",
+  "back": "trading spike (8.0x normal)",
+  "globalMcap": 1722814345447.43,
   "results": {}
  }
 ]
