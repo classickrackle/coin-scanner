@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-20",
+ "ratings": {
+  "gnosis": "caution",
+  "idos": "caution",
+  "solv-protocol": "caution",
+  "creatorbid": "skip",
+  "inverse-finance": "skip",
+  "mossland": "skip",
+  "shapeshift-fox-token": "skip",
+  "iagon": "skip",
+  "chex-token": "skip",
+  "archway": "skip",
+  "konet": "skip",
+  "openkaito": "skip",
+  "rei-network": "skip",
+  "resolv": "skip",
+  "clearpool": "caution",
+  "surplus-intelligence": "skip",
+  "bankercoin-2": "skip",
+  "375ai": "skip",
+  "quark-chain": "skip",
+  "vulcan-forged": "skip",
+  "kyo": "skip",
+  "stargate-finance": "skip",
+  "etchy": "skip",
+  "projectvex": "skip"
+ },
+ "conviction": {
+  "gnosis": "medium",
+  "idos": "low",
+  "solv-protocol": "low",
+  "clearpool": "low"
+ },
+ "cases": {
+  "gnosis": {
+   "upside": "Gnosis Chain is moving onto Ethereum as a rollup (the 'Ethereum Economic Zone'); the first version is targeted for around December 2026 to January 2027, and a fee-sharing or buyback proposal is expected to follow.",
+   "cheap": "Down 37% since my October pick and about 9x below its 2021 high; the market is pricing in that about 350,000 staked GNO (roughly 27% of supply) gets freed once validators are retired.",
+   "wrongIf": "The first rollup block slips past March 2027 with no economics proposal, or the unstaking starts and the price breaks under $60.",
+   "vsScanner": "The 11.6x trading spike has no news I could find, and the scanner doesn't see that the main event is also a big supply release; the date is soft and unfunded.",
+   "catalystDate": "2027-01"
+  },
+  "idos": {
+   "upside": "Identity-data network with code pushed daily; the data marketplace still has no launch date, so nothing dated is coming.",
+   "cheap": "Not mispriced: only about a third of tokens are out, with monthly unlocks, and the coin is already up 136% this week.",
+   "wrongIf": "The price falls back under $0.0025 (the level when I first rated it) within two weeks, or trading falls back near $30K a day.",
+   "vsScanner": "The spike came with no news; my lesson is that a week-long run like this tends to give back most of it."
+  },
+  "solv-protocol": {
+   "upside": "A Bitcoin-yield product with Binance, Bybit and Kraken listings, but nothing dated ahead.",
+   "cheap": "Treated as a spent airdrop token after a 2025 run and a March 2026 vault exploit (about $2.7M lost).",
+   "wrongIf": "Trading falls under $500K a day or price loses $0.003.",
+   "vsScanner": "The 'new listing' on Bitrue is not new: Bitrue already had a SOLV market and I found no announcement in the last 30 days."
+  },
+  "clearpool": {
+   "upside": "The CPOOL-to-CLEAR token swap runs to 2027-02-17 and Bybit, WEEX and Reku list the new CLEAR token, so the project carries on under a new contract.",
+   "cheap": "The data is broken by the swap: old CPOOL markets are being removed, so it looks like a collapse in listings.",
+   "wrongIf": "No major exchange beyond Bybit lists CLEAR by 31 January 2027, or Upbit and Bithumb drop it without moving to CLEAR.",
+   "vsScanner": "The lost listings are the old token being retired, not a delisting; but there is still no catalyst, so caution at low."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "Nothing qualifies: seven of nine coins are 'back' on volume spikes with no news behind them, and the one real dated event (Gnosis moving onto Ethereum) has a soft date and frees 27% of supply.",
+ "athCheck": {
+  "gnosis": "stretch",
+  "idos": "stretch",
+  "solv-protocol": "unlikely",
+  "creatorbid": "unlikely",
+  "inverse-finance": "unlikely",
+  "mossland": "unlikely",
+  "shapeshift-fox-token": "unlikely",
+  "iagon": "unlikely",
+  "chex-token": "unlikely"
+ },
+ "lifeCheck": {
+  "gnosis": "alive",
+  "idos": "alive",
+  "solv-protocol": "alive",
+  "creatorbid": "quiet",
+  "inverse-finance": "alive",
+  "mossland": "quiet",
+  "shapeshift-fox-token": "quiet",
+  "iagon": "quiet",
+  "chex-token": "quiet"
+ },
+ "news": {
+  "gnosis": {
+   "text": "No news in the last 30 days; the August 2026 vote to move Gnosis Chain onto Ethereum targets a first version around December 2026 to January 2027 and would free about 27% of supply.",
+   "url": "https://cryptorank.io/news/feed/737a8-a-crypto-network-just-voted-to-abandon-its-standalone-blockchain-and-unlock-27-of-its-token-supply"
+  },
+  "idos": {
+   "text": "No news in the last 30 days; the token launched in March 2026 and has had monthly unlocks since."
+  },
+  "solv-protocol": {
+   "text": "No news in the last 30 days; I found no Bitrue listing announcement, and its Bitrue market looks older."
+  },
+  "creatorbid": {
+   "text": "No news in the last 30 days; a third-party page from October 2026 says the project is relaunching as 'BID Protocol', and Binance dropped its futures in January 2026."
+  },
+  "inverse-finance": {
+   "text": "No news in the last 30 days; money deposited in the protocol fell about 58% in the 30 days to 2026-12-08 per DefiLlama.",
+   "date": "2026-12-08",
+   "url": "https://defillama.com/protocol/inverse-finance"
+  },
+  "mossland": {
+   "text": "No news in the last 30 days; the last official report (April 2026) said the team was focused on internal work."
+  },
+  "shapeshift-fox-token": {
+   "text": "No news in the last 30 days."
+  },
+  "iagon": {
+   "text": "No news in the last 30 days; Cardano's founder cut ties with the project in April 2026, and the scanner shows it dropped off Bitget today."
+  },
+  "chex-token": {
+   "text": "No news in the last 30 days; the big tokenization partnership headlines date from January 2026."
+  },
+  "archway": {
+   "text": "No news; the network's deposits shrank to about $250K and it hit a record low on 2026-11-30, so a 219% one-day jump in a $100K coin means nothing."
+  },
+  "konet": {
+   "text": "No news in the last 30 days; another unexplained volume spike."
+  },
+  "openkaito": {
+   "text": "No news in the last 30 days."
+  },
+  "rei-network": {
+   "text": "No news; price halved this week and it now fails the minimum-trading filter."
+  },
+  "resolv": {
+   "text": "No news in the last 30 days; the protocol never recovered from its March 2026 exploit, and the scanner now flags its trading as fake-looking."
+  },
+  "clearpool": {
+   "text": "The CPOOL-to-CLEAR swap started 2026-11-17 and runs to 2027-02-17; Bybit, WEEX and Reku list CLEAR.",
+   "date": "2026-11-20",
+   "url": "https://www.weex.com/help/articles/tsexyabgd5gm9gk8pjq42nj7"
+  },
+  "surplus-intelligence": {
+   "text": "No news found; price fell about 100% in a day, so the token has collapsed."
+  },
+  "bankercoin-2": {
+   "text": "No news in the last 30 days."
+  },
+  "375ai": {
+   "text": "No news; the deep re-check found no centralized exchange listing."
+  },
+  "quark-chain": {
+   "text": "No news in the last 30 days."
+  },
+  "vulcan-forged": {
+   "text": "No news found for an 821% one-day jump; the scanner's deep check says the website is down and there's no code or posts in months."
+  },
+  "kyo": {
+   "text": "No news found for a 440% one-day jump in a coin down 92% since first picked."
+  },
+  "stargate-finance": {
+   "text": "STG was retired when its swap into ZRO closed on 2026-12-15; it jumped again (85%) in a token with no further use."
+  },
+  "etchy": {
+   "text": "No new news since the Dec 8 buyback-driven jump; up 81% since first picked."
+  },
+  "projectvex": {
+   "text": "No news; still no centralized exchange listing."
+  }
+ },
+ "sectorNews": {
+  "DeFi": "Money deposited in DeFi fell to about $56B in early December, the lowest since early 2024, after the late-October Binance hack hit the whole market; it was about $58.8B on 12-11. Outflows from the big lending and staking protocols hurt small DeFi tokens most, since money leaves the fringe first.",
+  "Infrastructure": "No sector-wide wave this week: the moves were in big names (Lido +11% on a buyback vote, Eigen +13% on ending inflation, MultiversX +30% when Upbit lifted its warning). Tokenization and post-quantum upgrades are the themes, which helps established chains more than tiny ones."
+ },
+ "athMcap": {}
+}
