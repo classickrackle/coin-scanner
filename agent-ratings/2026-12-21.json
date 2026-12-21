@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-21",
+ "ratings": {
+  "dotmoovs": "skip",
+  "aelf": "skip",
+  "ondo-finance": "caution",
+  "home": "skip",
+  "thetadrop": "skip",
+  "storb": "skip",
+  "opengradient": "caution",
+  "alethea-artificial-liquid-intelligence-token": "skip",
+  "macropod": "skip",
+  "vebetterdao": "caution",
+  "rings": "skip",
+  "tac": "skip",
+  "bit2me": "skip",
+  "masx-ai": "skip",
+  "taohash": "skip",
+  "railgun": "skip",
+  "quantum-resistant-ledger": "caution",
+  "mbg-by-multibank-group": "caution",
+  "metamui": "caution",
+  "gitbank": "skip",
+  "piggycell": "skip",
+  "airswap": "skip",
+  "templar": "caution",
+  "rei-network": "skip",
+  "dar-open-network": "skip"
+ },
+ "conviction": {
+  "ondo-finance": "medium",
+  "opengradient": "low",
+  "vebetterdao": "low",
+  "quantum-resistant-ledger": "low",
+  "mbg-by-multibank-group": "low",
+  "metamui": "low",
+  "templar": "low"
+ },
+ "cases": {
+  "ondo-finance": {
+   "upside": "Ondo runs the biggest tokenized-asset business (over $4B in products by mid-December), so a turn in the real-world-asset trade would lift it first; no dated launch ahead.",
+   "cheap": "Down about 92% from its December 2024 high because about half the supply is still locked and the yearly January unlock is four weeks away; the founder's estate dispute adds governance noise.",
+   "wrongIf": "The mid-January 2027 unlock lands and the price breaks under $0.15.",
+   "vsScanner": "The trading spike and score jump came with a 17% weekly fall, so it is selling volume, not demand; the unlock flag matters more than the score.",
+   "catalystDate": "2027-01"
+  },
+  "opengradient": {
+   "upside": "A funded AI-inference network (Coinbase Ventures and others) listed on Binance and Upbit; a mainnet or major product launch would be the trigger, but none is dated.",
+   "cheap": "Only about a quarter of the supply is out and the first big unlocks likely start around April 2027, so buyers are staying away.",
+   "wrongIf": "Price falls under its June 2026 low of about $0.14 or an earlier unlock is announced.",
+   "vsScanner": "Agree it is alive and real, but no dated catalyst, and the low float is a reason to wait, not to buy."
+  },
+  "vebetterdao": {
+   "upside": "VeBetter has a real rewards app on VeChain, but the January 8-15, 2027 vote on ending VeChain Foundation support is more likely a risk than a boost.",
+   "cheap": "Down 99% from its January 2025 high on endless reward emissions; nothing makes it cheap rather than unwanted.",
+   "wrongIf": "The January vote passes and Foundation support ends.",
+   "vsScanner": "Scanner shows it as a zombie on GitHub, but the project is active on governance; the key event is a negative vote, not a launch.",
+   "catalystDate": "2027-01-08"
+  },
+  "quantum-resistant-ledger": {
+   "upside": "Quantum-safety stories keep coming back; no dated upgrade found.",
+   "cheap": "Niche chain with little trading.",
+   "wrongIf": "Daily trading stays under $200K.",
+   "vsScanner": "Score fell from 24 to 4; nothing new."
+  },
+  "mbg-by-multibank-group": {
+   "upside": "Token of a real brokerage group; no dated event.",
+   "cheap": "Little outside interest.",
+   "wrongIf": "An unlock is announced or trading dries up.",
+   "vsScanner": "Score fell from 32 to 19 and life went quiet; agree it is fading."
+  },
+  "metamui": {
+   "upside": "No dated event found.",
+   "cheap": "Little coverage.",
+   "wrongIf": "Trading stays under $300K a day.",
+   "vsScanner": "Score fell from 33 to 17; nothing new."
+  },
+  "templar": {
+   "upside": "Subnet 3 did the record Covenant-72B training run in March 2026; nothing dated ahead.",
+   "cheap": "The founding team left Bittensor in April and the token is down 49% since my pick.",
+   "wrongIf": "The 123x volume spike fades and price drops back under $2.50.",
+   "vsScanner": "Volume spike with no news; I don't trust it."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin today has a dated, verified catalyst: 8 of 10 are 'back' on trading spikes with no news, and the two real projects (Ondo, OpenGradient) face big token unlocks.",
+ "athCheck": {
+  "dotmoovs": "unlikely",
+  "aelf": "unlikely",
+  "ondo-finance": "stretch",
+  "home": "unlikely",
+  "thetadrop": "unlikely",
+  "storb": "stretch",
+  "opengradient": "stretch",
+  "alethea-artificial-liquid-intelligence-token": "unlikely",
+  "macropod": "unlikely",
+  "vebetterdao": "unlikely"
+ },
+ "lifeCheck": {
+  "dotmoovs": "quiet",
+  "aelf": "alive",
+  "ondo-finance": "alive",
+  "home": "quiet",
+  "thetadrop": "quiet",
+  "storb": "quiet",
+  "opengradient": "alive",
+  "alethea-artificial-liquid-intelligence-token": "zombie",
+  "macropod": "alive",
+  "vebetterdao": "alive"
+ },
+ "news": {
+  "dotmoovs": {
+   "text": "No news in the last 30 days"
+  },
+  "aelf": {
+   "text": "aelf restored public full-node access after weeks of attacks; its block explorer was still down. The December rise is a Korean trading pump with no announcement.",
+   "date": "2026-12-09",
+   "url": "https://bitcoinworld.co.in/aelf-full-node-access-restored/"
+  },
+  "ondo-finance": {
+   "text": "Ondo's tokenized assets passed $4B across 13 chains, while the token kept falling; heirs of the late founder are in court over his voting power.",
+   "date": "2026-12-12",
+   "url": "https://pluang.com/en/news-feed/aset-tokenisasi-ondo-tembus-4-miliar-outlook-teknikal"
+  },
+  "home": {
+   "text": "No news in the last 30 days; Defi App's protocol fees were only about $488 so far in December and key staff left in July.",
+   "url": "https://defillama.com/protocol/defi-app"
+  },
+  "thetadrop": {
+   "text": "No news in the last 30 days"
+  },
+  "storb": {
+   "text": "No news in the last 30 days"
+  },
+  "opengradient": {
+   "text": "No news in the last 30 days; Binance spot listing was May 22, 2026."
+  },
+  "alethea-artificial-liquid-intelligence-token": {
+   "text": "No news in the last 30 days"
+  },
+  "macropod": {
+   "text": "No news in the last 30 days; it is an Australian-dollar stablecoin."
+  },
+  "vebetterdao": {
+   "text": "The vote on ending VeChain Foundation support for VeBetterDAO was pushed from December 14-21 to January 8-15, 2027.",
+   "date": "2026-12-14",
+   "url": "https://coinedition.com/vechain-delays-vote-on-ending-foundation-support-for-vebetterdao/"
+  },
+  "rings": {
+   "text": "No news found behind the 107% week."
+  },
+  "tac": {
+   "text": "No news found behind the 81% one-day crash; the scanner now finds no centralized exchange listing."
+  },
+  "bit2me": {
+   "text": "No news found."
+  },
+  "masx-ai": {
+   "text": "No news found."
+  },
+  "taohash": {
+   "text": "No news found."
+  },
+  "railgun": {
+   "text": "No news found; price around $1.05 and it now fails the minimum-trading filter."
+  },
+  "quantum-resistant-ledger": {
+   "text": "No news found."
+  },
+  "mbg-by-multibank-group": {
+   "text": "No news found."
+  },
+  "metamui": {
+   "text": "No news found."
+  },
+  "gitbank": {
+   "text": "No news found."
+  },
+  "piggycell": {
+   "text": "No news found; down 78% this week."
+  },
+  "airswap": {
+   "text": "No news found behind the 244% one-day jump on a $0.5M market cap."
+  },
+  "templar": {
+   "text": "No news found behind the 123x volume spike."
+  },
+  "rei-network": {
+   "text": "No news found behind the 95% one-day jump."
+  },
+  "dar-open-network": {
+   "text": "No news found; effectively no trading after earlier reported delistings."
+  }
+ },
+ "sectorNews": {
+  "AI": "AI tokens have swung week to week; the latest recaps show a modest rebound led by bigger infrastructure names and Bittensor. Money is not reaching tiny AI tokens with no product news, so the sector helps little here.",
+  "DeFi": "No major new hack found this week, but DeFi value locked is down sharply over 2026 after the KelpDAO and other exploits. A weak backdrop for small DeFi tokens with falling fees.",
+  "NFT": "NFT trading has been in a long slump; I found no December 2026 data showing a turn. It hurts small NFT tokens.",
+  "Infrastructure": "No clear sector-wide news this week; attention is on big chains (Ethereum upgrades, stablecoin chains). Small chains like aelf move only on Korean trading pumps."
+ }
+}
