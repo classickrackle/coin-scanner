@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-22",
+ "ratings": {
+  "numinous": "caution",
+  "unidroid": "caution",
+  "data-universe": "caution",
+  "rarible": "skip",
+  "gradients": "caution",
+  "pla-form": "skip",
+  "cosanta": "caution",
+  "alpha-finance": "skip",
+  "trust-wallet-token": "skip",
+  "avici": "skip",
+  "meteor-coin": "skip",
+  "patrol-tao-com": "skip",
+  "sosovalue": "skip",
+  "1inch": "caution",
+  "nineteen-ai": "skip",
+  "katana-network-token": "skip",
+  "arena-z": "skip",
+  "interfold": "caution",
+  "bubblemaps": "skip",
+  "sweatcoin": "skip",
+  "404-gen": "skip",
+  "gains-network": "skip",
+  "moonriver": "skip",
+  "stargate-finance": "skip"
+ },
+ "conviction": {
+  "numinous": "low",
+  "unidroid": "low",
+  "data-universe": "low",
+  "gradients": "low",
+  "cosanta": "low",
+  "1inch": "low",
+  "interfold": "low"
+ },
+ "cases": {
+  "numinous": {
+   "upside": "Working AI forecasting product with outside machine-learning teams competing on it; I found no dated launch or deal ahead.",
+   "cheap": "Small Bittensor tokens are thinly traded and hard to buy, and most of their buyers simply follow TAO.",
+   "wrongIf": "Daily trading falls back under about $30K, or TAO gives back its rally and this falls with it.",
+   "vsScanner": "The score of 77 is mostly a trading burst that hit many Bittensor tokens at once, not something Numinous did."
+  },
+  "unidroid": {
+   "upside": "A new robotics-AI project with public code and a live service; a first customer or launch could matter, but none is dated.",
+   "cheap": "It appears to be only weeks old and almost nobody covers it, so there is little to judge.",
+   "wrongIf": "Its public challenges or code go quiet by the end of January, or daily trading drops under $10K.",
+   "vsScanner": "Comparing a weeks-old $264K token with a typical $9M AI coin is not evidence that it is cheap."
+  },
+  "data-universe": {
+   "upside": "Macrocosmos put out a test version of its developer toolkit on December 8; a stable release could follow, but no date is given.",
+   "cheap": "The token has bled with the whole group since 2025, and I found no proof that product use turns into token demand.",
+   "wrongIf": "No stable toolkit release by the end of January, or the price falls back under $0.50.",
+   "vsScanner": "The team is real, but the spike looks like money moving into Bittensor generally."
+  },
+  "gradients": {
+   "upside": "Real AI-training product with code updated today; no dated event found.",
+   "cheap": "Its share of network rewards had dropped sharply by September, so the lower price looks earned.",
+   "wrongIf": "Its reward share keeps falling, or the price drops back under $1.90.",
+   "vsScanner": "The spike is shared with sister tokens; the scanner cannot see the falling rewards."
+  },
+  "cosanta": {
+   "upside": "The team shipped a major network upgrade in November; confirmation that it is active would help, but I could not find any.",
+   "cheap": "The scanner finds it on one small exchange only, and few outsiders follow it.",
+   "wrongIf": "No confirmation that the upgrade is active by the end of January, or its one exchange drops it.",
+   "vsScanner": "Active code is real, but with about $46K a day on one small exchange, getting out could be hard."
+  },
+  "1inch": {
+   "upside": "A well-known trading service still launching products, but none is tied to demand for the token and none is dated.",
+   "cheap": "Holders get little from the business, and the token set record lows in late November.",
+   "wrongIf": "Daily trading drops under $3M, or the price makes a new low.",
+   "vsScanner": "The higher score does not reflect any news I could find."
+  },
+  "interfold": {
+   "upside": "The Session messenger plans to swap its token into FOLD at 4 to 1, which would bring in a real user base; terms and approval are pending with no date.",
+   "cheap": "Most tokens are still to be released, and the deal is not final.",
+   "wrongIf": "The Session swap is rejected or dropped, or the price gives back the 32% jump within two weeks.",
+   "vsScanner": "The Session deal is real news, but daily trading at about four times the coin's value deserves the scanner's fake-volume warning."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "No coin on the list has a confirmed, dated event ahead: five of the nine are Bittensor tokens that rose together with TAO, and the rest have a shrinking story, thin trading or an unconfirmed listing.",
+ "athCheck": {
+  "numinous": "stretch",
+  "unidroid": "stretch",
+  "data-universe": "unlikely",
+  "rarible": "unlikely",
+  "gradients": "unlikely",
+  "pla-form": "unlikely",
+  "cosanta": "unlikely",
+  "alpha-finance": "unlikely",
+  "trust-wallet-token": "unlikely"
+ },
+ "lifeCheck": {
+  "numinous": "alive",
+  "unidroid": "alive",
+  "data-universe": "alive",
+  "rarible": "quiet",
+  "gradients": "alive",
+  "pla-form": "quiet",
+  "cosanta": "alive",
+  "alpha-finance": "zombie",
+  "trust-wallet-token": "alive"
+ },
+ "news": {
+  "numinous": {
+   "text": "No news in the last 30 days"
+  },
+  "unidroid": {
+   "text": "A third-party directory added Unidroid's live public service to its registry; no company announcement found.",
+   "date": "2026-12-10",
+   "url": "https://github.com/JSONbored/metagraphed/pull/13797"
+  },
+  "data-universe": {
+   "text": "Macrocosmos published a test version of its developer toolkit, which covers this data service.",
+   "date": "2026-12-08",
+   "url": "https://pypi.org/project/macrocosmos/3.2.0b4/"
+  },
+  "rarible": {
+   "text": "No news in the last 30 days; the project told users in June to leave RARI Chain because it was shutting down.",
+   "date": "2026-06-04",
+   "url": "https://x.com/RariChain/status/2062579818181362055"
+  },
+  "gradients": {
+   "text": "No news in the last 30 days"
+  },
+  "pla-form": {
+   "text": "No news in the last 30 days"
+  },
+  "cosanta": {
+   "text": "No news in the last 30 days; version 24 was released ahead of a November 9 upgrade deadline, and I could not confirm it is active.",
+   "date": "2026-11-08",
+   "url": "https://github.com/cosanta/cosanta-core/releases/tag/v24.0.0-cosa"
+  },
+  "alpha-finance": {
+   "text": "No news found behind this week's 52% fall; earlier this year KuCoin and Bitkub dropped the token.",
+   "url": "https://www.mexc.com/news/994496"
+  },
+  "trust-wallet-token": {
+   "text": "No news in the last 30 days, and no announcement found for the listings the scanner calls new."
+  },
+  "avici": {
+   "text": "No December news found behind the trading spike."
+  },
+  "meteor-coin": {
+   "text": "No news found."
+  },
+  "patrol-tao-com": {
+   "text": "No coin-specific news found; many Bittensor tokens jumped together."
+  },
+  "sosovalue": {
+   "text": "About 23.5 million new tokens, worth roughly $5.6M, are due to be released on December 24, much of it to insiders and investors.",
+   "date": "2026-12-24",
+   "url": "https://beincrypto.com/token-unlocks-fourth-week-of-december-2026/"
+  },
+  "1inch": {
+   "text": "No December news found; in late November Coinbase suspended the 1INCH pair against the British pound, though not the token itself.",
+   "url": "https://coinmarketcap.com/cmc-ai/1inch/latest-updates/"
+  },
+  "nineteen-ai": {
+   "text": "No coin-specific news found; many Bittensor tokens jumped together."
+  },
+  "katana-network-token": {
+   "text": "The scanner no longer sees it on Bithumb, but I found no delisting notice."
+  },
+  "arena-z": {
+   "text": "No news found."
+  },
+  "interfold": {
+   "text": "The Session messenger said it plans to swap its token for FOLD at 4 to 1; the terms and approval are still pending.",
+   "url": "https://getsession.org/session-is-joining-the-interfold-ecosystem"
+  },
+  "bubblemaps": {
+   "text": "No news found behind the 56% one-day jump; its last known listing, on Upbit, was on October 24.",
+   "date": "2026-10-24",
+   "url": "https://koinbulteni.com/en/upbit-announces-listing-this-altcoin-on-a-new-market-price-surges-63-290856.html"
+  },
+  "sweatcoin": {
+   "text": "No December news found; attackers reportedly took about 13.7 billion tokens in April.",
+   "date": "2026-04-30",
+   "url": "https://www.cryptotimes.io/2026/04/30/sweat-economy-tokens-worth-over-2m-drained-in-reported-attack/"
+  },
+  "404-gen": {
+   "text": "No coin-specific news found; many Bittensor tokens jumped together."
+  },
+  "gains-network": {
+   "text": "Binance scheduled its removal from spot trading for today.",
+   "date": "2026-12-22",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de"
+  },
+  "moonriver": {
+   "text": "Binance scheduled its removal from spot trading for today.",
+   "date": "2026-12-22",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de"
+  },
+  "stargate-finance": {
+   "text": "No news found behind the 151% week; the token is being retired in favor of LayerZero's ZRO."
+  }
+ },
+ "sectorNews": {
+  "AI": "AI tokens held up better than Bitcoin last week, led by Bittensor's TAO, which was up about 13% on the week after its December 17 security upgrade. Since December 16 Bittensor has also destroyed about 1,000 TAO a day from the trading pools behind its small tokens, and traders can now bet against those tokens. That lifts attention for now, but smaller pools mean sharper moves both ways, so it is a risk as much as a help."
+ },
+ "athMcap": {}
+}
