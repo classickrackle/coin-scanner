@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-23",
+ "ratings": {
+  "dia-data": "caution",
+  "bitquant": "caution",
+  "trynoah-ai": "caution",
+  "kite-2": "caution",
+  "metadium": "skip",
+  "thena": "skip",
+  "tensorprox": "skip",
+  "electra-protocol": "skip",
+  "vaiot": "skip",
+  "ondo-big-5-core-allocation-portfolio": "skip",
+  "societe-generale-forge-eurcv": "skip",
+  "kinesis-gold": "skip",
+  "rails": "skip",
+  "rei-network": "skip",
+  "vulcan-forged": "skip",
+  "mira-3": "skip",
+  "resolv": "skip",
+  "vanar-chain-2": "skip",
+  "orbiter-finance": "skip",
+  "xpla": "skip",
+  "epic-chain": "skip",
+  "superwalk": "skip",
+  "tac": "skip",
+  "interfold": "skip",
+  "compute-horde": "skip",
+  "antseed": "caution",
+  "worldcoin-wld": "caution"
+ },
+ "conviction": {
+  "dia-data": "medium",
+  "bitquant": "low",
+  "trynoah-ai": "low",
+  "kite-2": "low",
+  "antseed": "low",
+  "worldcoin-wld": "low"
+ },
+ "cases": {
+  "dia-data": {
+   "upside": "The Korean won listing on Upbit was the trigger, and it already happened today at 08:30 UTC. I found nothing dated after it.",
+   "cheap": "It was cheap because it is an old data-feed project few people followed, and it hit a record low of about $0.088 on December 5. After today's jump that gap has mostly closed.",
+   "wrongIf": "The price falls back under $0.13, or daily trading drops below $3M within two weeks.",
+   "vsScanner": "The scanner credits a small exchange called Icrypex; the real cause was Upbit. A score of 85 arrives after the move, not before it.",
+   "catalystDate": "2026-12-23"
+  },
+  "bitquant": {
+   "upside": "The team finished the Y Combinator startup program and presented to investors on December 2. A funding round could follow, but none is announced or dated.",
+   "cheap": "It is hard to buy outside Bittensor. It's also unclear whether a stake in the company's success reaches the token at all; I found nothing addressing holders.",
+   "wrongIf": "No funding or paying-customer news by the end of January, or the price falls under $1.50.",
+   "vsScanner": "The scanner sees a trading spike; the more interesting fact is a named team with real backing. It is still down 62% since first picked."
+  },
+  "trynoah-ai": {
+   "upside": "It has a usable AI app builder, and token details were promised at launch. I found no date for them.",
+   "cheap": "The token is a week old, and the scanner sees it on one small exchange. That makes it unproven, not overlooked.",
+   "wrongIf": "No published token breakdown or named team by the end of January, or daily trading drops under $100K.",
+   "vsScanner": "The scanner can't see how thin it is: one report put the pool at about $160K a day after launch, so a modest sale moves the price a lot."
+  },
+  "kite-2": {
+   "upside": "A live network for payments between AI programs, with well-known investors. I found no dated event ahead that would add demand.",
+   "cheap": "New tokens keep arriving: only about 30% are out, and a large release for the team and investors landed on November 3.",
+   "wrongIf": "The price falls under $0.05, or the early-January token release sets off heavy selling.",
+   "vsScanner": "The scanner flags future releases but not the timing: trackers point to roughly 109M to 153M more tokens around January 1 to 3."
+  },
+  "antseed": {
+   "upside": "Paid use of its AI marketplace is growing; another exchange listing would help, but none is dated.",
+   "cheap": "It is new, sold in few places, and new tokens arrive quickly.",
+   "wrongIf": "The price falls below $0.20, or paid usage stops growing by the end of January 2027.",
+   "vsScanner": "The rise in size ranking is backed by some real usage, but the scanner doesn't show how fast new tokens arrive."
+  },
+  "worldcoin-wld": {
+   "upside": "A real identity product with millions of users, but no dated event ahead.",
+   "cheap": "New tokens still come out daily, though the pace was cut in July.",
+   "wrongIf": "The price falls under $0.231.",
+   "vsScanner": "Agree with the scanner's low score."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "The one coin with a confirmed event, DIA, had already jumped on it before the scan, and nothing else has a dated reason to rise.",
+ "athCheck": {
+  "dia-data": "unlikely",
+  "bitquant": "stretch",
+  "trynoah-ai": "stretch",
+  "kite-2": "stretch",
+  "metadium": "unlikely",
+  "thena": "unlikely",
+  "tensorprox": "unlikely",
+  "electra-protocol": "unlikely",
+  "vaiot": "unlikely",
+  "ondo-big-5-core-allocation-portfolio": "realistic",
+  "societe-generale-forge-eurcv": "unlikely",
+  "kinesis-gold": "stretch"
+ },
+ "lifeCheck": {
+  "dia-data": "alive",
+  "bitquant": "alive",
+  "trynoah-ai": "alive",
+  "kite-2": "alive",
+  "metadium": "alive",
+  "thena": "quiet",
+  "tensorprox": "zombie",
+  "electra-protocol": "zombie",
+  "vaiot": "zombie",
+  "ondo-big-5-core-allocation-portfolio": "alive",
+  "societe-generale-forge-eurcv": "alive",
+  "kinesis-gold": "alive"
+ },
+ "news": {
+  "dia-data": {
+   "text": "Upbit opened won, Bitcoin and Tether trading in DIA; the price ran from about $0.10 to about $0.35, and the scan caught it at $0.227 after trading opened.",
+   "date": "2026-12-23",
+   "url": "https://www.altcoinbuzz.io/dia-surges-195-after-upbit-announces-krw-btc-and-usdt-listings"
+  },
+  "bitquant": {
+   "text": "The team presented at Y Combinator's demo day.",
+   "date": "2026-12-02",
+   "url": "https://x.com/oroagents"
+  },
+  "trynoah-ai": {
+   "text": "The token launched on Solana; its claims of 10,000+ projects and 18,000+ users are the project's own and unchecked.",
+   "date": "2026-12-16",
+   "url": "https://x.com/TryNoahAI"
+  },
+  "kite-2": {
+   "text": "No news in the last 30 days beyond price roundups; trackers disagree on size, but several show another token release around January 1 to 3.",
+   "url": "https://dropstab.com/coins/kite-2"
+  },
+  "metadium": {
+   "text": "No news in the last 30 days, and no announcement found for the Upbit Indonesia listing."
+  },
+  "thena": {
+   "text": "No news in the last 30 days; the latest important item is the Binance warning label.",
+   "date": "2026-11-20",
+   "url": "https://blockchainreporter.net/binance-monitoring-tag-six-tokens/"
+  },
+  "tensorprox": {
+   "text": "No news in the last 30 days"
+  },
+  "electra-protocol": {
+   "text": "No news in the last 30 days; the last item found was an online-store payment plugin in March.",
+   "date": "2026-03-30",
+   "url": "https://www.mexc.com/it-IT/news/991850"
+  },
+  "vaiot": {
+   "text": "No news in the last 30 days"
+  },
+  "ondo-big-5-core-allocation-portfolio": {
+   "text": "No news in the last 30 days for this product. The company behind it, Ondo, had a court ruling on who controls it on December 18.",
+   "date": "2026-12-18",
+   "url": "https://tokenpost.com/news/investing/80031"
+  },
+  "societe-generale-forge-eurcv": {
+   "text": "No news in the last 30 days; Kraken trading opened on November 3 and Bitvavo announced its listing in December 2025, so neither is new.",
+   "date": "2026-11-03",
+   "url": "https://blog.kraken.com/product/asset-listings/eurcv-is-available-for-trading"
+  },
+  "kinesis-gold": {
+   "text": "No news in the last 30 days"
+  },
+  "rails": {
+   "text": "No news in the last 30 days; nothing found behind the jump."
+  },
+  "rei-network": {
+   "text": "Upbit and Bithumb will both end trading in it on January 18, 2027.",
+   "date": "2026-12-17",
+   "url": "https://www.tokenpost.com/news/business/77223"
+  },
+  "vulcan-forged": {
+   "text": "Coinbase announced it was suspending trading; the team began winding down in July and Binance dropped it in August.",
+   "date": "2026-11-20",
+   "url": "https://www.kriptofoni.com/en/coinbase-delists-two-altcoins-trading-suspended-for-stg-and-pyr/"
+  },
+  "mira-3": {
+   "text": "No news in the last 30 days; the Bithumb listing dates from September 2025.",
+   "url": "https://listedon.org/en/ticker/MIRA"
+  },
+  "resolv": {
+   "text": "No news in the last 30 days; I couldn't confirm those removals."
+  },
+  "vanar-chain-2": {
+   "text": "No news in the last 30 days; Binance and Bybit dropped it in August.",
+   "date": "2026-08-17",
+   "url": "https://finance.biggo.com/news/68bdc3f4-ba41-49b6-9730-e694e2b90193"
+  },
+  "orbiter-finance": {
+   "text": "It was named among 15 tokens to be removed from Binance's early-stage section.",
+   "date": "2026-12-18",
+   "url": "https://cryptonews.net/news/market/33919085/"
+  },
+  "xpla": {
+   "text": "No news in the last 30 days; I couldn't confirm the removal."
+  },
+  "epic-chain": {
+   "text": "No news in the last 30 days"
+  },
+  "superwalk": {
+   "text": "No news in the last 30 days"
+  },
+  "tac": {
+   "text": "Its bridge to the TON network was drained of about $5M, its third security failure this year.",
+   "date": "2026-12-21",
+   "url": "https://beincrypto.com/tac-bridge-exploit-token-record-low"
+  },
+  "interfold": {
+   "text": "The planned swap of the Session messenger's token into this one still has no final agreement or date.",
+   "date": "2026-12-17",
+   "url": "https://getsession.org/session-is-joining-the-interfold-ecosystem"
+  },
+  "compute-horde": {
+   "text": "No news in the last 30 days; no cause found for the drop."
+  },
+  "antseed": {
+   "text": "Kraken opened trading, and the project says paid usage had reached about $500K in total.",
+   "date": "2026-12-08",
+   "url": "https://coinmarketcap.com/currencies/antseed/"
+  },
+  "worldcoin-wld": {
+   "text": "Reports tie the rally to a wider rebound and to traders who had bet against it being forced to buy.",
+   "date": "2026-12-22",
+   "url": "https://crypto.news/why-is-worldcoin-price-rising-today-december-22/"
+  }
+ },
+ "sectorNews": {
+  "AI": "AI was the strongest group last week, up roughly 15%. Bittensor led some of the attention: its main coin rose about 13% after a security upgrade, and it is now destroying about 1,000 coins a day from the pools behind its small tokens. That helps attention for small AI coins, but shallower pools also mean sharper drops.",
+  "RWA": "This was the weakest group, down about 22% on the week. The main cause was Ondo, which fell after a December 18 court ruling on who controls the company and worries about a large estate tax bill. That is mostly Ondo's own problem, but it hurts mood around smaller coins in the group.",
+  "DeFi": "DeFi coins rose about 9% on the week, but a dozen projects were hacked for nearly $20M, several through stolen keys. Total deposits hit their lowest since early 2024 on December 6, and I found no newer figure. That is a poor backdrop for small DeFi coins.",
+  "Infrastructure": "Smaller networks keep closing: Eclipse is the latest, shutting on March 31, 2027, and more than two dozen Ethereum add-on networks have closed or announced plans to this year. Money is concentrating in a few big networks, which hurts small ones."
+ },
+ "athMcap": {}
+}
