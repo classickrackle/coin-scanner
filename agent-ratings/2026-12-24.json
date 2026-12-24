@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-24",
+ "ratings": {
+  "linqai": "caution",
+  "axiome": "skip",
+  "qbx": "skip",
+  "reality-metaverse": "skip",
+  "republic-protocol": "skip",
+  "palladium-network": "skip",
+  "zilliqa": "skip",
+  "everything": "skip",
+  "dmt-nat": "skip",
+  "meta-2-2": "caution",
+  "hash-2": "caution",
+  "liquidv": "skip",
+  "cjournal-2": "skip",
+  "trabzonspor-fan-token": "skip",
+  "piggycell": "skip",
+  "xels": "skip",
+  "gitcoin": "skip",
+  "stargate-finance": "skip",
+  "arweave": "skip",
+  "as-roma-fan-token": "skip",
+  "alien-worlds": "skip",
+  "antseed": "caution",
+  "dia-data": "caution",
+  "lava-network": "skip",
+  "decentrawood": "skip",
+  "brickken": "caution"
+ },
+ "conviction": {
+  "linqai": "low",
+  "meta-2-2": "low",
+  "hash-2": "low",
+  "antseed": "low",
+  "dia-data": "low",
+  "brickken": "low"
+ },
+ "cases": {
+  "linqai": {
+   "upside": "It offers AI business tools and rents out computing power, and released app-launching tools in November. A 'what's next' teaser on November 27 came with no date I could find.",
+   "cheap": "Very small, with little coverage beyond its own channels. I found no user or income figures, so it may be unwanted rather than overlooked.",
+   "wrongIf": "No dated launch or usage figures by the end of January, or daily trading back under $50K.",
+   "vsScanner": "The scanner compares it with a typical AI coin's size. That says nothing about whether this one has customers."
+  },
+  "meta-2-2": {
+   "upside": "MetaDAO runs a working launchpad where startups sell tokens to the public, and it earns a fee on trading there. A larger sale, or a vote to use its fees for holders, could help, but I found neither scheduled.",
+   "cheap": "It isn't cheap after a 63% day. Before that it was down because its fee income had shrunk; its newest sale raised only $30,000, which is too small to change that.",
+   "wrongIf": "The price falls back under $2.00, or daily trading drops below $5M by January 7.",
+   "vsScanner": "The scanner likes the 75x trading jump. Korean reports put nearly all of the trading on one exchange, Upbit, and say no cause was announced, so I read it as a local rush."
+  },
+  "hash-2": {
+   "upside": "Figure, a listed lending company, runs the network and has talked about fees that support the coin. I found no dated vote or launch.",
+   "cheap": "It trades on the scanner's list only at Figure's own exchange, about $104K a day against a $400M value. Few outsiders can buy, and few could sell.",
+   "wrongIf": "Year-end passes with no dated fee plan. That is one week away and I see no sign of one.",
+   "vsScanner": "Agree with its 'very little trading' flag; the 24x jump is still only about $104K."
+  },
+  "antseed": {
+   "upside": "Paid use of its AI marketplace is real; another exchange listing would help, but none is dated.",
+   "cheap": "No longer cheap: up 82% this week, while new tokens are still created every week.",
+   "wrongIf": "The price falls below $0.25, or paid usage stops growing by the end of January 2027.",
+   "vsScanner": "The scanner sees strength; I see a fast run with no new event behind it."
+  },
+  "dia-data": {
+   "upside": "The Upbit listing on December 23 already happened. I found nothing dated after it.",
+   "cheap": "It was overlooked before the listing; that gap has mostly closed.",
+   "wrongIf": "The price falls back under $0.13, or daily trading drops below $3M by January 6.",
+   "vsScanner": "The scanner now calls the trading fake-looking. A fresh Korean listing explains much of it, so I treat that as unproven."
+  },
+  "brickken": {
+   "upside": "If the disputed selling was a one-off and is finished, some of the drop could reverse. I found no dated event.",
+   "cheap": "The project says 2.31M tokens, about 1.6% of supply, were moved out of BitMart and sold for about $71,000 without approval.",
+   "wrongIf": "More tokens are sold from the same source, or the price falls under $0.035.",
+   "vsScanner": "The scanner sees only a trading jump; the cause is a disputed sale, not new interest."
+  }
+ },
+ "topPicks": [],
+ "topPicksNote": "The biggest mover, MetaDAO, is already up 63% in a day with no announced cause, and nothing else on the list has a dated event that would bring in buyers.",
+ "athCheck": {
+  "linqai": "unlikely",
+  "axiome": "unlikely",
+  "qbx": "unlikely",
+  "reality-metaverse": "unlikely",
+  "republic-protocol": "unlikely",
+  "palladium-network": "unlikely",
+  "zilliqa": "unlikely",
+  "everything": "unlikely",
+  "dmt-nat": "unlikely",
+  "meta-2-2": "stretch",
+  "hash-2": "unlikely"
+ },
+ "lifeCheck": {
+  "linqai": "quiet",
+  "axiome": "alive",
+  "qbx": "quiet",
+  "reality-metaverse": "alive",
+  "republic-protocol": "dead",
+  "palladium-network": "quiet",
+  "zilliqa": "alive",
+  "everything": "quiet",
+  "dmt-nat": "zombie",
+  "meta-2-2": "alive",
+  "hash-2": "alive"
+ },
+ "news": {
+  "linqai": {
+   "text": "A third-party recap says the project released tools for launching apps on its network in November and teased its next step on November 27.",
+   "date": "2026-11-27",
+   "url": "https://x.com/cyclops_fgs/status/2128521444908785739"
+  },
+  "axiome": {
+   "text": "No news in the last 30 days"
+  },
+  "qbx": {
+   "text": "No news in the last 30 days"
+  },
+  "reality-metaverse": {
+   "text": "No news in the last 30 days"
+  },
+  "republic-protocol": {
+   "text": "Gate and CoinSpot are both ending trading in it on January 6, 2027.",
+   "date": "2026-12-23",
+   "url": "https://cryptonews.net/news/market/33943065/"
+  },
+  "palladium-network": {
+   "text": "The project published a plan for property-backed collectibles and another token burn; I couldn't confirm any of it has happened.",
+   "date": "2026-12-02",
+   "url": "https://plld.net/"
+  },
+  "zilliqa": {
+   "text": "The old network stopped on December 18; one-for-one claims on Ethereum are expected from around January 4, 2027.",
+   "date": "2026-12-18",
+   "url": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/"
+  },
+  "everything": {
+   "text": "No news in the last 30 days; the last major item was its Kraken launch in May."
+  },
+  "dmt-nat": {
+   "text": "No news in the last 30 days; a community documentary was scheduled for November 20."
+  },
+  "meta-2-2": {
+   "text": "Its sale for Slikai, a Croatian photo-booth startup, ran December 21 to 23 and reached its $30,000 goal. Reports on today's jump found no announced cause.",
+   "date": "2026-12-21",
+   "url": "https://metadao.fi/companies/slikai"
+  },
+  "hash-2": {
+   "text": "No news in the last 30 days"
+  },
+  "liquidv": {
+   "text": "No news in the last 30 days"
+  },
+  "cjournal-2": {
+   "text": "No news in the last 30 days"
+  },
+  "trabzonspor-fan-token": {
+   "text": "No news in the last 30 days"
+  },
+  "piggycell": {
+   "text": "No news in the last 30 days"
+  },
+  "xels": {
+   "text": "No news in the last 30 days"
+  },
+  "gitcoin": {
+   "text": "Its successor project, Techne, was due in mid-December; I found no confirmation it launched, and the founder said there is no new token."
+  },
+  "stargate-finance": {
+   "text": "Swapping it for ZRO at a fixed rate closed on December 15.",
+   "date": "2026-12-15",
+   "url": "https://cryptobriefing.com/stargate-finance-deprecates-v1-stg-token/"
+  },
+  "arweave": {
+   "text": "No news in the last 30 days"
+  },
+  "as-roma-fan-token": {
+   "text": "No news in the last 30 days beyond a club-site price mention."
+  },
+  "alien-worlds": {
+   "text": "CoinTR stopped trading it on November 20; I found no notice from HTX.",
+   "date": "2026-11-20",
+   "url": "https://coinmarketcap.com/cmc-ai/alien-worlds/latest-updates/"
+  },
+  "antseed": {
+   "text": "Kraken opened trading; nothing newer found behind this week's rise.",
+   "date": "2026-12-08",
+   "url": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading"
+  },
+  "dia-data": {
+   "text": "Upbit opened trading in Korean won, Bitcoin and Tether.",
+   "date": "2026-12-23",
+   "url": "https://crypto.news/dia-price-surges-194-upbit-listing/"
+  },
+  "lava-network": {
+   "text": "No news in the last 30 days"
+  },
+  "decentrawood": {
+   "text": "The project says BitMart sold about $300,000 of its tokens without permission; I found no reply from BitMart.",
+   "date": "2026-12-23",
+   "url": "https://www.tokenpost.com/news/business/81674"
+  },
+  "brickken": {
+   "text": "The company says it did not approve the sale and is considering legal action; the claim is unproven.",
+   "date": "2026-12-24",
+   "url": "https://www.cryptotimes.io/2026/12/24/bkn-falls-19-after-2-31m-tokens-leave-bitmart-without-brickkens-approval/"
+  }
+ },
+ "sectorNews": {
+  "DeFi": "Total deposits were about $58.1B on December 18, down roughly 48% since January and close to December's low. This week SynFutures lost about $610,000 in a hack and Notional announced it is closing. That hurts small DeFi coins, because money and trust are both leaving.",
+  "Infrastructure": "More small networks are closing or moving to Ethereum. Zilliqa froze on December 18, BOB announced a March 2027 halt, and Aergo and ICON close on December 31. That hurts small network coins: the coin may survive, but its original purpose often doesn't."
+ },
+ "athMcap": {
+  "meta-2-2": {
+   "value": 248400000,
+   "date": "2025-10-21",
+   "url": "https://cryptorank.io/price/meta-dao/usd",
+   "note": "CryptoRank gives this peak value but dates its price high January 4, 2026; the date here is the scanner's. Supply looks little changed."
+  }
+ }
+}
